@@ -1,0 +1,175 @@
+{
+  "locale": "fr",
+  "editorial_state": "draft_not_independently_reviewed",
+  "modules": [
+    {
+      "id": "metode",
+      "chapter": "fagtradisjoner-teori-og-sinnet",
+      "theory": "psykometri_validitet",
+      "title": "La psychologie comme science",
+      "goal": "Distinguer la mesure, la théorie et les conclusions valides.",
+      "case": "Une école utilise un nouveau questionnaire. Les élèves répondent de façon assez similaire à deux reprises, mais personne n’a vérifié si le questionnaire mesure effectivement ce que l’école souhaite mesurer.",
+      "questions": [
+        {
+          "prompt": "Que nous indiquent avant tout des réponses stables ?",
+          "options": [
+            "Que la mesure peut être fiable.",
+            "Que le questionnaire est valide à des fins diagnostiques.",
+            "Que tous les élèves possèdent les mêmes caractéristiques."
+          ],
+          "correct": 0,
+          "feedback": [
+            "La stabilité est une forme de fidélité de la mesure.",
+            "La validité exige des preuves distinctes.",
+            "Des propriétés de mesure similaires ne signifient pas que les personnes sont identiques."
+          ]
+        },
+        {
+          "prompt": "Que faut-il examiner ensuite ?",
+          "options": [
+            "Uniquement la rapidité avec laquelle les élèves répondent.",
+            "Si l’interprétation du score est valide au regard de l’objectif visé.",
+            "Si tous les scores sont élevés."
+          ],
+          "correct": 1,
+          "feedback": [
+            "La rapidité ne démontre pas à elle seule la validité.",
+            "La validité concerne la justification de l’interprétation et de l’utilisation.",
+            "Des scores élevés ne prouvent pas que le bon construit est mesuré."
+          ]
+        }
+      ],
+      "phenomenon": "bekreftelsesbias",
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "De la caractéristique à la mesure",
+            "paragraphs": [
+              "Les construits psychologiques, comme la concentration et la motivation, ne peuvent pas être observés directement chez une personne. Le chercheur choisit donc des indicateurs observables, par exemple les réponses à des tâches. Un score est le résultat de cette opérationnalisation et non la caractéristique elle-même. Deux instruments distincts peuvent privilégier différentes dimensions d’un même construit.",
+              "Il importe de distinguer la fidélité, qui concerne la cohérence des mesures, de la validité, qui concerne la mesure dans laquelle les données probantes étayent une interprétation et un usage donnés. Un score stable n’est pas nécessairement pertinent."
+            ]
+          },
+          {
+            "title": "Comment évaluer la mesure ?",
+            "paragraphs": [
+              "Imaginez deux thermomètres qui indiquent toujours cinq degrés de trop. Ils peuvent donner des résultats cohérents, mais cet écart rend la mesure trompeuse. Cette analogie montre pourquoi la stabilité seule ne suffit pas ; les construits psychologiques sont en outre plus complexes que la température.",
+              "Cronbach et Meehl ont relié la validité de construit à la théorie et aux relations attendues. Examinez avec quelles autres mesures un questionnaire de concentration devrait être associé, de quelles mesures il devrait se distinguer et comment la langue et le format des tâches pourraient influencer les réponses."
+            ]
+          },
+          {
+            "title": "Lire les résultats avec esprit critique",
+            "paragraphs": [
+              "Dans l’exemple fictif de l’école, un questionnaire donnant des réponses stables n’est qu’une première étape. Il faut justifier l’objectif, examiner les sources d’erreur et évaluer si l’instrument fonctionne équitablement pour les groupes auxquels il est destiné.",
+              "Formulez une affirmation que le résultat peut étayer et une autre qui exige des informations supplémentaires. Délimiter ce que les données de mesure permettent réellement d’affirmer est une compétence scientifique."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://www.jstor.org/stable/1412107",
+          "https://www.ets.org/research/policy_research_reports/publications/article/1951/dblr.html",
+          "https://psychclassics.yorku.ca/Cronbach/construct.htm",
+          "https://www.testingstandards.net/about.html"
+        ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "femfaktormodellen",
+        "shared": "Les deux perspectives utilisent des mesures systématiques pour étudier des caractéristiques qui ne sont pas directement observables. Un profil de réponses multiples peut servir de base à une description théorique.",
+        "difference": "Le modèle des cinq facteurs propose cinq grandes dimensions de traits. La psychométrie examine si un instrument donné étaye réellement une telle interprétation pour l’objectif et l’échantillon concernés.",
+        "synthesis": "Un modèle de traits peut engendrer des hypothèses sur les questions dont les réponses devraient covarier. L’étude de la validité peut remettre le modèle en question si ces relations ne sont pas retrouvées ou si l’instrument mesure autre chose que prévu.",
+        "question": "Un nouveau questionnaire de personnalité donne des réponses très cohérentes. Pourquoi cela ne suffit-il pas à prouver qu’il mesure les dimensions du modèle des cinq facteurs ?",
+        "model_answer": "La cohérence concerne la fidélité. Il faut également des données probantes sur la structure des traits, les relations avec d’autres mesures pertinentes et la justification de l’interprétation pour l’usage envisagé."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "Un questionnaire à l’épreuve",
+        "stages": [
+          {
+            "evidence": "L’école obtient des scores stables à un test destiné à la sélection.",
+            "prompt": "Que faut-il examiner en premier ?",
+            "best": 1,
+            "options": [
+              {
+                "label": "Tester davantage d’élèves.",
+                "feedback": "Un échantillon plus important peut améliorer la précision, mais ne clarifie pas ce que les scores mesurent."
+              },
+              {
+                "label": "Examiner la validité et l’équité de la mesure au regard de l’objectif.",
+                "feedback": "Cela relie l’évaluation à l’interprétation et à l’utilisation effectives des scores."
+              },
+              {
+                "label": "Utiliser les scores parce qu’ils sont stables.",
+                "feedback": "La stabilité ne démontre pas à elle seule la validité de la sélection."
+              }
+            ]
+          },
+          {
+            "evidence": "Les scores covarient avec la vitesse de lecture, mais l’objectif est de mesurer la concentration.",
+            "prompt": "Comment poursuivre ?",
+            "best": 2,
+            "options": [
+              {
+                "label": "Assimiler la vitesse de lecture à la concentration.",
+                "feedback": "Une covariation ne rend pas deux construits identiques."
+              },
+              {
+                "label": "Rejeter toute mesure psychologique.",
+                "feedback": "Un instrument défaillant ne réfute pas toutes les méthodes de mesure."
+              },
+              {
+                "label": "Examiner si les compétences en lecture influencent involontairement la mesure.",
+                "feedback": "Cela fournit une hypothèse précise de validité qui peut être examinée avec d’autres tâches."
+              }
+            ]
+          }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "Qu’ai-je réellement observé et qu’ai-je seulement déduit ?",
+          "Quelles autres observations remettraient en question ma première interprétation ?"
+        ]
+      },
+      "transfer_questions": [
+        {
+          "id": "metode_transfer_01",
+          "prompt": "Un instrument donne des résultats presque identiques lors de deux mesures, mais pourrait mesurer la vitesse de lecture plutôt que l’attention. Que doit examiner le chercheur ?",
+          "options": [
+            "Si l’instrument mesure ce qui est pertinent pour l’objectif, même s’il est stable.",
+            "Si la répétition prouve à elle seule que l’attention est mesurée.",
+            "Si une troisième mesure identique rend la question de la validité superflue."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Exact. Il faut examiner si l’instrument mesure ce qui est pertinent pour l’objectif, même s’il est stable. Cela applique le principe de l’objectif pédagogique.",
+            "Cette réponse tire une conclusion insuffisamment étayée par l’exemple. Il faut examiner si l’instrument mesure ce qui est pertinent pour l’objectif, même s’il est stable.",
+            "Cette réponse tire une conclusion insuffisamment étayée par l’exemple. Il faut examiner si l’instrument mesure ce qui est pertinent pour l’objectif, même s’il est stable."
+          ],
+          "source_module_id": "metode",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "critical_questions": [
+        {
+          "id": "metode_critical_01",
+          "prompt": "Un questionnaire de concentration présente une corrélation test-retest élevée. Le score est aussi étroitement associé à la vitesse de lecture. Quelle est la meilleure démarche suivante ?",
+          "options": [
+            "Augmenter le nombre de répétitions sans examiner ce que le score représente.",
+            "Examiner si le score distingue la concentration des compétences en lecture, à l’aide de mesures indépendantes des deux.",
+            "Exclure tous les participants ayant une faible vitesse de lecture et interpréter la stabilité comme une preuve de validité."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Réexaminez la limite de l’étude. La stabilité ne suffit pas : il faut examiner les explications concurrentes de ce que la mesure saisit.",
+            "La stabilité ne suffit pas : il faut examiner les explications concurrentes de ce que la mesure saisit.",
+            "Réexaminez la limite de l’étude. La stabilité ne suffit pas : il faut examiner les explications concurrentes de ce que la mesure saisit."
+          ],
+          "source_module_id": "metode",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
+    }
+  ]
+}
