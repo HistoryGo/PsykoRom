@@ -677,6 +677,339 @@
           "editorial_state": "draft_not_independently_reviewed"
         }
       ]
+    },
+    {
+      "id": "krise",
+      "chapter": "traume-krise-resiliens-og-omsorg",
+      "theory": "resiliens",
+      "title": "Adversité, soutien et résilience",
+      "goal": "Comprendre l’adaptation dans ses interactions avec les relations et l’environnement.",
+      "case": "Deux personnes fictives connaissent des épreuves similaires, mais disposent de réseaux de soutien et de ressources pratiques très différents.",
+      "questions": [
+        {
+          "prompt": "Quelle perspective convient le mieux ?",
+          "options": [
+            "La résilience est une caractéristique immuable.",
+            "L’adaptation peut dépendre des ressources, des relations et de l’environnement.",
+            "Les deux personnes réagiront nécessairement de la même manière."
+          ],
+          "correct": 1,
+          "feedback": [
+            "La résilience ne constitue pas un classement fixe des personnes.",
+            "La résilience se comprend dans son interaction avec les conditions entourant la personne.",
+            "Des épreuves similaires n’impliquent pas une adaptation identique."
+          ]
+        },
+        {
+          "prompt": "Qu’est-ce qu’une étude observationnelle ne peut pas établir avec certitude à elle seule ?",
+          "options": [
+            "Si les chercheurs ont enregistré le soutien.",
+            "Si les participants ont des expériences différentes.",
+            "Si un facteur particulier a causé un résultat individuel."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Le soutien peut être recensé.",
+            "Des expériences différentes peuvent être observées.",
+            "Une association ne prouve pas à elle seule la causalité."
+          ]
+        }
+      ],
+      "phenomenon": "stressrespons",
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "L’adaptation dans un contexte donné",
+            "paragraphs": [
+              "La résilience concerne les processus d’adaptation face à une adversité importante. Ce concept suppose de préciser la nature de l’adversité étudiée, la période considérée et ce qui est retenu comme indicateur d’adaptation.",
+              "Un enfant peut bien fonctionner dans un domaine et rencontrer des difficultés dans un autre. Les ressources familiales, scolaires et communautaires font partie des conditions de développement. Le concept ne doit donc pas servir à porter un jugement moral sur la force d’une personne."
+            ]
+          },
+          {
+            "title": "Pourquoi suivre le développement dans le temps ?",
+            "paragraphs": [
+              "Les études longitudinales, comme les recherches menées à Kauai, permettent d’examiner l’évolution des trajectoires de développement. Elles peuvent aussi mettre en évidence des relations entre les conditions de vie durant l’enfance, le soutien et les résultats ultérieurs. Le chercheur doit expliciter les critères de risque et de résultat.",
+              "Le fait que le soutien et un résultat particulier soient associés ne signifie pas à lui seul que le soutien a causé ce résultat. D’autres facteurs peuvent influencer les deux, et l’attrition peut modifier la représentativité de l’échantillon."
+            ]
+          },
+          {
+            "title": "De la recherche à l’analyse scientifique",
+            "paragraphs": [
+              "Dans la situation fictive du module, deux personnes affrontent des épreuves similaires, mais disposent de réseaux et de ressources pratiques différents. Une analyse scientifique peut examiner les différences de conditions sans classer les personnes.",
+              "Demandez quelles informations manquent pour comprendre l’évolution dans le temps. N’utilisez pas une brève description de situation pour prédire une trajectoire individuelle ou déterminer l’aide dont une personne a besoin."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://pubmed.ncbi.nlm.nih.gov/11315249/",
+          "https://www.cambridge.org/core/journals/development-and-psychopathology/article/abs/risk-resilience-and-recovery-perspectives-from-the-kauai-longitudinal-study/DC3C3F10587A1A7D04C0310270717B3E"
+        ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "stressvurdering",
+        "shared": "Les deux perspectives étudient l’adversité en relation avec les ressources, les relations et l’environnement. Aucune ne doit être comprise comme un classement moral des personnes.",
+        "difference": "L’évaluation cognitive du stress concerne la manière dont les exigences et les possibilités d’action sont évaluées dans une situation. La recherche sur la résilience examine les trajectoires d’adaptation face à une adversité importante, souvent sur une période plus longue.",
+        "synthesis": "Des évaluations répétées des exigences et des ressources peuvent constituer une explication possible des différences de trajectoires. Le chercheur doit également examiner les conditions réelles et éviter d’attribuer à l’individu la responsabilité de l’adversité.",
+        "question": "Une personne indique disposer de meilleures possibilités de faire face à la situation après une semaine. Cela suffit-il pour conclure à la résilience ?",
+        "model_answer": "Non. Cela peut éclairer une évaluation actuelle du stress, mais la résilience exige des critères définis d’adversité et d’adaptation, ainsi que des informations sur la trajectoire pendant une période pertinente."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "L’adaptation dans deux quartiers",
+        "stages": [
+          {
+            "evidence": "Un projet fictif suit des familles après une inondation ; l’accès aux transports et à l’école varie.",
+            "prompt": "Comment étudier la résilience ?",
+            "best": 0,
+            "options": [
+              {
+                "label": "Définir l’adversité, les ressources et les résultats à plusieurs moments.",
+                "feedback": "Les trajectoires d’adaptation sont ainsi étudiées dans leur contexte."
+              },
+              {
+                "label": "Utiliser un score unique de force personnelle.",
+                "feedback": "Cela peut négliger les ressources et les différentes formes d’adaptation."
+              },
+              {
+                "label": "Enregistrer uniquement la reprise du travail.",
+                "feedback": "Le travail est un résultat possible, mais ne donne pas une image complète."
+              }
+            ]
+          },
+          {
+            "evidence": "Les familles bénéficiant de soutien fonctionnent mieux, mais disposaient aussi de ressources économiques plus importantes avant l’inondation.",
+            "prompt": "Quelle conclusion est défendable ?",
+            "best": 1,
+            "options": [
+              {
+                "label": "Le soutien explique toute la différence.",
+                "feedback": "Les ressources antérieures peuvent influencer à la fois le soutien et le fonctionnement."
+              },
+              {
+                "label": "Présenter l’association et examiner les différences initiales ainsi que l’attrition.",
+                "feedback": "Cela rend visibles les explications alternatives dans les données observationnelles."
+              },
+              {
+                "label": "Le soutien est donc sans importance.",
+                "feedback": "La confusion des facteurs limite l’interprétation causale, et non la pertinence de l’association."
+              }
+            ]
+          }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "Quelles ressources et conditions concrètes ont changé ?",
+          "Quels aspects distincts de la vie quotidienne faut-il différencier pour décrire le changement ?"
+        ]
+      },
+      "transfer_questions": [
+        {
+          "id": "krise_transfer_01",
+          "prompt": "Deux quartiers subissent la même inondation, mais disposent d’un accès différent aux transports et au soutien. Quelle hypothèse est défendable ?",
+          "options": [
+            "Un même événement entraîne nécessairement la même trajectoire.",
+            "Les ressources et les relations peuvent contribuer à des trajectoires d’adaptation différentes.",
+            "Une adaptation différente démontre à elle seule des différences de force personnelle."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Cette réponse tire une conclusion insuffisamment étayée par l’exemple. Les ressources et les relations peuvent contribuer à des trajectoires d’adaptation différentes.",
+            "Exact. Les ressources et les relations peuvent contribuer à des trajectoires d’adaptation différentes. Cela applique le principe de l’objectif pédagogique.",
+            "Cette réponse tire une conclusion insuffisamment étayée par l’exemple. Les ressources et les relations peuvent contribuer à des trajectoires d’adaptation différentes."
+          ],
+          "source_module_id": "krise",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "critical_questions": [
+        {
+          "id": "krise_critical_01",
+          "prompt": "Après une catastrophe naturelle, les personnes disposant d’un bon soutien social présentent en moyenne de meilleurs résultats. Qu’est-ce qui renforcerait une étude du rôle du soutien ?",
+          "options": [
+            "Comparer les résultats à un seul moment et attribuer toute la différence au soutien.",
+            "Utiliser le nombre de connaissances comme unique mesure du soutien et de l’adaptation.",
+            "Documenter le soutien et les résultats dans le temps, ainsi que les ressources et les épreuves antérieures, et examiner les explications alternatives."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Réexaminez la limite de l’étude. Une association peut résulter de plusieurs facteurs ; l’ordre temporel et les facteurs contextuels pertinents sont importants.",
+            "Réexaminez la limite de l’étude. Une association peut résulter de plusieurs facteurs ; l’ordre temporel et les facteurs contextuels pertinents sont importants.",
+            "Une association peut résulter de plusieurs facteurs ; l’ordre temporel et les facteurs contextuels pertinents sont importants."
+          ],
+          "source_module_id": "krise",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
+    },
+    {
+      "id": "helse",
+      "chapter": "psykisk-helse-institusjoner-og-behandling",
+      "theory": "biopsykososial_modell",
+      "title": "Santé mentale et modèles psychologiques",
+      "goal": "Comprendre différents niveaux d’explication sans procéder à une évaluation individuelle.",
+      "case": "Une personne fictive dort mal pendant une période de travail intense, de routines irrégulières et de faible soutien social.",
+      "questions": [
+        {
+          "prompt": "Quelle question correspond au modèle biopsychosocial ?",
+          "options": [
+            "Quels facteurs biologiques, psychologiques et sociaux peut-on étudier ?",
+            "Quel facteur unique est nécessairement la cause ?",
+            "Quel diagnostic en découle automatiquement ?"
+          ],
+          "correct": 0,
+          "feedback": [
+            "Le modèle ouvre plusieurs niveaux d’analyse qui doivent être étudiés.",
+            "Le modèle ne fournit pas une cause toute faite.",
+            "Une description aussi brève ne permet pas de poser un diagnostic."
+          ]
+        },
+        {
+          "prompt": "Quelle est la limite du modèle ?",
+          "options": [
+            "Il ne peut pas servir à formuler des questions de recherche.",
+            "Il ne précise pas la contribution de chaque facteur dans une situation particulière.",
+            "Il exclut les facteurs sociaux."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Le modèle peut aider à formuler des questions.",
+            "Les explications concrètes exigent des études spécifiques.",
+            "Les facteurs sociaux font partie du modèle."
+          ]
+        }
+      ],
+      "phenomenon": "affektregulering",
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "Trois niveaux dans une même question",
+            "paragraphs": [
+              "Le modèle biopsychosocial d’Engel invite à étudier conjointement les facteurs biologiques, psychologiques et sociaux. Les processus corporels, les expériences et les attentes, les relations et les conditions matérielles offrent différentes voies pour étudier un phénomène.",
+              "Le modèle constitue un cadre pour formuler des questions. Il ne fournit pas automatiquement une explication causale et n’indique pas que chaque niveau contribue dans la même mesure à toutes les situations."
+            ]
+          },
+          {
+            "title": "D’une perspective large à une hypothèse testable",
+            "paragraphs": [
+              "Pour examiner une question précise, le chercheur doit définir ce qui sera observé. Dans un exemple fictif concernant le sommeil, il peut s’agir des habitudes de sommeil, des préoccupations rapportées et des horaires de travail. Les variables doivent être mesurées d’une manière adaptée à la question.",
+              "Une étude peut examiner les associations entre ces facteurs. L’évaluation du sens de la causalité nécessite une justification supplémentaire et un protocole approprié. La pertinence de plusieurs niveaux ne signifie pas que tous ont été confirmés comme causes."
+            ]
+          },
+          {
+            "title": "Distinguer l’analyse de l’évaluation individuelle",
+            "paragraphs": [
+              "La personne fictive du module dort mal pendant une période de conditions de travail exigeantes. Il est possible de formuler des questions à plusieurs niveaux, mais les informations ne permettent pas de poser un diagnostic.",
+              "Proposez une hypothèse de recherche délimitée et décrivez ce qu’il faudrait mesurer pour l’examiner. Il s’agit d’un exercice d’utilisation du modèle, et non d’une évaluation de la santé ou des besoins thérapeutiques d’une personne réelle."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://pubmed.ncbi.nlm.nih.gov/847460/"
+        ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "humanistisk_psykologi",
+        "shared": "Les deux perspectives permettent d’étudier la personne au-delà d’une description étroite des symptômes. Les expériences et les relations peuvent contribuer à la compréhension.",
+        "difference": "Le modèle biopsychosocial organise les questions aux niveaux biologique, psychologique et social. La psychologie humaniste accorde une attention particulière à l’expérience subjective, au sens et aux possibilités de développement.",
+        "synthesis": "Un projet peut étudier les habitudes de sommeil, les conditions de travail et le sens perçu dans une même situation. Les concepts humanistes peuvent contribuer à formuler des questions précises sur l’expérience, tandis que le cadre biopsychosocial organise plusieurs niveaux d’explication.",
+        "question": "Un service fictif enregistre une amélioration du sommeil et un plus grand sentiment d’être respecté après un changement. Cela prouve-t-il une cause commune ?",
+        "model_answer": "Non. Les deux mesures décrivent des résultats différents. Examinez l’ordre temporel, les autres changements et les conditions de comparaison avant de tirer des conclusions causales."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "Une réunion de recherche pluridisciplinaire",
+        "stages": [
+          {
+            "evidence": "Un groupe fictif étudie le sommeil dans une entreprise fonctionnant en horaires postés.",
+            "prompt": "Quel dispositif correspond le mieux au modèle ?",
+            "best": 2,
+            "options": [
+              {
+                "label": "Mesurer uniquement les horaires de travail.",
+                "feedback": "Cela éclaire un facteur, mais pas plusieurs niveaux d’explication."
+              },
+              {
+                "label": "Supposer que les préoccupations constituent toute la cause.",
+                "feedback": "Le modèle ne fournit pas une explication causale prédéterminée."
+              },
+              {
+                "label": "Enregistrer séparément les habitudes de sommeil, les préoccupations et les conditions de travail.",
+                "feedback": "Cela traduit plusieurs niveaux en variables de recherche concrètes."
+              }
+            ]
+          },
+          {
+            "evidence": "Les horaires de travail et les préoccupations covarient avec le sommeil ; toutes les mesures ont été effectuées simultanément.",
+            "prompt": "Comment le chercheur doit-il poursuivre ?",
+            "best": 0,
+            "options": [
+              {
+                "label": "Examiner différents ordres temporels possibles à l’aide de mesures répétées.",
+                "feedback": "Cela fournit une meilleure base pour étudier les interactions et leur direction."
+              },
+              {
+                "label": "Répartir également la causalité entre les trois niveaux.",
+                "feedback": "Le cadre ne fixe aucune répartition en pourcentages."
+              },
+              {
+                "label": "Poser un diagnostic pour le groupe.",
+                "feedback": "Les mesures de groupe ne permettent pas d’établir un diagnostic individuel."
+              }
+            ]
+          }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "Quels facteurs corporels, psychologiques et sociaux convient-il de distinguer ?",
+          "Qu’est-ce que j’ignore concernant les interactions entre ces facteurs ?"
+        ]
+      },
+      "transfer_questions": [
+        {
+          "id": "helse_transfer_01",
+          "prompt": "Un projet de recherche sur les difficultés de sommeil relève à la fois des exigences professionnelles et des différences physiologiques. Comment utiliser le modèle biopsychosocial ?",
+          "options": [
+            "Attribuer exactement le même poids causal à tous les niveaux.",
+            "Choisir un niveau et ignorer les autres.",
+            "Examiner plusieurs niveaux d’explication sans fixer à l’avance les causes individuelles."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Cette réponse tire une conclusion insuffisamment étayée par l’exemple. Il faut examiner plusieurs niveaux d’explication sans fixer à l’avance les causes individuelles.",
+            "Cette réponse tire une conclusion insuffisamment étayée par l’exemple. Il faut examiner plusieurs niveaux d’explication sans fixer à l’avance les causes individuelles.",
+            "Exact. Il faut examiner plusieurs niveaux d’explication sans fixer à l’avance les causes individuelles. Cela applique le principe de l’objectif pédagogique."
+          ],
+          "source_module_id": "helse",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "critical_questions": [
+        {
+          "id": "helse_critical_01",
+          "prompt": "Une étude trouve une association entre l’environnement de travail, le sommeil et les symptômes. Comment examiner une explication biopsychosociale avec le plus de précision ?",
+          "options": [
+            "Formuler des hypothèses testables sur les interactions et distinguer l’association de l’établissement des causes individuelles.",
+            "Donner le même poids aux variables biologiques et sociales indépendamment des résultats.",
+            "Retenir le facteur présentant la corrélation simple la plus forte comme explication complète."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Plusieurs niveaux d’explication exigent des hypothèses concrètes, et non une pondération prédéterminée ou une explication unique et totale.",
+            "Réexaminez la limite de l’étude. Plusieurs niveaux d’explication exigent des hypothèses concrètes, et non une pondération prédéterminée ou une explication unique et totale.",
+            "Réexaminez la limite de l’étude. Plusieurs niveaux d’explication exigent des hypothèses concrètes, et non une pondération prédéterminée ou une explication unique et totale."
+          ],
+          "source_module_id": "helse",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
     }
   ]
 }
