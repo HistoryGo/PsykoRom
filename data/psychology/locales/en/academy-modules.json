@@ -4660,6 +4660,370 @@
           "editorial_state": "draft_not_independently_reviewed"
         }
       ]
+    },
+    {
+      "id": "fordypning_sosial_laring",
+      "chapter": "utvikling-oppvekst-og-laring",
+      "theory": "sosial_laring",
+      "title": "Observational learning and self-efficacy",
+      "goal": "Distinguish observing other people's actions from expectations about one's own ability to perform a task.",
+      "case": "In a fictional learning workshop, students watch a demonstration of a construction task. Their subsequent actions and expectations about what they can accomplish are recorded.",
+      "level": "advanced",
+      "questions": [
+        {
+          "prompt": "What does observational learning investigate?",
+          "options": [
+            "How learning can occur by watching others.",
+            "Whether students automatically copy everything they see.",
+            "Whether learning always requires direct reinforcement first."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Observation can contribute to learning before direct reinforcement.",
+            "Imitation is not automatic and depends on conditions.",
+            "Direct reinforcement is not necessary for every form of learning."
+          ]
+        },
+        {
+          "prompt": "What does self-efficacy concern?",
+          "options": [
+            "A definitive measure of the whole personality.",
+            "The expectation of being able to perform a specific task.",
+            "Proof that the task has already been mastered."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Self-efficacy is task-specific.",
+            "Expectations of successful performance can be investigated separately.",
+            "Expectations and actual performance must be distinguished."
+          ]
+        },
+        {
+          "prompt": "How can researchers assess whether the result applies in another school?",
+          "options": [
+            "Assume identical behavior.",
+            "Use only the duration of the demonstration.",
+            "Test the hypotheses in the new learning environment."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Results depend on the task and context, among other factors.",
+            "Duration alone provides no evidence of transfer.",
+            "New environments require separate investigations."
+          ]
+        }
+      ],
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "Learning by observing others",
+            "paragraphs": [
+              "Bandura's research challenged the view that learning always requires the individual to experience a particular consequence of an action first. Through observation, a person can acquire information about how others perform a task and subsequently try the action themselves.",
+              "However, learning a procedure and performing it are different. A student may understand how a peer solves a task without demonstrating the same procedure in the current situation."
+            ]
+          },
+          {
+            "title": "What do modeling experiments demonstrate?",
+            "paragraphs": [
+              "In 1961, Bandura, Ross and Ross investigated how children imitated the actions of adult models under specific experimental conditions. Comparing groups can provide information about the influence of the model when other conditions are sufficiently similar.",
+              "The experiment does not establish that all observed behavior is imitated or that one brief encounter with a model determines a child's future actions. Transfer to other environments, tasks and times requires separate investigations."
+            ]
+          },
+          {
+            "title": "Self-efficacy as a distinct concept",
+            "paragraphs": [
+              "Bandura later developed the concept of self-efficacy to describe expectations about one's ability to perform specific actions. It is not equivalent to a general evaluation of self-worth or a certain prediction of successful performance.",
+              "In a hypothetical learning situation, researchers can measure expectations of mastering a specific task and actual performance separately. Discuss why prior experience, task difficulty and available support should inform interpretation."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://pubmed.ncbi.nlm.nih.gov/13864605/",
+          "https://pubmed.ncbi.nlm.nih.gov/847061/"
+        ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "behaviorisme",
+        "shared": "Both theories investigate how experience and environmental conditions can influence learning and the performance of an action.",
+        "difference": "Social learning includes observation of others and task-specific self-efficacy. Operant learning examines how consequences following one's own actions influence their subsequent frequency.",
+        "synthesis": "A participant may learn a procedure through demonstration but choose to perform it only when circumstances provide an opportunity. Observed skills and subsequent frequency of action are different outcomes.",
+        "question": "Two students have watched the same demonstration. One performs the task and the other does not. Does this prove that only one has learned?",
+        "model_answer": "No. Learning and performance must be investigated separately, for example through a later task under equivalent conditions. Measure expectations of successful performance as well, and consider possible effects of consequences."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "The demonstration",
+        "stages": [
+          {
+            "evidence": "Students in a fictional workshop watch a model complete a construction task; others receive instructions alone.",
+            "prompt": "What should the researcher record?",
+            "best": 2,
+            "options": [
+              {
+                "label": "Only whether the students like the model.",
+                "feedback": "This is insufficient for investigating learning or performance."
+              },
+              {
+                "label": "Only previous school grades.",
+                "feedback": "These may be relevant background data but do not measure learning in the task."
+              },
+              {
+                "label": "Initial independent performance and subsequent self-efficacy under equivalent conditions.",
+                "feedback": "This distinguishes observed learning from expectations of mastering the task."
+              }
+            ]
+          },
+          {
+            "evidence": "A student completes the task correctly after the demonstration but still expects to fail next time.",
+            "prompt": "What does this mean?",
+            "best": 0,
+            "options": [
+              {
+                "label": "Skill and self-efficacy are distinct, although they can influence each other.",
+                "feedback": "This illustrates why performance and expectations should be recorded separately."
+              },
+              {
+                "label": "The student has not actually learned anything.",
+                "feedback": "The recorded performance provides evidence of a skill under the current conditions."
+              },
+              {
+                "label": "Self-efficacy is an immutable personality trait.",
+                "feedback": "The concept concerns expectations of mastering specific actions in a particular context."
+              }
+            ]
+          }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "What was observed in others, and what was tried independently?",
+          "How do I distinguish performance from the expectation of mastering the task?"
+        ]
+      },
+      "transfer_questions": [
+        {
+          "id": "fordypning_sosial_laring_transfer_01",
+          "prompt": "A student watches a peer demonstrate a task but doubts their own ability to perform it. What distinction is central?",
+          "options": [
+            "Observation is the same as confidence in one's ability to succeed.",
+            "Low self-efficacy proves that nothing has been learned.",
+            "Observational learning and expectations of one's own ability to succeed are distinct."
+          ],
+          "correct": 2,
+          "feedback": [
+            "This option draws a conclusion not sufficiently supported by the example. Observational learning and expectations of one's own ability to succeed are distinct.",
+            "This option draws a conclusion not sufficiently supported by the example. Observational learning and expectations of one's own ability to succeed are distinct.",
+            "Correct. Observational learning and expectations of one's own ability to succeed are distinct. This applies the principle from the module's learning goal."
+          ],
+          "source_module_id": "fordypning_sosial_laring",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "critical_questions": [
+        {
+          "id": "fordypning_sosial_laring_critical_01",
+          "prompt": "Students become more confident in their abilities after watching a demonstration. What is missing when assessing whether the skill has also been learned?",
+          "options": [
+            "An independent performance task, possibly repeated later.",
+            "Another measure of confidence in their abilities alone.",
+            "An assessment of how engaged the students appeared during the demonstration."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Self-efficacy and actual task performance are different outcomes.",
+            "Reconsider the limitation of the investigation. Self-efficacy and actual task performance are different outcomes.",
+            "Reconsider the limitation of the investigation. Self-efficacy and actual task performance are different outcomes."
+          ],
+          "source_module_id": "fordypning_sosial_laring",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
+    },
+    {
+      "id": "fordypning_identitet",
+      "chapter": "utvikling-oppvekst-og-laring",
+      "theory": "identitetsutvikling_erikson_marcia",
+      "title": "Identity, exploration and commitment",
+      "goal": "Understand identity concepts as research tools rather than labels for individuals.",
+      "case": "A fictional longitudinal study follows young adults' accounts of educational choices and worldviews through several interviews.",
+      "level": "advanced",
+      "questions": [
+        {
+          "prompt": "Which questions are appropriate for identity research?",
+          "options": [
+            "Which fixed type each participant belongs to.",
+            "Which possibilities are explored and what participants choose to stand for.",
+            "Which diagnosis follows from a single choice."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Research concepts should not be used as fixed labels for individuals.",
+            "Exploration and commitment are relevant concepts.",
+            "Identity choices are not diagnostic criteria."
+          ]
+        },
+        {
+          "prompt": "Why conduct several rounds of interviews?",
+          "options": [
+            "To ensure that nobody changes their mind.",
+            "To force everyone into the same developmental plan.",
+            "To investigate change and stability over time."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Change is precisely something the study can investigate.",
+            "Development does not follow one fixed plan.",
+            "Repeated interviews can illuminate both change and continuity."
+          ]
+        },
+        {
+          "prompt": "What is a defensible interpretation of a single interview?",
+          "options": [
+            "A limited insight into the person's account of their situation.",
+            "A definitive lifelong identity status.",
+            "A universal rule for everyone of the same age."
+          ],
+          "correct": 0,
+          "feedback": [
+            "The interview provides context-specific material.",
+            "A brief conversation does not establish a permanent status.",
+            "Development and experience can vary."
+          ]
+        }
+      ],
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "Identity as a developmental question",
+            "paragraphs": [
+              "Erikson described identity development as a psychosocial issue in which people engage with roles, values and possible futures. Marcia developed a more specific way to investigate such processes through the dimensions of exploration and commitment.",
+              "Exploration describes how alternatives are examined, whereas commitment concerns whether a person has adopted or invested in a choice. These concepts must be linked to specific life domains rather than used to describe the entire person."
+            ]
+          },
+          {
+            "title": "From theory to research operationalization",
+            "paragraphs": [
+              "Marcia's 1966 study used interviews and criteria to describe patterns of exploration and commitment. The four identity statuses represent different combinations of these dimensions, not four immutable types of people.",
+              "The original sample consisted of male students. Researchers seeking to apply the model to other groups or life stages must investigate whether the criteria work in the relevant cultural and social contexts."
+            ]
+          },
+          {
+            "title": "Continuity and new possibilities",
+            "paragraphs": [
+              "A person may have committed to an educational path while continuing to explore other aspects of identity. New relationships, experiences and changing life circumstances may reopen earlier questions. More recent identity research investigates such trajectories over time.",
+              "Describe two fictional developmental trajectories involving different choices across life domains. Use the model to analyze the processes without permanently labeling real people or assuming that everyone follows the same developmental timetable."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://search.worldcat.org/title/Identity-%3A-youth-and-crisis/oclc/204288",
+          "https://pubmed.ncbi.nlm.nih.gov/5939604/",
+          "https://www.tandfonline.com/servlet/linkout?type=Scholix&url=https%3A%2F%2Fdx.doi.org%2F10.1037%252Fh0023281",
+          "https://pubmed.ncbi.nlm.nih.gov/34820948/"
+        ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "sosial_identitet",
+        "shared": "Both theoretical traditions examine how self-understanding develops in relation to others and how social contexts can influence identity.",
+        "difference": "Erikson and Marcia investigate personal exploration and commitments during development, among other topics. Social identity theory examines how group membership and categorization shape self-understanding and judgments.",
+        "synthesis": "A new group membership may provide opportunities to explore interests and values, while earlier commitments may influence which communities seem relevant. These are possible connections that can be investigated over time.",
+        "question": "A student changes her course of study while joining a new community. What information is needed to distinguish the perspectives?",
+        "model_answer": "Investigate exploration and commitment relating to education, and measure group membership and identification separately. Simultaneous changes do not establish that the group caused the educational choice."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "Choices across the life course",
+        "stages": [
+          {
+            "evidence": "A fictional interview study follows students who are exploring different educational options.",
+            "prompt": "How should Marcia's model be applied?",
+            "best": 1,
+            "options": [
+              {
+                "label": "Assign each student one permanent identity category.",
+                "feedback": "The model describes patterns in specific domains, not the whole person."
+              },
+              {
+                "label": "Investigate exploration and commitment at several points in time.",
+                "feedback": "This treats identity development as a process that can change."
+              },
+              {
+                "label": "Measure age alone.",
+                "feedback": "Age alone does not establish exploration or commitment."
+              }
+            ]
+          },
+          {
+            "evidence": "A student has made an educational choice but continues to explore their political values.",
+            "prompt": "What is the most academically precise interpretation?",
+            "best": 2,
+            "options": [
+              {
+                "label": "The person must have the same status in every domain.",
+                "feedback": "Identity processes can vary across life domains."
+              },
+              {
+                "label": "The educational choice proves that development is complete.",
+                "feedback": "New experiences can alter earlier commitments."
+              },
+              {
+                "label": "Distinguish the two life domains and follow the processes over time.",
+                "feedback": "This avoids reducing complex identity development to a fixed label."
+              }
+            ]
+          }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "Which specific life domain does the exploration or choice concern?",
+          "What remains open without my needing to define my entire identity?"
+        ]
+      },
+      "transfer_questions": [
+        {
+          "id": "fordypning_identitet_transfer_01",
+          "prompt": "A longitudinal study investigates changing educational choices and values. Why are multiple measurement points useful?",
+          "options": [
+            "They can illuminate exploration, commitment and change over time.",
+            "They make it possible to assign each participant a fixed identity type.",
+            "They make alternative explanations unnecessary."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Correct. They can illuminate exploration, commitment and change over time. This applies the principle from the module's learning goal.",
+            "This option draws a conclusion not sufficiently supported by the example. They can illuminate exploration, commitment and change over time.",
+            "This option draws a conclusion not sufficiently supported by the example. They can illuminate exploration, commitment and change over time."
+          ],
+          "source_module_id": "fordypning_identitet",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "critical_questions": [
+        {
+          "id": "fordypning_identitet_critical_01",
+          "prompt": "An interview suggests strong commitments in one life domain. How can researchers investigate whether this is stable and applies to other domains?",
+          "options": [
+            "Classify the participant once and use the category as a fixed characteristic.",
+            "Conduct further interviews over time with separate questions about different life domains.",
+            "Ask for more details in the same interview and assume that the trajectory has been established."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Reconsider the limitation of the investigation. Identity can vary across life domains and over time; one observation is limited.",
+            "Identity can vary across life domains and over time; one observation is limited.",
+            "Reconsider the limitation of the investigation. Identity can vary across life domains and over time; one observation is limited."
+          ],
+          "source_module_id": "fordypning_identitet",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
     }
   ]
 }
