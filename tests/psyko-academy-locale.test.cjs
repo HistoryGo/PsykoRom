@@ -120,3 +120,41 @@ test("English program loading uses local public data, retries and caches",async(
  assert.equal(await api.loadAcademyProgram("fr",p,e,fetcher,root),null);
  assert.equal(seen.length,1);
 });
+
+test("English advanced studies preserve all research tasks, assessment keys and module links",()=>{
+ const original=read("psykoakademiet.json").advanced_studies,file=read("locales/en/academy-advanced.json");
+ const before=JSON.stringify(original),bundle=api.combineAcademyAdvanced("en",original,file);
+ assert.equal(bundle.byId.size,12);
+ assert.equal(bundle.projects.reduce((n,p)=>n+p.tasks.length,0),36);
+ assert.equal(bundle.projects.reduce((n,p)=>n+p.module_ids.length,0),44);
+ for(const [i,p] of bundle.projects.entries()){
+  assert.equal(p.id,original[i].id);
+  assert.deepEqual(p.module_ids,original[i].module_ids);
+  assert.deepEqual(p.tasks.map(t=>t.correct),original[i].tasks.map(t=>t.correct));
+ }
+ assert.equal(JSON.stringify(original),before);
+});
+test("Advanced loader rejects missing studies, changed keys, links and incomplete translations",()=>{
+ const original=read("psykoakademiet.json").advanced_studies,file=read("locales/en/academy-advanced.json");
+ const validate=x=>api.combineAcademyAdvanced("en",original,x);
+ for(const mutate of [
+  x=>x.advanced_studies.pop(),
+  x=>x.advanced_studies[0].tasks[0].correct=2,
+  x=>x.advanced_studies[0].module_ids[0]="other",
+  x=>x.advanced_studies[0].tasks[0].criterion="",
+  x=>x.advanced_studies[0].model=original[0].model,
+  x=>x.editorial_state="approved"
+ ]){const x=JSON.parse(JSON.stringify(file));mutate(x);assert.throws(()=>validate(x));}
+ assert.throws(()=>api.combineAcademyAdvanced("fr",original,file));
+});
+test("Advanced study loading is local, retryable and cached",async()=>{
+ const original=read("psykoakademiet.json").advanced_studies,file=read("locales/en/academy-advanced.json"),seen=[],root="https://example.test/Psyko/";
+ await assert.rejects(api.loadAcademyAdvanced("en",original,async()=>({ok:false,status:404}),root));
+ const fetcher=async url=>{seen.push(url);return {ok:true,json:async()=>file};};
+ const first=await api.loadAcademyAdvanced("en",original,fetcher,root);
+ assert.equal(first,await api.loadAcademyAdvanced("en",original,fetcher,root));
+ assert.equal(first.byId.size,12);
+ assert.deepEqual(seen,[root+"data/psychology/locales/en/academy-advanced.json"]);
+ assert.equal(await api.loadAcademyAdvanced("fr",original,fetcher,root),null);
+ assert.equal(seen.length,1);
+});
