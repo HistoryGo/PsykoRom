@@ -3932,6 +3932,370 @@
           "editorial_state": "draft_not_independently_reviewed"
         }
       ]
+    },
+    {
+      "id": "fordypning_humanisme",
+      "chapter": "fagtradisjoner-teori-og-sinnet",
+      "theory": "humanistisk_psykologi",
+      "title": "Psychologie humaniste et sens",
+      "goal": "Distinguer l’expérience subjective, les modèles théoriques des besoins et les données empiriques.",
+      "case": "Un groupe de recherche fictif compare des témoignages sur le sens de la vie étudiante avec la théorie des besoins de Maslow et la perspective relationnelle de Rogers.",
+      "level": "advanced",
+      "questions": [
+        {
+          "prompt": "Quel est un thème central de la psychologie humaniste ?",
+          "options": [
+            "Uniquement les temps de réaction observables.",
+            "Une classification fixe de toutes les personnes.",
+            "L’expérience subjective, le sens et les relations."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Le seul temps de réaction ne couvre pas les questions abordées par cette tradition.",
+            "Cette tradition ne peut être réduite à une telle classification.",
+            "L’expérience, la motivation et les relations sont des thèmes centraux."
+          ]
+        },
+        {
+          "prompt": "Comment présenter la hiérarchie des besoins de Maslow ?",
+          "options": [
+            "Comme une théorie influente et non comme une succession d’étapes universellement confirmée.",
+            "Comme un programme de développement obligatoire.",
+            "Comme un formulaire diagnostique."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Il faut distinguer l’importance historique des données empiriques.",
+            "Il n’est pas démontré que les besoins suivent la même succession chez tout le monde.",
+            "La théorie des besoins n’est pas un manuel diagnostique."
+          ]
+        },
+        {
+          "prompt": "Que faut-il distinguer pour évaluer la contribution de Rogers ?",
+          "options": [
+            "Toutes les théories de toutes les recherches.",
+            "Les conditions relationnelles proposées des études sur l’efficacité réelle des traitements.",
+            "L’expérience subjective de toute investigation scientifique."
+          ],
+          "correct": 1,
+          "feedback": [
+            "La théorie et la recherche peuvent être comparées plutôt que totalement isolées.",
+            "Une condition théorique ne prouve pas qu’elle suffit dans chaque parcours thérapeutique.",
+            "L’expérience subjective peut être étudiée systématiquement."
+          ]
+        }
+      ],
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "L’expérience subjective comme point de départ",
+            "paragraphs": [
+              "La psychologie humaniste met l’accent sur l’expérience de la personne, le sens et les possibilités de développement. L’approche centrée sur la personne de Rogers étudie comment l’empathie, l’acceptation et l’authenticité peuvent contribuer à une relation d’aide. La théorie motivationnelle de Maslow s’intéresse davantage aux besoins humains.",
+              "Ces deux contributions partagent un intérêt pour l’expérience humaine, mais ne constituent pas une même théorie. Une comparaison scientifique doit examiner les phénomènes que chaque perspective cherche à expliquer et les concepts qu’elle mobilise."
+            ]
+          },
+          {
+            "title": "De l’idéal à l’affirmation testable",
+            "paragraphs": [
+              "En 1957, Rogers a formulé des conditions théoriques du changement thérapeutique. Cependant, la description d’une interaction souhaitable ne prouve pas en elle-même que ces conditions sont toujours nécessaires ou suffisantes pour obtenir un résultat particulier.",
+              "La hiérarchie des besoins de Maslow peut servir à discuter de la motivation, mais elle ne doit pas être comprise comme une échelle fixe que chacun doit gravir. Il faut définir et opérationnaliser les besoins, le sens et le développement personnel pour pouvoir les étudier empiriquement."
+            ]
+          },
+          {
+            "title": "Différentes formes de connaissances",
+            "paragraphs": [
+              "Les entretiens qualitatifs peuvent éclairer la manière dont les personnes décrivent le sens et les relations. Les observations systématiques et les études d’efficacité peuvent examiner d’autres questions relatives aux interactions et au changement. Ces méthodes se complètent lorsque les questions de recherche restent clairement distinctes.",
+              "Dans un cas pédagogique fictif, l’apprenant peut proposer des moyens d’étudier séparément le respect ressenti et la participation effective. L’exercice ne doit pas servir à évaluer le niveau de développement d’une personne réelle ni à choisir un traitement."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://dictionary.apa.org/humanistic-perspective",
+          "https://doi.org/10.1037/h0045357",
+          "https://doi.org/10.1037/h0054346"
+        ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "behaviorisme",
+        "shared": "Les deux traditions peuvent étudier des conditions pertinentes pour le développement humain et le changement, mais elles emploient des concepts et des questions explicatives différents.",
+        "difference": "Le béhaviorisme étudie les actions observables et les conditions d’apprentissage. La psychologie humaniste met notamment l’accent sur l’expérience subjective, le sens et la qualité des relations.",
+        "synthesis": "Une situation pédagogique peut être étudiée en enregistrant les modifications de la participation et en demandant aux apprenants comment ils vivent le respect et le sens. Aucun de ces types de données ne peut simplement remplacer l’autre.",
+        "question": "Un apprenant participe plus souvent après une modification de l’enseignement. Cela suffit-il pour conclure à une augmentation du sens ressenti ?",
+        "model_answer": "Non. La participation enregistrée montre une modification du comportement. Le vécu de l’apprenant doit être étudié séparément, et toute affirmation causale sur le changement exige des conditions comparables."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "Sens et participation",
+        "stages": [
+          {
+            "evidence": "Un enseignant fictif modifie le format des échanges pour donner aux apprenants davantage de possibilités de décrire leurs propres objectifs.",
+            "prompt": "Que doit examiner l’évaluation ?",
+            "best": 0,
+            "options": [
+              {
+                "label": "Le respect ressenti, le sens et la participation effective comme mesures distinctes.",
+                "feedback": "Cela relie l’expérience subjective aux circonstances observables sans les confondre."
+              },
+              {
+                "label": "Uniquement le nombre de présences des apprenants.",
+                "feedback": "La présence seule ne révèle pas comment l’apprenant vit la relation."
+              },
+              {
+                "label": "Si tous les apprenants correspondent à une seule hiérarchie des besoins.",
+                "feedback": "La théorie n’établit pas une succession fixe et universelle."
+              }
+            ]
+          },
+          {
+            "evidence": "La participation augmente, mais les expériences varient considérablement.",
+            "prompt": "Que devrait conclure le groupe de recherche ?",
+            "best": 1,
+            "options": [
+              {
+                "label": "Le nouveau format a le même effet sur tout le monde.",
+                "feedback": "Une moyenne masque la diversité des expériences du changement."
+              },
+              {
+                "label": "Étudier cette diversité et distinguer l’expérience de l’efficacité documentée.",
+                "feedback": "Cela permet d’évaluer plusieurs dimensions de l’environnement d’apprentissage."
+              },
+              {
+                "label": "Les théories de Maslow et de Rogers sont donc identiques.",
+                "feedback": "Elles abordent des questions différentes concernant la motivation et les relations."
+              }
+            ]
+          }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "Comment décrire avec ses propres mots le sens et le respect ressenti ?",
+          "Qu’est-ce qui permettrait de distinguer le sens rapporté de la participation observable ?"
+        ]
+      },
+      "transfer_questions": [
+        {
+          "id": "fordypning_humanisme_transfer_01",
+          "prompt": "Un cours présente le modèle des besoins de Maslow comme une théorie historiquement influente. Quelle précision est importante ?",
+          "options": [
+            "Tout le monde doit satisfaire chaque niveau dans exactement le même ordre.",
+            "Le modèle n’est pas une succession fixe universellement documentée pour toutes les personnes.",
+            "L’influence historique de la théorie prouve son application universelle."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Cette option tire une conclusion insuffisamment étayée. Le modèle n’est pas une succession fixe universellement documentée.",
+            "Exact. Le modèle n’est pas une succession fixe universellement documentée pour toutes les personnes. Cela applique le principe de l’objectif pédagogique du module.",
+            "Cette option tire une conclusion insuffisamment étayée. Le modèle n’est pas une succession fixe universellement documentée."
+          ],
+          "source_module_id": "fordypning_humanisme",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "critical_questions": [
+        {
+          "id": "fordypning_humanisme_critical_01",
+          "prompt": "Des entretiens montrent que les participants apprécient le sens et la reconnaissance dans un échange de soutien. Que permettent d’étayer ces données ?",
+          "options": [
+            "Que l’échange a démontré son efficacité sur tous les résultats de santé pertinents.",
+            "Qu’une succession universelle particulière de besoins a été établie empiriquement.",
+            "Un éclairage sur le vécu des participants ; les affirmations sur l’efficacité thérapeutique exigent d’autres données de recherche."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Reconsidérez les limites de l’étude. Les témoignages sur l’expérience et les études d’efficacité répondent à des questions différentes.",
+            "Reconsidérez les limites de l’étude. Les témoignages sur l’expérience et les études d’efficacité répondent à des questions différentes.",
+            "Les témoignages sur l’expérience et les études d’efficacité répondent à des questions différentes."
+          ],
+          "source_module_id": "fordypning_humanisme",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
+    },
+    {
+      "id": "fordypning_emosjoner",
+      "chapter": "fagtradisjoner-teori-og-sinnet",
+      "theory": "emosjonsregulering",
+      "title": "Régulation et expression des émotions",
+      "goal": "Distinguer les modifications de l’interprétation, la suppression expressive et les différentes mesures de l’émotion.",
+      "case": "Dans une expérience fictive utilisant un film, un groupe reçoit la consigne de réinterpréter une scène et un autre celle de ne pas manifester l’émotion.",
+      "level": "advanced",
+      "questions": [
+        {
+          "prompt": "Quelle est la différence entre les consignes ?",
+          "options": [
+            "La première cible l’interprétation, la seconde l’expression.",
+            "Les deux garantissent la disparition de l’émotion.",
+            "Les deux mesurent uniquement la personnalité."
+          ],
+          "correct": 0,
+          "feedback": [
+            "La réévaluation cognitive et la suppression expressive ciblent des processus différents.",
+            "Aucune des deux consignes ne garantit l’absence d’émotion.",
+            "L’expérience étudie des stratégies de régulation et non des types fixes."
+          ]
+        },
+        {
+          "prompt": "Un participant paraît calme. Que ne peut pas supposer le chercheur ?",
+          "options": [
+            "Que les expressions faciales peuvent être observées.",
+            "Que l’émotion a nécessairement disparu.",
+            "Que d’autres mesures peuvent être pertinentes."
+          ],
+          "correct": 1,
+          "feedback": [
+            "L’expression peut être enregistrée.",
+            "L’expression visible et l’émotion vécue constituent des mesures distinctes.",
+            "Les autoévaluations et les mesures physiologiques peuvent éclairer d’autres aspects."
+          ]
+        },
+        {
+          "prompt": "Que faut-il pour évaluer les stratégies dans d’autres situations ?",
+          "options": [
+            "Que le film soit suffisamment long.",
+            "Que tout le monde reçoive la même consigne dans toutes les situations de vie.",
+            "Des études distinctes du contexte, des objectifs et des conséquences."
+          ],
+          "correct": 2,
+          "feedback": [
+            "La durée seule n’établit pas la possibilité de généraliser.",
+            "Un seul dispositif expérimental ne permet pas de formuler une recommandation universelle.",
+            "La portée et le contexte doivent être étudiés."
+          ]
+        }
+      ],
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "La régulation émotionnelle comme processus",
+            "paragraphs": [
+              "La régulation émotionnelle concerne les processus susceptibles d’influencer l’apparition, le vécu et l’expression des émotions. Le modèle de Gross distingue notamment la sélection et la modification de la situation, le déploiement attentionnel, l’interprétation et la modulation de la réponse. Ces processus peuvent intervenir à différents moments.",
+              "La réévaluation cognitive consiste à modifier la manière dont une situation est comprise. La suppression expressive cible l’expression visible. Ces deux stratégies ne concernent donc pas nécessairement la même partie du processus émotionnel."
+            ]
+          },
+          {
+            "title": "Trois manières différentes de mesurer l’émotion",
+            "paragraphs": [
+              "Dans l’étude de laboratoire menée par Gross en 1998, les participants recevaient différentes consignes en regardant des extraits de films. Les chercheurs ont étudié séparément l’expérience émotionnelle rapportée, l’expression et les réponses physiologiques. Cela a permis de constater que ces mesures n’évoluaient pas nécessairement de la même manière.",
+              "Un visage peu expressif ne révèle donc pas à lui seul l’intensité de l’émotion vécue. L’activité physiologique admet également plusieurs explications possibles et ne peut être simplement attribuée à une émotion particulière."
+            ]
+          },
+          {
+            "title": "Les stratégies dans leur contexte",
+            "paragraphs": [
+              "Une stratégie peut avoir des conséquences différentes selon la situation, les objectifs, la culture et l’horizon temporel. Une expérience limitée utilisant des extraits de films ne démontre pas que la réévaluation est toujours préférable ni que la restriction de l’expression émotionnelle est toujours nuisible.",
+              "Formulez une question de recherche fictive sur la différence entre expression et expérience. Décrivez les données nécessaires pour les distinguer, sans tenter de lire les émotions de personnes réelles à partir de leur apparence ou d’actions isolées."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://journals.sagepub.com/doi/full/10.1037/1089-2680.2.3.271",
+          "https://pubmed.ncbi.nlm.nih.gov/9457784/",
+          "https://pubmed.ncbi.nlm.nih.gov/12212647/"
+        ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "stressvurdering",
+        "shared": "Les deux théories étudient comment la situation, l’interprétation et la réponse peuvent être liées. Elles envisagent une évolution des processus à mesure que la situation se déroule.",
+        "difference": "Le modèle d’évaluation cognitive du stress s’interroge sur les enjeux et sur les ressources qu’une personne estime disponibles. Le modèle de Gross étudie à quels moments du déroulement d’une émotion différentes stratégies de régulation peuvent intervenir.",
+        "synthesis": "De nouvelles informations sur une situation peuvent influencer l’évaluation des exigences et modifier simultanément le déroulement d’une émotion. Les deux perspectives peuvent être étudiées, mais une modification de l’évaluation ne constitue pas automatiquement une stratégie délibérée de régulation.",
+        "question": "Un étudiant fictif devient plus calme après avoir appris qu’un devoir peut être reporté. Que faut-il étudier pour distinguer les deux explications ?",
+        "model_answer": "Examiner comment les exigences effectives, les ressources d’adaptation perçues, l’interprétation et la réponse émotionnelle ont changé. Une situation moins exigeante peut expliquer la réponse sans que l’étudiant régule activement son émotion."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "Émotion et expression",
+        "stages": [
+          {
+            "evidence": "Deux groupes regardent la même scène fictive d’un film ; l’un reçoit une consigne de réévaluation et l’autre celle de limiter son expression.",
+            "prompt": "Que faut-il mesurer ?",
+            "best": 2,
+            "options": [
+              {
+                "label": "Uniquement l’expression faciale.",
+                "feedback": "L’expression visible n’est pas identique à l’émotion vécue."
+              },
+              {
+                "label": "Uniquement quel groupe respecte les consignes.",
+                "feedback": "Cela examine le respect des consignes, mais pas les différents résultats émotionnels."
+              },
+              {
+                "label": "Séparément, l’expérience, l’expression et les mesures physiologiques.",
+                "feedback": "Cela rend les différences entre les stratégies de régulation plus informatives."
+              }
+            ]
+          },
+          {
+            "evidence": "Le groupe de suppression présente moins de réactions visibles, mais rapporte une émotion d’intensité égale.",
+            "prompt": "Quelle est la meilleure interprétation ?",
+            "best": 0,
+            "options": [
+              {
+                "label": "L’expression a changé sans modification correspondante démontrée de l’expérience.",
+                "feedback": "Les mesures distinctes montrent pourquoi le comportement visible ne suffit pas."
+              },
+              {
+                "label": "Le groupe n’éprouve aucune émotion.",
+                "feedback": "L’absence d’expression visible ne démontre pas l’absence d’émotion."
+              },
+              {
+                "label": "La suppression expressive est toujours nuisible.",
+                "feedback": "Cette observation limitée n’établit pas ses effets dans tous les contextes."
+              }
+            ]
+          }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "Quelle est la différence entre l’émotion vécue et l’expression visible ?",
+          "Quelles conditions ont changé avant toute modification de l’émotion ou de l’expression ?"
+        ]
+      },
+      "transfer_questions": [
+        {
+          "id": "fordypning_emosjoner_transfer_01",
+          "prompt": "Dans une expérience, un groupe reçoit la consigne d’interpréter différemment une situation et un autre de dissimuler ses expressions faciales. Que distingue-t-on ?",
+          "options": [
+            "L’absence et la présence d’émotion.",
+            "Deux mesures définitives d’une expérience subjective identique.",
+            "La modification de l’interprétation et la régulation de l’expression."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Cette option tire une conclusion insuffisamment étayée. Il s’agit de distinguer la modification de l’interprétation de la régulation de l’expression.",
+            "Cette option tire une conclusion insuffisamment étayée. Il s’agit de distinguer la modification de l’interprétation de la régulation de l’expression.",
+            "Exact. On distingue la modification de l’interprétation et la régulation de l’expression. Cela applique le principe de l’objectif pédagogique du module."
+          ],
+          "source_module_id": "fordypning_emosjoner",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "critical_questions": [
+        {
+          "id": "fordypning_emosjoner_critical_01",
+          "prompt": "Deux groupes affichent des expressions faciales également calmes après des consignes différentes de régulation. Quelle mesure pourrait renforcer la comparaison ?",
+          "options": [
+            "Des mesures distinctes de l’émotion vécue, de l’expression et, le cas échéant, des réponses physiologiques.",
+            "Davantage d’observateurs des expressions faciales comme unique mesure de l’expérience.",
+            "Un score combiné unique qui élimine toutes les différences entre les mesures."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Des expressions similaires peuvent masquer des expériences différentes ; il faut donc conserver des mesures distinctes.",
+            "Reconsidérez les limites de l’étude. Des expressions similaires peuvent masquer des expériences différentes ; il faut donc conserver des mesures distinctes.",
+            "Reconsidérez les limites de l’étude. Des expressions similaires peuvent masquer des expériences différentes ; il faut donc conserver des mesures distinctes."
+          ],
+          "source_module_id": "fordypning_emosjoner",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
     }
   ]
 }
