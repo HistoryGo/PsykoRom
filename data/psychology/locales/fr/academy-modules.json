@@ -2472,6 +2472,371 @@
           "editorial_state": "draft_not_independently_reviewed"
         }
       ]
+    },
+    {
+      "id": "fordypning_trekk",
+      "chapter": "fagtradisjoner-teori-og-sinnet",
+      "theory": "femfaktormodellen",
+      "title": "Traits de personnalité et modèles de mesure",
+      "goal": "Comprendre les dimensions continues des traits et les limites des mesures individuelles.",
+      "case": "Dans un projet de recherche fictif, des réponses à des questionnaires provenant de différents échantillons sont analysées. Les chercheurs comparent les structures des traits.",
+      "level": "advanced",
+      "questions": [
+        {
+          "prompt": "Que décrit le modèle des cinq facteurs ?",
+          "options": [
+            "Cinq types de personnes mutuellement exclusifs.",
+            "Cinq diagnostics cliniques.",
+            "Cinq dimensions continues de traits."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Les traits sont des dimensions et non des types fixes.",
+            "Le modèle n’est pas un manuel diagnostique.",
+            "Une personne peut occuper des positions différentes sur plusieurs dimensions."
+          ]
+        },
+        {
+          "prompt": "Quelle question méthodologique est pertinente ?",
+          "options": [
+            "Les structures se retrouvent-elles dans différentes langues et différents échantillons ?",
+            "Tout le monde obtient-il le même score ?",
+            "Un seul score peut-il remplacer toutes les autres informations ?"
+          ],
+          "correct": 0,
+          "feedback": [
+            "La réplication et la qualité des mesures sont pertinentes pour déterminer la portée du modèle.",
+            "Les différences individuelles font partie de l’objet étudié.",
+            "Un score ne rend pas compte de tous les aspects d’une personne."
+          ]
+        },
+        {
+          "prompt": "Qu’est-ce qu’un score élevé sur un trait n’implique pas nécessairement ?",
+          "options": [
+            "Qu’il se situe sur une dimension.",
+            "Que nous savons ce que la personne fera dans chaque situation.",
+            "Que la mesure doit être interprétée à la lumière de la méthode."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Le score du trait se situe sur une dimension.",
+            "La situation et d’autres facteurs comptent pour les actions particulières.",
+            "La méthode de mesure doit toujours guider l’interprétation."
+          ]
+        }
+      ],
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "La personnalité en dimensions",
+            "paragraphs": [
+              "Le modèle des cinq facteurs organise les descriptions de la personnalité selon cinq grandes dimensions : extraversion, agréabilité, caractère consciencieux, névrosisme et ouverture à l’expérience. Ces dimensions décrivent les variations entre personnes et non cinq types distincts. Une personne peut, par exemple, être sociable dans certains contextes et réservée dans d’autres.",
+              "Un trait est un résumé statistique de régularités observées. Il ne constitue ni une mesure directe d’un organe interne ni une explication exhaustive de l’identité d’une personne."
+            ]
+          },
+          {
+            "title": "Comment étudie-t-on la structure des traits ?",
+            "paragraphs": [
+              "L’analyse factorielle examine les covariations entre de nombreuses descriptions ou réponses à un questionnaire. Les chercheurs évaluent si un nombre réduit de dimensions permet de reproduire la structure des réponses. Ils doivent aussi étudier la fidélité, la validité des mesures et la reproduction de la structure dans d’autres échantillons.",
+              "Les autoévaluations et les évaluations par autrui peuvent fournir des informations différentes. Une étude doit donc préciser qui a décrit le comportement, quelles situations sont visées par les questions et comment les résultats ont été calculés."
+            ]
+          },
+          {
+            "title": "Décrire n’est pas prédestiner",
+            "paragraphs": [
+              "HEXACO propose une autre organisation des traits de personnalité. Le fait que différents modèles puissent décrire des régularités partiellement communes montre pourquoi il faut confronter les modèles aux données plutôt que considérer une classification comme un ensemble de catégories naturellement données.",
+              "Dans un cas fictif, l’apprenant doit distinguer la description d’un comportement récurrent de l’explication d’une action particulière. Les scores de personnalité ne sont pas des diagnostics et ne permettent pas de hiérarchiser les personnes."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://pubmed.ncbi.nlm.nih.gov/1635039/",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC6732674/",
+          "https://pubmed.ncbi.nlm.nih.gov/18453460/"
+        ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "sosial_identitet",
+        "shared": "Les deux perspectives peuvent éclairer les variations des actions et des jugements. Elles ne sont pas nécessairement incompatibles, même si elles privilégient des niveaux d’explication différents.",
+        "difference": "Le modèle des cinq facteurs décrit les différences individuelles selon des dimensions relativement stables. La théorie de l’identité sociale étudie comment l’identification à des groupes peut influencer les jugements dans des contextes particuliers.",
+        "synthesis": "Une personne peut présenter un degré relativement stable d’activité sociale, tandis que les normes du groupe influencent son comportement dans une situation précise. L’interaction entre traits et appartenance à un groupe peut être étudiée empiriquement.",
+        "question": "Comment étudier si une modification de l’appartenance à un groupe influence la coopération indépendamment du profil de traits des participants ?",
+        "model_answer": "Mesurer les traits à l’aide d’un instrument dont l’usage est bien justifié, faire varier la condition de groupe et comparer les mesures de coopération. Il faut également vérifier si les participants s’identifient effectivement au groupe."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "Les traits dans différents échantillons",
+        "stages": [
+          {
+            "evidence": "Un questionnaire révèle cinq facteurs dans une langue, mais une structure différente dans une autre.",
+            "prompt": "Comment étudier cette différence ?",
+            "best": 2,
+            "options": [
+              {
+                "label": "Forcer les deux ensembles de données à entrer dans cinq catégories.",
+                "feedback": "Cela pourrait masquer de véritables différences de mesure."
+              },
+              {
+                "label": "Classer les groupes selon la qualité de leur personnalité.",
+                "feedback": "Les dimensions de traits ne mesurent pas la valeur humaine."
+              },
+              {
+                "label": "Étudier la traduction, l’invariance de mesure et les structures alternatives.",
+                "feedback": "Cela aide à établir si les scores ont des significations comparables."
+              }
+            ]
+          },
+          {
+            "evidence": "Une personne obtient un score élevé d’extraversion, mais participe peu à une réunion.",
+            "prompt": "Que peut-on raisonnablement affirmer ?",
+            "best": 0,
+            "options": [
+              {
+                "label": "Les traits et le comportement dans une situation précise ne sont pas identiques.",
+                "feedback": "Une régularité statistique ne prédit pas nécessairement chaque action."
+              },
+              {
+                "label": "Le modèle des traits est réfuté.",
+                "feedback": "Une observation isolée ne détermine pas la validité du modèle."
+              },
+              {
+                "label": "La personne dissimule sa véritable personnalité.",
+                "feedback": "Rien ne justifie une telle interprétation de ses motivations."
+              }
+            ]
+          }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "S’agit-il d’un événement isolé ou d’un comportement récurrent dans plusieurs situations ?",
+          "Quels facteurs situationnels pourraient expliquer la variation sans recourir à une étiquette de personnalité ?"
+        ]
+      },
+      "transfer_questions": [
+        {
+          "id": "fordypning_trekk_transfer_01",
+          "prompt": "Une personne obtient un score élevé sur une dimension de trait dans un questionnaire. Quelle interprétation est défendable ?",
+          "options": [
+            "Le score indique le type de personnalité fixe auquel la personne appartient toujours.",
+            "Le score détermine la réaction de la personne dans toutes les situations.",
+            "Le score décrit un trait mesuré, mais ne permet pas de prédire avec certitude chaque action."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Cette option tire une conclusion insuffisamment étayée par l’exemple. Le score décrit un trait mesuré, sans prédire chaque action avec certitude.",
+            "Cette option tire une conclusion insuffisamment étayée par l’exemple. Le score décrit un trait mesuré, sans prédire chaque action avec certitude.",
+            "Exact. Le score décrit un trait mesuré, sans prédire chaque action avec certitude. Cela applique le principe de l’objectif pédagogique du module."
+          ],
+          "source_module_id": "fordypning_trekk",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "critical_questions": [
+        {
+          "id": "fordypning_trekk_critical_01",
+          "prompt": "Une mesure de trait prédit une action dans un échantillon, mais pas dans un autre. Quelle suite est scientifiquement pertinente ?",
+          "options": [
+            "Étudier la comparabilité de la mesure, le contexte et l’incertitude dans les deux échantillons.",
+            "Regrouper les échantillons et supposer que la moyenne s’applique à chaque individu.",
+            "Rejeter tous les modèles de traits parce qu’un résultat varie."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Les différences peuvent refléter les conditions de mesure et la situation ; des résultats limités exigent d’autres mises à l’épreuve.",
+            "Reconsidérez les limites de l’étude. Les différences peuvent refléter les conditions de mesure et la situation ; des résultats limités exigent d’autres mises à l’épreuve.",
+            "Reconsidérez les limites de l’étude. Les différences peuvent refléter les conditions de mesure et la situation ; des résultats limités exigent d’autres mises à l’épreuve."
+          ],
+          "source_module_id": "fordypning_trekk",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
+    },
+    {
+      "id": "fordypning_persepsjon",
+      "chapter": "kognisjon-folelser-og-atferd",
+      "theory": "persepsjon_prediktiv_prosessering",
+      "title": "Perception, attentes et contexte",
+      "goal": "Comparer les explications possibles de l’influence du contexte sur les impressions sensorielles.",
+      "case": "Dans une expérience fictive, la même figure ambiguë est présentée dans deux environnements visuels différents.",
+      "level": "advanced",
+      "questions": [
+        {
+          "prompt": "Que peuvent étudier les chercheurs ?",
+          "options": [
+            "Si le contexte visuel influence la perception de la figure.",
+            "Si les participants présentent un trouble mental particulier.",
+            "Si toutes les impressions sensorielles sont peu fiables."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Le contexte peut être modifié systématiquement tandis que la figure reste identique.",
+            "Une tâche perceptive ne permet pas de réaliser une évaluation clinique.",
+            "Une expérience limitée ne justifie pas une affirmation aussi générale."
+          ]
+        },
+        {
+          "prompt": "Si les attentes influencent la réponse, quelle question reste ouverte ?",
+          "options": [
+            "Si quelqu’un a répondu à la tâche.",
+            "Si d’autres théories peuvent également expliquer le résultat.",
+            "Si l’expérience comportait une figure."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Les réponses peuvent être enregistrées directement.",
+            "Plusieurs théories peuvent être compatibles avec le même résultat.",
+            "La figure fait partie du protocole expérimental."
+          ]
+        },
+        {
+          "prompt": "Que ne nous apprend pas, à elle seule, une illusion d’optique ?",
+          "options": [
+            "Comment une figure particulière a été perçue.",
+            "Que la perception peut être étudiée.",
+            "Comment une personne comprend généralement la réalité."
+          ],
+          "correct": 2,
+          "feedback": [
+            "L’impression particulière peut être décrite.",
+            "La tâche peut servir à une recherche ciblée.",
+            "Une seule illusion ne permet pas une évaluation générale d’une personne."
+          ]
+        }
+      ],
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "Sensation, information et interprétation",
+            "paragraphs": [
+              "La perception concerne la manière dont l’environnement devient accessible par les sens et l’action. Une figure ambiguë peut être perçue différemment alors que ses lignes visibles restent inchangées. Cela illustre la différence entre un stimulus physique et une expérience perceptive.",
+              "Helmholtz a souligné l’importance de l’interprétation dans l’incertitude. Gibson a, quant à lui, étudié comment l’information de l’environnement peut être directement accessible par l’exploration active. Ces perspectives offrent des explications différentes de la manière dont les personnes s’orientent."
+            ]
+          },
+          {
+            "title": "Attentes et modèles prédictifs",
+            "paragraphs": [
+              "Les modèles prédictifs proposent que les attentes jouent un rôle dans le traitement des informations sensorielles. Lorsque l’information diffère d’une attente, le modèle peut décrire un signal pertinent pour la suite du traitement. Une telle explication doit toutefois être traduite en hypothèses concrètes.",
+              "Dans une expérience en classe, deux groupes peuvent voir la même figure ambiguë après des indices contextuels différents. Une différence entre leurs réponses peut montrer l’importance du contexte, mais ne permet pas à elle seule d’établir quel mécanisme du système nerveux explique le résultat."
+            ]
+          },
+          {
+            "title": "Comment départager les explications concurrentes ?",
+            "paragraphs": [
+              "L’approche de Gibson met l’accent sur l’information dans l’interaction entre la personne et son environnement. Les protocoles de recherche peuvent donc faire varier à la fois les informations sensorielles disponibles et les possibilités d’exploration active. D’autres expériences font varier les attentes et mesurent les réponses à des stimuli particuliers.",
+              "La revue de Walsh et de ses collègues examine si les résultats neurophysiologiques permettent de distinguer les modèles prédictifs des autres explications. Formulez deux explications possibles de la même observation et décrivez quelles informations supplémentaires permettraient de les départager."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://pubmed.ncbi.nlm.nih.gov/6699538/",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC7187369/",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC6170011/",
+          "https://plato.stanford.edu/entries/perception-problem/"
+        ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "arbeidsminne_flerkomponent",
+        "shared": "Les deux perspectives étudient l’utilisation de l’information au cours des activités. L’attention et les conditions de la tâche peuvent jouer un rôle dans les deux types de processus.",
+        "difference": "Les théories de la perception étudient comment les informations sensorielles donnent naissance aux perceptions de l’environnement ou permettent d’y accéder. Les modèles de mémoire de travail étudient les informations temporairement disponibles, maintenues et traitées pendant une tâche.",
+        "synthesis": "Une expérience peut examiner si une impression visuelle est perçue différemment lorsque le participant doit simultanément maintenir d’autres informations disponibles. La différence peut éclairer une interaction sans assimiler perception et mémoire de travail.",
+        "question": "Un participant reconnaît immédiatement une figure, mais ne peut plus la décrire après une brève distraction. Quels processus ont pu intervenir ?",
+        "model_answer": "La première réponse peut éclairer la perception, tandis que la tâche ultérieure exige également le maintien et la récupération des informations. Contrôlez la distraction, la durée d’exposition et les exigences de réponse avant d’attribuer la différence à un mécanisme."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "La figure ambiguë",
+        "stages": [
+          {
+            "evidence": "La même figure est présentée après deux images contextuelles et suscite des descriptions différentes.",
+            "prompt": "Comment isoler la condition contextuelle ?",
+            "best": 1,
+            "options": [
+              {
+                "label": "Modifier aussi la taille de la figure.",
+                "feedback": "Le stimulus physique et le contexte deviennent des facteurs confondus."
+              },
+              {
+                "label": "Conserver la même figure et faire varier systématiquement le contexte.",
+                "feedback": "Cela rend la différence de réponses plus informative quant au rôle du contexte."
+              },
+              {
+                "label": "Laisser les participants lire les réponses des autres.",
+                "feedback": "L’influence sociale devient alors une autre explication possible."
+              }
+            ]
+          },
+          {
+            "evidence": "Une mesure de l’activité cérébrale montre une réponse plus forte à une image inattendue.",
+            "prompt": "Quelle suite serait la plus informative ?",
+            "best": 2,
+            "options": [
+              {
+                "label": "Déclarer démontrée toute la théorie du traitement prédictif.",
+                "feedback": "Une différence de réponse admet plusieurs explications possibles."
+              },
+              {
+                "label": "Rejeter toutes les mesures neuronales.",
+                "feedback": "Elles peuvent être pertinentes lorsqu’elles sont évaluées face à des explications alternatives."
+              },
+              {
+                "label": "Déduire des prédictions différentes pour les attentes, l’adaptation et l’attention.",
+                "feedback": "Cela permet de comparer empiriquement des explications concurrentes du mécanisme."
+              }
+            ]
+          }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "Quelles informations étaient accessibles aux sens, et qu’est-ce qui relevait de l’interprétation de l’impression ?",
+          "Comment un autre contexte pourrait-il produire une perception différente ?"
+        ]
+      },
+      "transfer_questions": [
+        {
+          "id": "fordypning_persepsjon_transfer_01",
+          "prompt": "Une figure identique est perçue différemment lorsque l’arrière-plan change. Que peut-on étudier ainsi ?",
+          "options": [
+            "Comment le contexte visuel influence l’interprétation de la figure.",
+            "Si les participants perçoivent généralement la réalité de manière erronée.",
+            "Si une théorie de la perception a été définitivement confirmée sans autres contrôles."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Exact. Il s’agit de l’influence du contexte visuel sur l’interprétation de la figure. Cela applique le principe de l’objectif pédagogique du module.",
+            "Cette option tire une conclusion insuffisamment étayée par l’exemple. Il s’agit de l’influence du contexte visuel sur l’interprétation de la figure.",
+            "Cette option tire une conclusion insuffisamment étayée par l’exemple. Il s’agit de l’influence du contexte visuel sur l’interprétation de la figure."
+          ],
+          "source_module_id": "fordypning_persepsjon",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "critical_questions": [
+        {
+          "id": "fordypning_persepsjon_critical_01",
+          "prompt": "Deux modèles de perception expliquent la même illusion. Quelle expérience offre la meilleure possibilité de les départager ?",
+          "options": [
+            "Répéter l’illusion dans des conditions où les deux modèles font la même prédiction.",
+            "Introduire une nouvelle condition contextuelle dans laquelle les modèles prédisent des régularités perceptives différentes.",
+            "Demander aux participants de choisir le modèle qu’ils préfèrent."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Reconsidérez les limites de l’étude. On peut départager empiriquement les modèles lorsqu’ils produisent des prédictions testables différentes.",
+            "On peut départager empiriquement les modèles lorsqu’ils produisent des prédictions testables différentes.",
+            "Reconsidérez les limites de l’étude. On peut départager empiriquement les modèles lorsqu’ils produisent des prédictions testables différentes."
+          ],
+          "source_module_id": "fordypning_persepsjon",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
     }
   ]
 }
