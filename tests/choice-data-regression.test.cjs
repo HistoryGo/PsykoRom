@@ -130,6 +130,28 @@ test('advanced badges require current perfect study and all linked modules', () 
   assert.equal(api.academyAdvancedMastery(revised,all,passes)[0].passed,false);
 });
 
+test('competency profile separates unique voluntary practice from recorded achievements',()=>{
+ const vm=require('node:vm'),source=fs.readFileSync('js/psychologyRoom.js','utf8');
+ const start=source.indexOf('  function academyCompetencyProfile('),end=source.indexOf('  function getAcademyCompetencyProfile(',start);
+ const profile=vm.runInNewContext(source.slice(start,end)+'\nacademyCompetencyProfile');
+ const a=read('psykoakademiet'),modules=a.modules,m=modules[0],q=m.questions[0];
+ const areas=a.study_program.chapters.map(c=>({chapter:c.chapter,title:c.title,count:0,total:c.module_ids.length,passed:false,mastered:false}));
+ const key=JSON.stringify(['recall',m.id,0,q.prompt,q.options,q.correct]),success=new Set([key,key,'unrelated']);
+ const initial=profile(modules,areas,[],[],new Set());
+ assert.equal(initial.areas.length,6);
+ assert.equal(initial.levels.reduce((n,l)=>n+l.available,0),169);
+ assert.equal(initial.levels.reduce((n,l)=>n+l.practiced,0),0);
+ const result=profile(modules,areas,[{mastered:true},{mastered:false}],[{id:m.id,stage:2,total:5}],success);
+ assert.equal(result.levels.find(l=>l.mode==='recall').practiced,1);
+ assert.equal(result.levels.find(l=>l.mode==='transfer').practiced,0);
+ assert.equal(result.advanced.earned,1);
+ assert.equal(result.review.done,2);
+ assert.equal(result.review.total,5);
+ assert.equal(result.areas.find(a=>a.chapter===m.chapter).reviewStages,2);
+ assert.equal(result.areas.filter(a=>a.mastered).length,0);
+ assert.equal(result.areas.reduce((n,a)=>n+a.modules,0),0);
+});
+
 test('personal study plan prioritizes current review topics and ready exams, not private reflections',()=>{
   const vm=require('node:vm');
   const source=fs.readFileSync('js/psychologyRoom.js','utf8');

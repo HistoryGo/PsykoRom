@@ -247,6 +247,19 @@ for(const [name,engine,options] of [
    }
    assert.equal(await page.evaluate(()=>JSON.stringify(Object.entries(localStorage).sort())),transferBefore);
 
+   const practiceProfile=await page.evaluate(()=>window.PsychologyRoom.getAcademyCompetencyProfile());
+   assert.equal(practiceProfile.levels.find(l=>l.mode==='transfer').practiced,35);
+   assert.equal(practiceProfile.levels.find(l=>l.mode==='critical').practiced,35);
+   assert.equal(practiceProfile.areas.filter(a=>a.mastered).length,0);
+   assert.equal(practiceProfile.advanced.earned,0);
+   await page.locator('[data-psych-back="academy"]').click();
+   assert.equal(await page.locator('[data-profile-level]').count(),3);
+   assert.match(await page.locator('[data-profile-level="transfer"] [data-profile-level-count]').innerText(),/^35 av 35/);
+   await page.locator('[data-profile-areas] summary').click();
+   assert.equal(await page.locator('[data-profile-area]:visible').count(),6);
+   assert.equal(await page.evaluate(()=>JSON.stringify(Object.entries(localStorage).sort())),transferBefore);
+   await page.locator('[data-open-tutor]').click();
+
    for(const id of tutorModules){
     await page.locator('#tutor-module').selectOption(id);
     await page.locator('[data-tutor-mode="explain"]').click();
@@ -623,6 +636,9 @@ for(const [name,engine,options] of [
    await page.locator('[data-psych-nav="academy"]').click();
    assert.match(await page.locator('[data-academy-module="metode"]').innerText(),/Fullført/);
    assert.equal(await page.locator('[data-study-percent]').innerText(),'3 %');
+   assert.equal(await page.evaluate(()=>window.PsychologyRoom.getAcademyCompetencyProfile().levels.reduce((n,l)=>n+l.practiced,0)),0);
+   assert.match(await page.locator('[data-profile-review]').innerText(),/^0 av 5/);
+
    assert.equal(await page.locator('[data-study-remaining]').innerText(),'34');
    assert.equal(await page.locator('[data-study-areas]').innerText(),'0 / 6');
    assert.equal(await page.locator('[data-study-review]').count(),1);
