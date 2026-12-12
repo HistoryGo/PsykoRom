@@ -3203,6 +3203,370 @@
           "editorial_state": "draft_not_independently_reviewed"
         }
       ]
+    },
+    {
+      "id": "fordypning_krisetrygghet",
+      "chapter": "traume-krise-resiliens-og-omsorg",
+      "theory": "trygghet_tillit_krisehjelp",
+      "title": "Sécurité, soutien et aide en situation de crise",
+      "goal": "Distinguer la sécurité ressentie, la protection effective et l’accès au soutien.",
+      "case": "Dans une évaluation fictive, un service indique qu’un dispositif de soutien a été créé. Les chercheurs examinent également si les personnes concernées peuvent effectivement y accéder.",
+      "level": "advanced",
+      "questions": [
+        {
+          "prompt": "Que démontre la création d’un dispositif ?",
+          "options": [
+            "Que le dispositif existe, mais pas nécessairement que les besoins sont satisfaits.",
+            "Que toutes les personnes concernées ont reçu de l’aide.",
+            "Que l’efficacité du dispositif a été démontrée de façon concluante."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Il faut distinguer la disponibilité théorique de l’accès effectif.",
+            "La création d’un dispositif ne montre pas qui bénéficie du soutien.",
+            "L’efficacité doit être étudiée séparément."
+          ]
+        },
+        {
+          "prompt": "Comment étudier la sécurité ?",
+          "options": [
+            "Uniquement en comptant les demandes téléphoniques.",
+            "En distinguant la sécurité ressentie de la protection effective et du soutien.",
+            "En supposant qu’une apparence calme prouve la sécurité."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Les relevés de contacts ne suffisent pas à rendre compte de la sécurité.",
+            "Les différentes dimensions de la sécurité peuvent être étudiées séparément.",
+            "Un calme apparent ne prouve pas la sécurité physique."
+          ]
+        },
+        {
+          "prompt": "Quelle est une limite importante des premiers secours psychologiques ?",
+          "options": [
+            "Qu’ils remplacent tous les services.",
+            "Qu’une recommandation prouve l’efficacité réelle.",
+            "Qu’ils ne sont pas équivalents à une thérapie."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Le soutien pratique ne remplace pas toutes les formes d’aide.",
+            "Les pratiques recommandées et l’efficacité documentée sont deux questions différentes.",
+            "Les premiers secours et la thérapie ont des finalités différentes."
+          ]
+        }
+      ],
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "La sécurité ne se résume pas à un sentiment",
+            "paragraphs": [
+              "Dans la recherche sur les crises, il importe de distinguer la protection effective contre le danger du sentiment de sécurité. L’accès à des informations fiables, à des ressources pratiques et à des services disponibles peut également constituer un aspect pertinent de la situation.",
+              "Hobfoll et ses collègues ont décrit cinq grands principes de soutien après des événements particulièrement éprouvants : sécurité, apaisement, sentiment d’efficacité individuelle et collective, liens sociaux et espoir. Ces principes fournissent un cadre professionnel, sans garantir un résultat individuel particulier."
+            ]
+          },
+          {
+            "title": "Le soutien pratique et les données de recherche",
+            "paragraphs": [
+              "Les recommandations de l’OMS décrivent les premiers secours psychologiques comme un soutien humain et pratique qui respecte les besoins des personnes et leur liberté de choix. Il faut les distinguer d’une psychothérapie spécifique, d’un diagnostic et de l’obligation de raconter des expériences traumatiques.",
+              "Lors de l’évaluation d’un service, les chercheurs peuvent examiner si les informations ont atteint les personnes concernées, si leurs besoins fondamentaux ont été satisfaits et comment elles ont vécu le soutien. Une recommandation décrit des principes préconisés, mais ne constitue pas en elle-même une étude d’efficacité de chaque intervention."
+            ]
+          },
+          {
+            "title": "Analyser la situation fictive du service",
+            "paragraphs": [
+              "Imaginons qu’un dispositif de soutien ait informé tous les participants inscrits, mais que certains n’aient toujours pas accès concrètement à l’aide. Cela montre pourquoi les contacts enregistrés et l’accessibilité effective doivent être étudiés séparément.",
+              "Décrivez une mesure de l’accessibilité effective et une autre de la sécurité ressentie. Examinez quels groupes pourraient être absents des données. L’exercice concerne l’évaluation d’un service, et non le jugement porté sur la manière dont une personne réellement touchée par une crise devrait réagir."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://pubmed.ncbi.nlm.nih.gov/18181708/",
+          "https://www.who.int/publications/i/item/9789241548205",
+          "https://www.nkvts.no/english/academic-article/early-outreach-to-survivors-of-the-shootings-in-norway-on-the-22nd-of-july-2011/"
+        ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "kollektiv_krise_flerniva",
+        "shared": "Les deux perspectives étudient comment les événements stressants influencent l’accès aux ressources, aux services et au soutien social.",
+        "difference": "Les recherches sur les crises collectives examinent plusieurs niveaux et trajectoires après un événement partagé. La perspective de la sécurité met l’accent sur la protection, la sécurité ressentie, l’information et le soutien pratique.",
+        "synthesis": "L’évaluation d’un service municipal fictif peut examiner à la fois son accessibilité générale et la manière dont différents groupes vivent effectivement la sécurité et le soutien. Elle peut révéler des écarts entre l’aide prévue et l’aide vécue.",
+        "question": "Un dispositif de soutien a été officiellement créé dans toute une commune. Comment les chercheurs peuvent-ils déterminer s’il a également contribué à la sécurité ?",
+        "model_answer": "Évaluer séparément, à plusieurs moments, l’accès effectif, les conditions réelles de sécurité et le vécu des habitants. La couverture officielle ne prouve pas que les besoins sont satisfaits ni que la sécurité s’est améliorée."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "La sécurité après un événement naturel dangereux",
+        "stages": [
+          {
+            "evidence": "Une commune fictive a ouvert un centre de soutien, mais certaines personnes touchées n’ont pas de moyen de transport pour s’y rendre.",
+            "prompt": "Que doit examiner l’évaluation ?",
+            "best": 1,
+            "options": [
+              {
+                "label": "Le nombre de brochures distribuées.",
+                "feedback": "Le volume d’informations ne documente pas l’accès effectif à l’aide."
+              },
+              {
+                "label": "La sécurité effective, la sécurité ressentie et l’accès, séparément.",
+                "feedback": "Cela distingue des conditions différentes qui n’évoluent pas nécessairement simultanément."
+              },
+              {
+                "label": "Uniquement le calme apparent des personnes présentes.",
+                "feedback": "Le comportement visible ne constitue pas une mesure adéquate de la sécurité."
+              }
+            ]
+          },
+          {
+            "evidence": "Après une semaine, davantage de personnes déclarent avoir reçu de bonnes informations, tandis que des besoins pratiques restent insatisfaits.",
+            "prompt": "Comment interpréter le résultat ?",
+            "best": 2,
+            "options": [
+              {
+                "label": "Les informations démontrent que tous les besoins sont satisfaits.",
+                "feedback": "De bonnes informations peuvent coexister avec un manque de ressources."
+              },
+              {
+                "label": "Le dispositif n’a aucune valeur.",
+                "feedback": "Le résultat peut révéler un point fort dans l’information et une faiblesse dans l’accès."
+              },
+              {
+                "label": "Présenter les améliorations et les insuffisances comme des résultats distincts.",
+                "feedback": "Cela permet d’étudier les composantes du soutien qui ne fonctionnent toujours pas."
+              }
+            ]
+          }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "Quelles conditions effectives, ressources disponibles et expériences faut-il distinguer ?",
+          "Quelles conditions pratiques restent incertaines dans la description ?"
+        ]
+      },
+      "transfer_questions": [
+        {
+          "id": "fordypning_krisetrygghet_transfer_01",
+          "prompt": "Une organisation ouvre un dispositif de soutien sans savoir qui peut effectivement y accéder. Que faut-il évaluer ?",
+          "options": [
+            "L’accès, la protection effective et la sécurité ressentie comme des dimensions distinctes.",
+            "Uniquement la création du dispositif.",
+            "Uniquement le nombre d’annonces concernant le dispositif."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Exact. L’accès, la protection effective et la sécurité ressentie sont des dimensions distinctes. Cela applique le principe de l’objectif pédagogique du module.",
+            "Cette option tire une conclusion insuffisamment étayée par l’exemple. Il faut distinguer l’accès, la protection effective et la sécurité ressentie.",
+            "Cette option tire une conclusion insuffisamment étayée par l’exemple. Il faut distinguer l’accès, la protection effective et la sécurité ressentie."
+          ],
+          "source_module_id": "fordypning_krisetrygghet",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "critical_questions": [
+        {
+          "id": "fordypning_krisetrygghet_critical_01",
+          "prompt": "Un centre de crise signale une forte satisfaction parmi ses usagers, mais de nombreux usagers potentiels n’ont jamais pu y accéder. Que faut-il ajouter à l’évaluation ?",
+          "options": [
+            "Davantage d’enquêtes de satisfaction auprès des mêmes usagers uniquement.",
+            "Une évaluation des obstacles à l’accès, des bénéficiaires effectifs de l’aide et des conditions de protection.",
+            "Un calcul des heures d’ouverture comme unique mesure de la sécurité."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Reconsidérez les limites de l’étude. La satisfaction des seuls usagers actuels ne permet aucune conclusion définitive sur les besoins insatisfaits ou la protection effective.",
+            "La satisfaction des seuls usagers actuels ne permet aucune conclusion définitive sur les besoins insatisfaits ou la protection effective.",
+            "Reconsidérez les limites de l’étude. La satisfaction des seuls usagers actuels ne permet aucune conclusion définitive sur les besoins insatisfaits ou la protection effective."
+          ],
+          "source_module_id": "fordypning_krisetrygghet",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
+    },
+    {
+      "id": "fordypning_medvirkning",
+      "chapter": "psykisk-helse-institusjoner-og-behandling",
+      "theory": "pasientrolle_medvirkning_historie",
+      "title": "Rôle du patient, droits et participation",
+      "goal": "Distinguer l’information formelle, les choix documentés et la participation vécue.",
+      "case": "Un chercheur fictif compare des plans de soins à des entretiens portant sur la manière dont les patients ont vécu leur participation aux décisions.",
+      "level": "advanced",
+      "questions": [
+        {
+          "prompt": "Que peuvent éclairer les choix documentés et les entretiens avec les patients ?",
+          "options": [
+            "Que toutes les personnes ont vécu les décisions de manière identique.",
+            "Différentes dimensions de la participation.",
+            "Que les plans conduisent toujours à un traitement efficace."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Les expériences peuvent varier.",
+            "La documentation et la participation vécue constituent des sources de connaissances différentes.",
+            "Un plan ne documente pas à lui seul l’efficacité du traitement."
+          ]
+        },
+        {
+          "prompt": "Que signifie la participation dans ce matériel pédagogique ?",
+          "options": [
+            "Uniquement que le patient reçoit une brochure.",
+            "Qu’un patient représente tous les autres.",
+            "Davantage que l’information : le vécu et la participation du patient comptent également."
+          ],
+          "correct": 2,
+          "feedback": [
+            "L’information seule ne documente pas une participation réelle.",
+            "Un seul témoignage ne peut représenter tout le monde.",
+            "Le patient est à la fois titulaire de droits et source de connaissances sur son propre parcours de soins."
+          ]
+        },
+        {
+          "prompt": "Comment évaluer le fonctionnement d’un dispositif ?",
+          "options": [
+            "Étudier séparément les pratiques, le vécu des patients et les résultats pertinents.",
+            "Supposer que le dispositif fonctionne parce qu’il est décrit formellement.",
+            "Utiliser un seul modèle comme preuve de tous les résultats."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Des questions différentes nécessitent des sources pertinentes.",
+            "Les objectifs formels et les pratiques effectives doivent être distingués.",
+            "Un modèle conceptuel ne suffit pas à établir l’efficacité."
+          ]
+        }
+      ],
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "De bénéficiaire à partenaire de la collaboration",
+            "paragraphs": [
+              "Le rôle du patient a été compris différemment au cours de l’histoire des professions et des institutions. Parsons a analysé le rôle du malade en termes d’attentes sociales, tandis que les travaux ultérieurs sur la décision partagée mettent l’accent sur la manière dont les connaissances professionnelles, les options et les objectifs de la personne peuvent éclairer une décision.",
+              "Ces perspectives ont été élaborées dans des contextes historiques et médicaux particuliers. Elles permettent d’étudier la répartition des rôles, mais non d’affirmer que tous les patients d’autrefois étaient passifs ou que tous les services contemporains assurent une participation réelle."
+            ]
+          },
+          {
+            "title": "Trois dimensions de la participation",
+            "paragraphs": [
+              "Les possibilités formelles de participer, l’influence effective sur une décision et le sentiment d’avoir été entendu constituent des dimensions analytiquement distinctes. Un plan signé documente une étape de la décision, sans nécessairement révéler comment la conversation s’est déroulée.",
+              "Dans un cas fictif, plusieurs options peuvent avoir été présentées sans que la personne ait le sentiment d’en comprendre les différences. Les chercheurs peuvent étudier séparément les étapes documentées de la décision et les témoignages des participants afin d’éclairer ces deux aspects."
+            ]
+          },
+          {
+            "title": "Du vécu à l’évaluation",
+            "paragraphs": [
+              "Les entretiens qualitatifs peuvent renseigner sur la manière dont les personnes vivent la collaboration. Les études de dossiers médicaux peuvent montrer ce qui a été documenté, tandis que les questionnaires permettent de repérer des régularités dans des groupes plus importants. Aucune de ces méthodes ne répond à elle seule à toutes les questions sur la participation.",
+              "Étudier si un nouvel outil d’aide à la décision influence les résultats thérapeutiques nécessite un protocole qui tient compte des explications alternatives et des effets de sélection. L’exercice concerne l’analyse scientifique de la participation, et non des décisions juridiques ou cliniques concernant des individus."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://onlinelibrary.wiley.com/doi/10.1111/j.1939-0025.1951.tb00003.x",
+          "https://www.sciencedirect.com/science/article/pii/S0277953696002213",
+          "https://www.who.int/publications/i/item/9789240025707"
+        ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "behandling_omsorg_relationshistorie",
+        "shared": "Les deux perspectives étudient la qualité des soins, notamment la manière dont les personnes sont traitées et dont la collaboration est organisée.",
+        "difference": "La perspective des soins examine notamment l’aide pratique, les relations et la continuité. Celle de la participation étudie l’intelligibilité des informations, les objectifs de la personne et son influence sur les décisions.",
+        "synthesis": "Un service peut assurer une bonne continuité sans donner à la personne une influence suffisante sur le contenu des soins. À l’inverse, une bonne conversation décisionnelle peut être suivie d’un accompagnement insuffisant. Les deux dimensions de la qualité doivent être étudiées.",
+        "question": "Un plan de suivi a été signé et mis en œuvre. Quelles informations manquent pour évaluer la réalité de la participation ?",
+        "model_answer": "Examiner quelles options ont été présentées, si les informations étaient compréhensibles et comment les objectifs et souhaits de la personne ont influencé la décision. La mise en œuvre du plan et l’influence vécue sont des mesures différentes."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "Qui a pu décider ?",
+        "stages": [
+          {
+            "evidence": "Un service fictif documente les plans signés, mais n’a pas étudié comment les choix ont été faits.",
+            "prompt": "Que devraient ajouter les chercheurs ?",
+            "best": 0,
+            "options": [
+              {
+                "label": "Des entretiens sur les options, la compréhension et l’influence effective.",
+                "feedback": "Cela éclaire la participation au-delà de l’existence d’un plan documenté."
+              },
+              {
+                "label": "Davantage de copies des plans signés.",
+                "feedback": "Le volume de documentation n’apporte pas nécessairement de nouvelles connaissances sur le processus décisionnel."
+              },
+              {
+                "label": "Uniquement le point de vue du personnel sur les réunions.",
+                "feedback": "Il est pertinent, mais ne peut remplacer celui des usagers."
+              }
+            ]
+          },
+          {
+            "evidence": "Une personne indique que les informations étaient claires, mais que ses souhaits n’ont pas influencé la décision.",
+            "prompt": "Que montre cet exemple ?",
+            "best": 1,
+            "options": [
+              {
+                "label": "Que la participation était nécessairement complète.",
+                "feedback": "Une information compréhensible n’est pas équivalente à une influence effective."
+              },
+              {
+                "label": "Il faut étudier séparément l’information et l’influence sur les décisions.",
+                "feedback": "Cela permet de préciser quelles dimensions de la participation ont été prises en compte."
+              },
+              {
+                "label": "Que toute la documentation est sans valeur.",
+                "feedback": "La documentation peut éclairer les étapes formelles même si elle ne rend pas compte de toutes les expériences."
+              }
+            ]
+          }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "Quelle était la différence entre recevoir des informations et exercer une influence réelle ?",
+          "Quelles options et quels objectifs ont effectivement été discutés ?"
+        ]
+      },
+      "transfer_questions": [
+        {
+          "id": "fordypning_medvirkning_transfer_01",
+          "prompt": "Un hôpital fournit des informations écrites avant qu’un choix soit effectué. Que faut-il pour étudier la participation au-delà de cette démarche ?",
+          "options": [
+            "Uniquement la confirmation que la fiche d’information a été imprimée.",
+            "Des informations sur la participation effective et la manière dont le patient a vécu son influence.",
+            "L’hypothèse que l’information donne automatiquement une influence."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Cette option tire une conclusion insuffisamment étayée par l’exemple. Il faut étudier la participation effective et l’influence vécue par le patient.",
+            "Exact. Il faut étudier la participation effective et l’influence vécue par le patient. Cela applique le principe de l’objectif pédagogique du module.",
+            "Cette option tire une conclusion insuffisamment étayée par l’exemple. Il faut étudier la participation effective et l’influence vécue par le patient."
+          ],
+          "source_module_id": "fordypning_medvirkning",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "critical_questions": [
+        {
+          "id": "fordypning_medvirkning_critical_01",
+          "prompt": "Un projet constate que presque tous les dossiers médicaux contiennent un consentement documenté. Que faut-il pour étudier la réalité de la participation ?",
+          "options": [
+            "Utiliser le consentement enregistré comme mesure exhaustive de l’influence.",
+            "Compter le nombre de pages d’information reçues par les patients.",
+            "Examiner quelles options ont effectivement été proposées et comment les patients ont vécu leur participation."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Reconsidérez les limites de l’étude. La documentation des choix, la compréhension et l’influence ressentie éclairent des dimensions différentes de la participation.",
+            "Reconsidérez les limites de l’étude. La documentation des choix, la compréhension et l’influence ressentie éclairent des dimensions différentes de la participation.",
+            "La documentation des choix, la compréhension et l’influence ressentie éclairent des dimensions différentes de la participation."
+          ],
+          "source_module_id": "fordypning_medvirkning",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
     }
   ]
 }
