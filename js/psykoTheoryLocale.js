@@ -406,7 +406,21 @@ function createApi(labels){
    programCache.set(code,{program,exams,promise});
    try{return await promise;}catch(e){if(programCache.get(code)?.promise===promise)programCache.delete(code);throw e;}
  }
- return {codes,paths,strings,combine,load,phenomenonPaths,combinePhenomena,loadPhenomena,academyPaths,combineAcademy,loadAcademy,combineAcademyProgram,loadAcademyProgram};
+ const advancedCache=new Map();
+ function combineAcademyAdvanced(code,base,file){
+   if(code!=="en"||file?.locale!==code||file.editorial_state!=="draft_not_independently_reviewed"||!Array.isArray(base)||!base.length||new Set(base.map(p=>p.id)).size!==base.length)throw Error("Invalid advanced study catalog");
+   validateAcademyNode(base,file.advanced_studies,["advanced_studies"]);
+   return {projects:file.advanced_studies,byId:new Map(file.advanced_studies.map(p=>[p.id,p]))};
+ }
+ async function loadAcademyAdvanced(code,base,fetcher,root){
+   if(code!=="en")return null;
+   const cached=advancedCache.get(code);if(cached?.base===base)return cached.promise;
+   const path="data/psychology/locales/en/academy-advanced.json";
+   const promise=(async()=>{const response=await fetcher(root?new URL(path,root).href:path,{cache:"no-cache"});if(!response.ok)throw Error("Advanced study HTTP "+response.status);return combineAcademyAdvanced(code,base,await response.json());})();
+   advancedCache.set(code,{base,promise});
+   try{return await promise;}catch(e){if(advancedCache.get(code)?.promise===promise)advancedCache.delete(code);throw e;}
+ }
+ return {codes,paths,strings,combine,load,phenomenonPaths,combinePhenomena,loadPhenomena,academyPaths,combineAcademy,loadAcademy,combineAcademyProgram,loadAcademyProgram,combineAcademyAdvanced,loadAcademyAdvanced};
 }
 const api=createApi(labels);
 if(typeof module!=="undefined"&&module.exports)module.exports=api;else root.PsykoTheoryLocale=api;
