@@ -5758,6 +5758,556 @@
           "editorial_state": "draft_not_independently_reviewed"
         }
       ]
+    },
+    {
+      "id": "fordypning_institusjoner",
+      "chapter": "psykisk-helse-institusjoner-og-behandling",
+      "theory": "psykiatri_institusjonshistorie",
+      "title": "The institutional history of Norwegian psychiatry",
+      "goal": "Examine architecture, legislation, patient experiences and historically situated practices together.",
+      "case": "A fictional museum group compares historical floor plans, hospital archives and patient accounts from different periods.",
+      "level": "advanced",
+      "questions": [
+        {
+          "prompt": "What can a historical floor plan document?",
+          "options": [
+            "How rooms were designed, but not patients' experiences on its own.",
+            "That all patients received the same treatment.",
+            "That practice corresponded to today's standards."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Architecture is one source for understanding institutional history.",
+            "A floor plan does not reveal every course of treatment.",
+            "Historical design does not establish current professional standards."
+          ]
+        },
+        {
+          "prompt": "What must be investigated to understand how legislation worked?",
+          "options": [
+            "Only when the law was passed.",
+            "How rules were followed in documented practice.",
+            "Only the building's facade."
+          ],
+          "correct": 1,
+          "feedback": [
+            "The date of enactment is relevant but does not capture practice.",
+            "Legal texts and compliance are distinct questions.",
+            "The facade provides insufficient information about rights."
+          ]
+        },
+        {
+          "prompt": "How can patient life be illuminated in a more nuanced way?",
+          "options": [
+            "Replace personal accounts with floor plans.",
+            "Assume that one source covers every period.",
+            "Compare multiple sources and their historical contexts."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Different types of sources illuminate different aspects of history.",
+            "The scope of the sources must be assessed.",
+            "Patient experiences, archives and historically situated practices can complement one another."
+          ]
+        }
+      ],
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "The institution as a historical framework",
+            "paragraphs": [
+              "The history of psychiatry concerns not only theories of treatment but also who gains access to help, how services are organized and how decision-making power is distributed. Asylums and hospitals were shaped by the medical ideals, public administration and social conditions of their times.",
+              "Gaustad, Dikemark and Vinderen represent different chapters in Norwegian institutional history. Buildings, archives and objects can illuminate how the institutions' responsibilities and organization changed over time."
+            ]
+          },
+          {
+            "title": "What do historical sources tell us?",
+            "paragraphs": [
+              "A floor plan can show how rooms and wards were planned, while a set of regulations describes how operations were intended to be organized. Neither source alone documents how patients and staff actually experienced everyday life.",
+              "By comparing archival material, historical descriptions and documented patient perspectives, researchers can investigate both an institution's stated purpose and its practice. Sources must be dated, and conflicting information must not be concealed."
+            ]
+          },
+          {
+            "title": "From institutions to continuity of services",
+            "paragraphs": [
+              "Modern community-oriented and rights-based service models represent different organizational ideals. WHO guidance describes desirable frameworks but does not demonstrate that every reform has produced the same consequences in every setting.",
+              "Compare two fictional descriptions of services by examining continuity, decision-making authority and patient perspectives. Historical conditions must not be assessed on the assumption that all institutions were alike or presented as current treatment standards."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://oslobyleksikon.no/side/Gaustad_sykehus",
+          "https://www.oslo-universitetssykehus.no/steder/dikemark/dikemark-psykiatriske-sykehusmuseum/",
+          "https://oslobyleksikon.no/side/Psykiatrisk_avdeling%2C_Vinderen",
+          "https://www.who.int/publications/i/item/9789240025707"
+        ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "biopsykososial_modell",
+        "shared": "Both perspectives allow mental health to be investigated in relation to circumstances beyond the individual. They can contribute different questions about the historical and social frameworks of healthcare.",
+        "difference": "Institutional history investigates how professions, buildings, regulations and authorities organize care. Engel's model is a framework for analyzing biological, psychological and social factors.",
+        "synthesis": "Historical sources can illuminate how an institution facilitated or restricted social relationships. A biopsychosocial research question can investigate the significance of such conditions but requires separate outcome data.",
+        "question": "An old floor plan shows large communal rooms. What conclusions can we draw about patients' mental health?",
+        "model_answer": "The floor plan documents planned physical organization, not experiences or health outcomes. Compare actual use, historical testimony and other relevant sources before investigating possible associations."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "The floor plan and everyday life",
+        "stages": [
+          {
+            "evidence": "A fictional museum group finds a historical floor plan with large communal rooms.",
+            "prompt": "What can the source be used for?",
+            "best": 2,
+            "options": [
+              {
+                "label": "Establish that all patients received good care.",
+                "feedback": "The floor plan does not document experienced practice."
+              },
+              {
+                "label": "Establish which diagnoses the patients had.",
+                "feedback": "Architecture cannot provide such clinical information."
+              },
+              {
+                "label": "Investigate planned organization and compare it with other sources.",
+                "feedback": "This treats the building as historical evidence with a limited scope."
+              }
+            ]
+          },
+          {
+            "evidence": "A contemporary diary describes how the communal room was rarely accessible.",
+            "prompt": "What should the museum group do?",
+            "best": 0,
+            "options": [
+              {
+                "label": "Present the difference between the plan and documented practice, with qualifications about the sources.",
+                "feedback": "This makes conflicting historical information visible rather than concealing it."
+              },
+              {
+                "label": "Automatically reject the floor plan.",
+                "feedback": "It remains relevant to understanding planning and ideals."
+              },
+              {
+                "label": "Generalize the diary to every institution.",
+                "feedback": "One source from one context does not provide such a comparative basis."
+              }
+            ]
+          }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "Which information describes a formal system, and which describes actual practice?",
+          "Which other sources would be needed before drawing a historical or institutional conclusion?"
+        ]
+      },
+      "transfer_questions": [
+        {
+          "id": "fordypning_institusjoner_transfer_01",
+          "prompt": "An archive contains a floor plan of an older institution. Which use of the source is defensible?",
+          "options": [
+            "Infer patients' subjective experiences directly from the floor plan.",
+            "Assume that all institutions had identical practices.",
+            "Compare the spatial design with contemporary sources about practice and experiences."
+          ],
+          "correct": 2,
+          "feedback": [
+            "This option draws a conclusion not sufficiently supported by the example. Compare the spatial design with contemporary sources about practice and experiences.",
+            "This option draws a conclusion not sufficiently supported by the example. Compare the spatial design with contemporary sources about practice and experiences.",
+            "Correct. Compare the spatial design with contemporary sources about practice and experiences. This applies the principle from the module's learning goal."
+          ],
+          "source_module_id": "fordypning_institusjoner",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "critical_questions": [
+        {
+          "id": "fordypning_institusjoner_critical_01",
+          "prompt": "Institutional regulations from one year describe a new practice. How can researchers investigate whether it was actually implemented?",
+          "options": [
+            "Compare the regulations with dated records, reports and accounts of experiences where such sources exist.",
+            "Treat the wording of the regulations as complete documentation of actual practice.",
+            "Use regulations from another period as direct confirmation without context."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Normative sources describe what was supposed to happen, not necessarily what actually happened.",
+            "Reconsider the limitation of the investigation. Normative sources describe what was supposed to happen, not necessarily what actually happened.",
+            "Reconsider the limitation of the investigation. Normative sources describe what was supposed to happen, not necessarily what actually happened."
+          ],
+          "source_module_id": "fordypning_institusjoner",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
+    },
+    {
+      "id": "fordypning_omsorg",
+      "chapter": "psykisk-helse-institusjoner-og-behandling",
+      "theory": "behandling_omsorg_relationshistorie",
+      "title": "Treatment, care and continuity of services",
+      "goal": "Distinguish professional interventions from practical support, dignity and continuity.",
+      "case": "A fictional evaluation compares service guidelines with patient care trajectories, perceived support and breakdowns in collaboration.",
+      "level": "advanced",
+      "questions": [
+        {
+          "prompt": "What is the relationship between treatment and care in this material?",
+          "options": [
+            "They are always identical.",
+            "They are related but illuminate different aspects of assistance.",
+            "Care has no significance for patient care trajectories."
+          ],
+          "correct": 1,
+          "feedback": [
+            "The concepts are related, not identical.",
+            "Treatment concerns professional interventions; care also encompasses support and continuity.",
+            "Practical support and dignity are relevant aspects of care."
+          ]
+        },
+        {
+          "prompt": "What does a guideline primarily show?",
+          "options": [
+            "That everyone received the assistance described.",
+            "That every intervention has documented effectiveness.",
+            "Which goals or procedures are recommended."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Actual practice must be investigated separately.",
+            "Recommendations do not automatically constitute evidence of effectiveness.",
+            "Guidelines describe goals and recommended practice."
+          ]
+        },
+        {
+          "prompt": "Which sources are needed to investigate a service?",
+          "options": [
+            "Sources that illuminate outcomes, rights and patient experiences.",
+            "Only a historical theory.",
+            "Only the number of recorded conversations."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Different questions require different types of documentation.",
+            "Historical contributions alone do not demonstrate the quality of a particular course of care.",
+            "Contact counts do not tell the whole story about the content of assistance."
+          ]
+        }
+      ],
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "Treatment and care as overlapping responsibilities",
+            "paragraphs": [
+              "Treatment may have a clear professional goal and a described method. Care also includes respect, practical support, safety and continuity. Peplau's nursing theory emphasizes the professional relationship, while Engel's biopsychosocial model draws attention to multiple levels of explanation.",
+              "These perspectives generate different questions about how assistance is organized and experienced. A theory of relational care is not the same as an effectiveness study of a specific psychotherapy method."
+            ]
+          },
+          {
+            "title": "Transitions and responsibility",
+            "paragraphs": [
+              "When a person encounters several services, the quality of collaboration between them can influence whether follow-up is continuous. A plan can specify responsibilities, expected tasks and contact times, but the plan alone does not demonstrate that the transition actually worked.",
+              "In a fictional course of care, researchers can examine both documented agreements and what happened after the transfer. This provides different measures of organization, implementation and experience."
+            ]
+          },
+          {
+            "title": "Evaluating service quality",
+            "paragraphs": [
+              "Patients' accounts can illuminate dignity, communication and perceived continuity. Recorded data can be used to investigate waiting times or interruptions in follow-up. To evaluate a service, measures must be linked to clear questions and potential sources of error.",
+              "Analyze a fictional course of care in which follow-up was planned but not implemented as expected. Distinguish professional goals, actual practice and experienced care without making an individual clinical or legal assessment."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://archive.org/details/interpersonalrel00pepl",
+          "https://pubmed.ncbi.nlm.nih.gov/847460/",
+          "https://www.who.int/publications/i/item/9789240025707",
+          "https://www.helsedirektoratet.no/nasjonale-forlop/psykiske-lidelser-voksne"
+        ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "psykiatri_institusjonshistorie",
+        "shared": "Both fields investigate how mental healthcare is shaped by organization, professional ideals, professional roles and interaction.",
+        "difference": "Institutional history examines historical changes in organization and authority. Research on care and treatment also examines how assistance is actually delivered, experienced and continued.",
+        "synthesis": "Comparing historical plans and documented service trajectories can illuminate the gap between organizational ideals and actual practice. The patient perspective can supplement an institution's own documentation.",
+        "question": "A reform introduces a new plan for collaboration between services. What is missing when establishing whether care actually became more continuous?",
+        "model_answer": "Investigate actual implementation, transitions, interruptions in follow-up and participants' experiences, preferably before and after the reform. An organizational plan alone documents neither quality nor effectiveness."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "The transition between services",
+        "stages": [
+          {
+            "evidence": "A fictional reform provides clearer plans for transfers between two services.",
+            "prompt": "How should implementation be evaluated?",
+            "best": 1,
+            "options": [
+              {
+                "label": "Count only the number of plans written.",
+                "feedback": "Planning is not the same as actual continuity."
+              },
+              {
+                "label": "Track actual transitions, agreements, interruptions and service users' experiences.",
+                "feedback": "This provides information about both organizational practice and experienced care."
+              },
+              {
+                "label": "Measure only satisfaction with the appearance of the documents.",
+                "feedback": "This does not measure the quality of the course of care."
+              }
+            ]
+          },
+          {
+            "evidence": "The plans are complete, but several people experience long interruptions in follow-up.",
+            "prompt": "What should the conclusion be?",
+            "best": 2,
+            "options": [
+              {
+                "label": "The reform works fully because every plan is complete.",
+                "feedback": "Documented planning is not documented implementation."
+              },
+              {
+                "label": "All employees lack the ability to provide good care.",
+                "feedback": "The material cannot establish such an individual characterization."
+              },
+              {
+                "label": "Distinguish improved documentation from inadequate continuity and investigate the causes of interruptions.",
+                "feedback": "This identifies where in the course of care the evaluation requires additional data."
+              }
+            ]
+          }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "What assistance was planned, and what was actually delivered?",
+          "How can experienced care and documented continuity be described separately?"
+        ]
+      },
+      "transfer_questions": [
+        {
+          "id": "fordypning_omsorg_transfer_01",
+          "prompt": "A new guideline recommends continuous follow-up. What must be investigated to assess whether continuity has actually improved?",
+          "options": [
+            "Documented practice, relevant outcomes and patient experiences.",
+            "Only whether the guideline contains a recommendation.",
+            "Only whether the number of planned consultations is higher."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Correct. Documented practice, relevant outcomes and patient experiences. This applies the principle from the module's learning goal.",
+            "This option draws a conclusion not sufficiently supported by the example. Documented practice, relevant outcomes and patient experiences.",
+            "This option draws a conclusion not sufficiently supported by the example. Documented practice, relevant outcomes and patient experiences."
+          ],
+          "source_module_id": "fordypning_omsorg",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "critical_questions": [
+        {
+          "id": "fordypning_omsorg_critical_01",
+          "prompt": "A service reports more consultations following a reform. What would provide a more comprehensive evaluation of care and continuity?",
+          "options": [
+            "Use consultation counts as a direct measure of dignity and continuity.",
+            "Investigate completed follow-up, transitions between services, outcomes and experiences.",
+            "Compare only planned resources and assume that practice followed the plan."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Reconsider the limitation of the investigation. Service activity, quality, experience and outcomes are distinct measures.",
+            "Service activity, quality, experience and outcomes are distinct measures.",
+            "Reconsider the limitation of the investigation. Service activity, quality, experience and outcomes are distinct measures."
+          ],
+          "source_module_id": "fordypning_omsorg",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
+    },
+    {
+      "id": "fordypning_kriseintervensjon",
+      "chapter": "psykisk-helse-institusjoner-og-behandling",
+      "theory": "kriseintervensjon_historie",
+      "title": "Crisis intervention and service development",
+      "goal": "Distinguish historical crisis models, recommendations and studies of service effectiveness.",
+      "case": "A fictional research group reads historical writings about crises, modern service guidance and evaluations of follow-up.",
+      "level": "advanced",
+      "questions": [
+        {
+          "prompt": "What does crisis assistance encompass according to the material?",
+          "options": [
+            "Only one particular conversational method.",
+            "Only recording contact.",
+            "Practical support, professional assessment and further follow-up."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Crisis assistance can have several components.",
+            "Contact records are only one possible source of information.",
+            "All three aspects may be relevant and must be understood in context."
+          ]
+        },
+        {
+          "prompt": "What must be investigated to say something about the effectiveness of a service?",
+          "options": [
+            "Relevant practice and outcomes in dedicated studies.",
+            "Only the age of the historical model.",
+            "Only whether guidance has been published."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Service effectiveness requires appropriate evidence.",
+            "Historical origins do not establish effectiveness.",
+            "Guidance describes recommendations, not automatically results."
+          ]
+        },
+        {
+          "prompt": "What is an important limitation?",
+          "options": [
+            "All crises follow the same trajectory.",
+            "A crisis is not itself a diagnosis, and contact does not prove that needs have been met.",
+            "A recorded inquiry shows that all assistance has been completed."
+          ],
+          "correct": 1,
+          "feedback": [
+            "No single model describes every crisis.",
+            "The professional concept and recorded contact have limited scope.",
+            "Further needs and actual follow-up must be investigated."
+          ]
+        }
+      ],
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "Crisis assistance as a history of professional practice and services",
+            "paragraphs": [
+              "Crisis intervention refers to different forms of assistance adapted to circumstances, not one specific diagnosis or treatment. Lindemann's clinical observations of grief and Caplan's preventive perspective contributed different questions about adversity and available support systems.",
+              "Later guidelines and research syntheses focus on practical support, safety and coordination, among other issues. Historical professional programs must be distinguished from evidence about the effectiveness of specific modern services."
+            ]
+          },
+          {
+            "title": "Different foundations for knowledge",
+            "paragraphs": [
+              "A clinical observation can generate hypotheses about experiences and needs, whereas a research synthesis compares results from several studies. Normative guidance describes recommended frameworks and may draw on research and professional consensus, but it is not itself a controlled effectiveness trial.",
+              "In a fictional community, researchers can investigate whether assistance was accessible, whether participants could participate in decisions and whether further follow-up actually took place. Recorded contact and lasting effectiveness must be measured separately."
+            ]
+          },
+          {
+            "title": "From short-term contact to continuity of assistance",
+            "paragraphs": [
+              "Crisis assistance can include practical, social and healthcare tasks with different purposes and competency requirements. A service that has reached many people quickly is not automatically documented as suitable for every need or effective over a longer period.",
+              "Suggest a design for evaluating a fictional crisis service at two points in time. Describe potential sources of error and relevant outcomes. The task concerns service research and must not be used as individual triage or a treatment recommendation."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://psychiatryonline.org/doi/full/10.1176/ajp.101.2.141",
+          "https://wellcomecollection.org/works/mzxhk64x",
+          "https://pubmed.ncbi.nlm.nih.gov/18181708/",
+          "https://www.who.int/publications/i/item/9789240025721",
+          "https://www.helsedirektoratet.no/nasjonale-forlop/psykiske-lidelser-voksne"
+        ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "trygghet_tillit_krisehjelp",
+        "shared": "Both perspectives investigate how assistance following adversity can be organized around safety, practical needs, respect and accessible support.",
+        "difference": "The safety perspective distinguishes actual safety from perceived safety. The history of crisis intervention services also examines organization, competence, further follow-up and the distribution of responsibilities.",
+        "synthesis": "An evaluation can investigate whether initial contact leads to access to relevant support and whether responsibility and follow-up are maintained. Short-term safety and long-term service continuity are different outcomes.",
+        "question": "A crisis assistance program reports high contact coverage during the first week. Which data are needed to assess safety and further follow-up?",
+        "model_answer": "Investigate actual accessibility, perceived safety, relevant needs, further contact and attrition at several points in time. Contact coverage alone does not document safety or effectiveness."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "From contact to follow-up",
+        "stages": [
+          {
+            "evidence": "A fictional crisis service reports high contact coverage in the first week.",
+            "prompt": "What should the next evaluation investigate?",
+            "best": 0,
+            "options": [
+              {
+                "label": "Accessibility, relevant needs, further follow-up and attrition.",
+                "feedback": "This distinguishes short-term contact from the actual course of assistance."
+              },
+              {
+                "label": "Only whether every contact lasted equally long.",
+                "feedback": "Conversation length does not document whether needs were met."
+              },
+              {
+                "label": "Assume that high coverage means lasting effectiveness.",
+                "feedback": "Short-term process information is not a long-term outcome."
+              }
+            ]
+          },
+          {
+            "evidence": "At follow-up, some groups turn out not to have gained access to further help.",
+            "prompt": "How should the finding be used?",
+            "best": 1,
+            "options": [
+              {
+                "label": "Reject all previous contact records.",
+                "feedback": "They remain relevant as process data."
+              },
+              {
+                "label": "Investigate barriers, allocation of responsibilities and differences between groups.",
+                "feedback": "This directs the evaluation toward specific shortcomings in service organization."
+              },
+              {
+                "label": "Attribute the difference to a lack of personal resilience.",
+                "feedback": "This overlooks actual access conditions and assigns responsibility without evidence."
+              }
+            ]
+          }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "What is the difference between recorded contact, access and further follow-up?",
+          "Which outcomes are missing if we want to assess whether a service worked?"
+        ]
+      },
+      "transfer_questions": [
+        {
+          "id": "fordypning_kriseintervensjon_transfer_01",
+          "prompt": "A crisis assistance program records many initial contacts. What must be investigated before drawing conclusions about effectiveness?",
+          "options": [
+            "That the number of contacts alone shows that all needs have been met.",
+            "Actual assistance, follow-up and relevant outcomes.",
+            "That everyone who made contact experienced the same effect."
+          ],
+          "correct": 1,
+          "feedback": [
+            "This option draws a conclusion not sufficiently supported by the example. Actual assistance, follow-up and relevant outcomes.",
+            "Correct. Actual assistance, follow-up and relevant outcomes. This applies the principle from the module's learning goal.",
+            "This option draws a conclusion not sufficiently supported by the example. Actual assistance, follow-up and relevant outcomes."
+          ],
+          "source_module_id": "fordypning_kriseintervensjon",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "critical_questions": [
+        {
+          "id": "fordypning_kriseintervensjon_critical_01",
+          "prompt": "A new crisis model is recommended in professional guidance. What must be investigated before claiming that the model improves assistance?",
+          "options": [
+            "Whether the guidance is newer than previous recommendations, as proof of effectiveness.",
+            "Whether more employees have read the guidance, as the sole measure of effectiveness.",
+            "How the model is implemented in practice, relevant outcomes and alternative explanations for change."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Reconsider the limitation of the investigation. Recommendations and documented service effectiveness must be kept distinct.",
+            "Reconsider the limitation of the investigation. Recommendations and documented service effectiveness must be kept distinct.",
+            "Recommendations and documented service effectiveness must be kept distinct."
+          ],
+          "source_module_id": "fordypning_kriseintervensjon",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
     }
   ]
 }
