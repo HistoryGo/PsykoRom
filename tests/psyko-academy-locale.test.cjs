@@ -78,3 +78,45 @@ test("academy locale loading is local, cached, and retryable",async()=>{
  assert.equal(await api.loadAcademy("fr",source,fetcher,root),null);
  assert.equal(seen.length,1);
 });
+
+test("English program preserves all six chapters, 35 modules and canonical exam answer indices",()=>{
+ const original=read("psykoakademiet.json"),file=read("locales/en/academy-program.json");
+ const before=JSON.stringify(original);
+ const bundle=api.combineAcademyProgram("en",original.study_program,original.chapter_exams,file);
+ assert.equal(bundle.program.chapters.length,6);
+ assert.equal(bundle.exams.length,6);
+ assert.equal(bundle.exams.reduce((n,e)=>n+e.questions.length,0),35);
+ assert.deepEqual(bundle.program.chapters.flatMap(c=>c.module_ids),original.study_program.chapters.flatMap(c=>c.module_ids));
+ for(const [i,e] of bundle.exams.entries()){
+  assert.equal(e.id,original.chapter_exams[i].id);
+  assert.deepEqual(e.questions.map(q=>[q.correct,q.module_id]),original.chapter_exams[i].questions.map(q=>[q.correct,q.module_id]));
+ }
+ assert.equal(JSON.stringify(original),before);
+});
+test("Reject modified program routes, exam answers, review links and incomplete translations",()=>{
+ const original=read("psykoakademiet.json"),file=read("locales/en/academy-program.json");
+ const validate=x=>api.combineAcademyProgram("en",original.study_program,original.chapter_exams,x);
+ const clone=()=>JSON.parse(JSON.stringify(file));
+ for(const mutate of [
+  x=>x.study_program.chapters[0].module_ids.reverse(),
+  x=>x.study_program.chapters[0].reflection_choice.correct=2,
+  x=>x.chapter_exams[0].questions[0].correct=2,
+  x=>x.chapter_exams[0].questions[0].module_id="other",
+  x=>x.chapter_exams.pop(),
+  x=>x.study_program.chapters[0].introduction="",
+  x=>x.chapter_exams[0].questions[0].prompt=original.chapter_exams[0].questions[0].prompt
+ ]){const x=clone();mutate(x);assert.throws(()=>validate(x));}
+ assert.throws(()=>api.combineAcademyProgram("fr",original.study_program,original.chapter_exams,file));
+});
+test("English program loading uses local public data, retries and caches",async()=>{
+ const original=read("psykoakademiet.json"),file=read("locales/en/academy-program.json"),seen=[];
+ const {study_program:p,chapter_exams:e}=original,root="https://example.test/Psyko/";
+ await assert.rejects(api.loadAcademyProgram("en",p,e,async()=>({ok:false,status:404}),root));
+ const fetcher=async url=>{seen.push(url);return {ok:true,json:async()=>file};};
+ const a=await api.loadAcademyProgram("en",p,e,fetcher,root);
+ const b=await api.loadAcademyProgram("en",p,e,fetcher,root);
+ assert.equal(a,b);assert.equal(a.exams.length,6);
+ assert.deepEqual(seen,[root+"data/psychology/locales/en/academy-program.json"]);
+ assert.equal(await api.loadAcademyProgram("fr",p,e,fetcher,root),null);
+ assert.equal(seen.length,1);
+});
