@@ -4296,6 +4296,370 @@
           "editorial_state": "draft_not_independently_reviewed"
         }
       ]
+    },
+    {
+      "id": "fordypning_attribusjon",
+      "chapter": "kognisjon-folelser-og-atferd",
+      "theory": "hverdagsattribusjon_og_vaner",
+      "title": "Everyday explanations, choices and habits",
+      "goal": "Distinguish observable actions from attributed motives and examine their context.",
+      "case": "In a hypothetical experiment, readers receive the same description of a delay but different information about transportation problems.",
+      "level": "advanced",
+      "questions": [
+        {
+          "prompt": "What can the variation in information illuminate?",
+          "options": [
+            "Whether all delays have the same cause.",
+            "How situational information influences explanations of the action.",
+            "Whether the person has a fixed hidden motive."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Causes can vary between events.",
+            "Attributions can be investigated by varying context.",
+            "The task does not provide certain access to the person's motive."
+          ]
+        },
+        {
+          "prompt": "What should a good hypothesis make possible?",
+          "options": [
+            "Explaining every outcome retrospectively without distinction.",
+            "Rejecting data that do not fit.",
+            "Distinguishing it from alternative explanations using data."
+          ],
+          "correct": 2,
+          "feedback": [
+            "A hypothesis needs specific, testable expectations.",
+            "Discrepant results are relevant.",
+            "Different predictions can help researchers distinguish hypotheses."
+          ]
+        },
+        {
+          "prompt": "How should a recurring habit be understood?",
+          "options": [
+            "In light of the situation and cues associated with repetition of the action.",
+            "As conclusive evidence of character.",
+            "As proof that rapid thinking is always wrong."
+          ],
+          "correct": 0,
+          "feedback": [
+            "The environment can contribute to how a habit is learned and maintained.",
+            "An action alone does not establish character.",
+            "Quick decision rules can also work well in a given context."
+          ]
+        }
+      ],
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "When actions are given explanations",
+            "paragraphs": [
+              "Attribution refers to how people assign possible causes to events and actions. Heider investigated how everyday explanations can focus on personal characteristics or situational circumstances. Both types of explanation may also be relevant simultaneously.",
+              "Imagine a student arriving late for class. The delay is an observation, whereas claims about lack of interest or transportation problems are hypotheses. Distinguishing these levels is necessary if the explanations are to be investigated."
+            ]
+          },
+          {
+            "title": "Decisions and habits",
+            "paragraphs": [
+              "Heuristics are simplified judgment rules that can be useful or misleading depending on the task. Habits concern how repeated actions become associated with environmental cues. A routine choice therefore need not result from a new, extensive evaluation every time.",
+              "In a fictional experiment, researchers can change the location of a familiar object and investigate whether a routine changes. The experiment illuminates the role of situational cues but does not by itself establish what participants want or which personality traits they have."
+            ]
+          },
+          {
+            "title": "From plausibility to empirical testing",
+            "paragraphs": [
+              "An explanation should be evaluated both by what it makes understandable and by what kind of observation could challenge it. Information about different situations, repeated actions and a person's own account can help researchers distinguish alternative hypotheses.",
+              "Formulate two possible causes of the same fictional action and suggest how each could be investigated. Do not use a single event to characterize a real person as irrational, lazy or manipulative."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://books.google.com/books/about/The_Psychology_of_Interpersonal_Relation.html?id=A23uUgziTKAC",
+          "https://www.science.org/doi/10.1126/science.185.4157.1124",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC4566897/",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC7930832/"
+        ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "heuristikker",
+        "shared": "Both perspectives investigate how people navigate situations when information is limited and how circumstances can influence interpretations of events.",
+        "difference": "Attribution theory investigates which causes people assign to actions. Research on heuristics examines simplified judgment rules. Habit research additionally concerns repetition in response to familiar situational cues.",
+        "synthesis": "An observer may use a readily available explanation when a colleague arrives late. Researchers can investigate which information is available and which causes the observer assigns to the event without assuming the explanation is correct.",
+        "question": "A reader assumes that a colleague who arrives late lacks motivation. How can we investigate whether contextual information changes this attribution?",
+        "model_answer": "Give randomly assigned groups different but controlled information about the situation. Measure causal explanations separately from evaluations of the colleague. This reveals possible influences on attribution, not the colleague's actual motive."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "The delay",
+        "stages": [
+          {
+            "evidence": "Two groups read the same fictional description of a delay, but only one receives information about a transportation disruption.",
+            "prompt": "How can attribution be investigated?",
+            "best": 1,
+            "options": [
+              {
+                "label": "Ask the groups to determine the actual cause.",
+                "feedback": "They have insufficient information to establish what actually happened."
+              },
+              {
+                "label": "Measure which causes readers assign to the event under each condition.",
+                "feedback": "This investigates how situational information can influence interpretation."
+              },
+              {
+                "label": "Give the groups different protagonists and events.",
+                "feedback": "These differences make it harder to isolate the information condition."
+              }
+            ]
+          },
+          {
+            "evidence": "The group receiving transportation information gives fewer person-based explanations.",
+            "prompt": "Which statement is most precise?",
+            "best": 2,
+            "options": [
+              {
+                "label": "The group has proved that the transportation disruption was the cause.",
+                "feedback": "Readers' judgments do not establish the actual cause."
+              },
+              {
+                "label": "Everyone without the information is prejudiced.",
+                "feedback": "A group-level pattern provides no basis for characterizing an individual."
+              },
+              {
+                "label": "Situational information can influence attributions in this task.",
+                "feedback": "This limits the finding to what has actually been investigated."
+              }
+            ]
+          }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "Which explanations did I assign to the event, and what information did I have?",
+          "Which situational explanations could I investigate before drawing conclusions about motives?"
+        ]
+      },
+      "transfer_questions": [
+        {
+          "id": "fordypning_attribusjon_transfer_01",
+          "prompt": "An observer learns that a colleague who arrived late had no transportation. What can a change in the observer's judgment illuminate?",
+          "options": [
+            "How situational information influences causal explanations.",
+            "The colleague's actual motive with certainty.",
+            "Whether the observer has one immutable explanatory style."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Correct. How situational information influences causal explanations. This applies the principle from the module's learning goal.",
+            "This option draws a conclusion not sufficiently supported by the example. How situational information influences causal explanations.",
+            "This option draws a conclusion not sufficiently supported by the example. How situational information influences causal explanations."
+          ],
+          "source_module_id": "fordypning_attribusjon",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "critical_questions": [
+        {
+          "id": "fordypning_attribusjon_critical_01",
+          "prompt": "Observers attribute a delay to laziness when situational information is missing. How can the explanatory pattern be investigated?",
+          "options": [
+            "Interpret the observers' reasoning as conclusive information about the delayed person's motive.",
+            "Vary situational information systematically and compare the explanations provided.",
+            "Remove all alternative explanations from the questionnaire before the study."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Reconsider the limitation of the investigation. A controlled information design can illuminate how interpretation changes.",
+            "A controlled information design can illuminate how interpretation changes.",
+            "Reconsider the limitation of the investigation. A controlled information design can illuminate how interpretation changes."
+          ],
+          "source_module_id": "fordypning_attribusjon",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
+    },
+    {
+      "id": "fordypning_stress",
+      "chapter": "kognisjon-folelser-og-atferd",
+      "theory": "stressvurdering",
+      "title": "Stress, situational demands and coping resources",
+      "goal": "Understand appraisal models without reducing adversity to thoughts or blame.",
+      "case": "A fictional diary study records work demands, available support, appraisals and perceived strain over several weeks.",
+      "level": "advanced",
+      "questions": [
+        {
+          "prompt": "What does the appraisal model describe?",
+          "options": [
+            "That strain is caused only by thoughts.",
+            "That the same demand always produces the same response.",
+            "The interplay between demands, appraisals and coping opportunities."
+          ],
+          "correct": 2,
+          "feedback": [
+            "External circumstances and resources are also relevant.",
+            "Context and available resources can vary.",
+            "The model examines several aspects of the situation."
+          ]
+        },
+        {
+          "prompt": "What can diary data contribute?",
+          "options": [
+            "Patterns linking situations, appraisals and reported outcomes.",
+            "A definitive allocation of causes for all participants.",
+            "A ranking of personal strength."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Repeated records can describe associations.",
+            "Observational data alone do not prove causation.",
+            "The model is not a measure of personal worth or strength."
+          ]
+        },
+        {
+          "prompt": "Which factors must not be omitted from the explanation?",
+          "options": [
+            "All factors outside thoughts.",
+            "Physiological factors and actual external stressors.",
+            "Everything except the first diary entry."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Actual stressors cannot be reduced to appraisal.",
+            "The appraisal model does not replace physiological or social research.",
+            "More observations and relevant explanations are needed."
+          ]
+        }
+      ],
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "Demands, appraisal and resources",
+            "paragraphs": [
+              "Lazarus and Folkman's transactional model examines stress in the interaction between the person and the environment. Primary appraisal concerns what is perceived to be at stake, while secondary appraisal concerns which courses of action and resources are available or perceived to be available.",
+              "A situation can take on a different meaning when new information arrives or when actual resources change. The model does not imply that external stressors are unreal or can be removed simply by thinking differently."
+            ]
+          },
+          {
+            "title": "Coping in a changing situation",
+            "paragraphs": [
+              "In a fictional teaching example, two students receive the same task, but one has received relevant training and the other lacks necessary equipment. Both the objective demands of the situation and the students' appraisals may be relevant to explaining how they approach the task.",
+              "Researchers can examine different coping strategies in light of what a person can actually influence. A strategy must be evaluated in its context rather than automatically categorized as always good or bad."
+            ]
+          },
+          {
+            "title": "Investigating change over time",
+            "paragraphs": [
+              "Diary studies can record situations, appraisals and outcomes repeatedly for the same participant. This makes it possible to study within-person variation, but even repeated associations do not necessarily establish which variable causes the change.",
+              "Suggest how a study could distinguish actual work demands from perceived resources. Stress appraisals and physiological stress responses can be investigated together, but neither approach replaces the other."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://pubmed.ncbi.nlm.nih.gov/3712234/",
+          "https://www.who.int/news-room/questions-and-answers/item/stress"
+        ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "resiliens",
+        "shared": "Both perspectives investigate how people interact with stressors and available resources, and require taking the actual conditions of a situation seriously.",
+        "difference": "The stress appraisal model describes appraisal of demands and opportunities in specific situations, among other things. Resilience research investigates how adaptation varies over time under significant adversity.",
+        "synthesis": "Repeated measures of demands, opportunities for action and support can illuminate possible processes in a longer course of adaptation. They cannot replace measures of actual resources and outcomes.",
+        "question": "A workplace introduces improved staffing. How can both perspectives be used to investigate the consequences over time?",
+        "model_answer": "Measure work demands, perceived resources and strain before and after the change, and track relevant adaptation outcomes over a longer period. Examine comparison conditions before attributing effects to staffing."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "Changing work demands",
+        "stages": [
+          {
+            "evidence": "A fictional organization records work demands, available assistance and perceived strain weekly.",
+            "prompt": "How can the stress appraisal model be used?",
+            "best": 0,
+            "options": [
+              {
+                "label": "Distinguish actual demands, what is at stake and perceived resources.",
+                "feedback": "This makes the situation and primary and secondary appraisal separate research questions."
+              },
+              {
+                "label": "Measure only how positively employees think.",
+                "feedback": "This can overlook actual working conditions and available assistance."
+              },
+              {
+                "label": "Use a single score for personal resilience.",
+                "feedback": "Such a score does not capture the situation-dependent processes."
+              }
+            ]
+          },
+          {
+            "evidence": "After staffing improves, less strain is reported, but work tasks have also changed.",
+            "prompt": "What should be investigated?",
+            "best": 1,
+            "options": [
+              {
+                "label": "Attribute all change to employees' thoughts.",
+                "feedback": "This overlooks changes in working conditions."
+              },
+              {
+                "label": "Record both organizational changes and examine temporal order and alternatives.",
+                "feedback": "This provides a more testable basis for evaluating possible explanations."
+              },
+              {
+                "label": "Staffing is irrelevant because several things changed.",
+                "feedback": "Confounding limits causal interpretation but does not prove a lack of effect."
+              }
+            ]
+          }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "What were the actual demands, and which resources were available?",
+          "How can I distinguish changed circumstances from changed appraisals of them?"
+        ]
+      },
+      "transfer_questions": [
+        {
+          "id": "fordypning_stress_transfer_01",
+          "prompt": "Two fictional workers face the same deadline but have different resources. What does the appraisal model illuminate?",
+          "options": [
+            "That demands external to the person are irrelevant.",
+            "The interplay between demands, situational appraisal and coping opportunities.",
+            "That reported stress alone establishes responsibility for the strain."
+          ],
+          "correct": 1,
+          "feedback": [
+            "This option draws a conclusion not sufficiently supported by the example. The interplay between demands, situational appraisal and coping opportunities.",
+            "Correct. The interplay between demands, situational appraisal and coping opportunities. This applies the principle from the module's learning goal.",
+            "This option draws a conclusion not sufficiently supported by the example. The interplay between demands, situational appraisal and coping opportunities."
+          ],
+          "source_module_id": "fordypning_stress",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "critical_questions": [
+        {
+          "id": "fordypning_stress_critical_01",
+          "prompt": "Diaries show that perceived demands and reported stress rise simultaneously. Which data could better clarify the relationship?",
+          "options": [
+            "More simultaneous self-reports without recording demands or resources.",
+            "Only a final score used to explain the entire course of events.",
+            "Measurements over time of actual demands, appraisals, resources and relevant physiological factors."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Reconsider the limitation of the investigation. Multiple levels of explanation and temporal order are relevant when interpreting associations.",
+            "Reconsider the limitation of the investigation. Multiple levels of explanation and temporal order are relevant when interpreting associations.",
+            "Multiple levels of explanation and temporal order are relevant when interpreting associations."
+          ],
+          "source_module_id": "fordypning_stress",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
     }
   ]
 }
