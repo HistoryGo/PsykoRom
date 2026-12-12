@@ -1863,7 +1863,7 @@ test("English internal certificate requires current canonical passes in every su
   await page.locator('[data-academy-locale="en"] [data-program-certificate]').waitFor();
   await page.locator("[data-program-certificate] summary").click();
   assert.equal(await page.locator("[data-program-certificate] li").count(),6);
-  assert.match(await page.locator("[data-program-certificate]").innerText(),/not a degree/);
+  assert.match(await page.locator("[data-program-certificate]").innerText(),/not an academic degree/);
   await page.locator("#psyko-language-select").selectOption("nb");
   assert.equal(await page.locator("[data-program-certificate]").count(),1);
   assert.equal(await page.evaluate(()=>window.PsychologyRoom.getAcademyProgramCompetency().eligible),true);
