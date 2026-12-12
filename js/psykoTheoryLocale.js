@@ -359,7 +359,7 @@ function createApi(labels){
    try{return await promise;}catch(e){if(phenomenonCache.get(code)?.promise===promise)phenomenonCache.delete(code);throw e;}
  }
  // Academy content is versioned public data. The original catalog remains canonical.
- const academyMetadata=new Set(["id","chapter","theory","phenomenon","tool","level","correct","best","editorial_state","source_urls","target_theory","source_module_id"]);
+ const academyMetadata=new Set(["id","chapter","theory","phenomenon","tool","level","correct","best","editorial_state","source_urls","target_theory","source_module_id","module_ids","module_id","exam_id","order"]);
  function academyPaths(code){
    return code==="en"?["data/psychology/locales/en/academy-modules.json"]:[];
  }
@@ -390,7 +390,23 @@ function createApi(labels){
    academyCache.set(code,{base,promise});
    try{return await promise;}catch(e){if(academyCache.get(code)?.promise===promise)academyCache.delete(code);throw e;}
  }
- return {codes,paths,strings,combine,load,phenomenonPaths,combinePhenomena,loadPhenomena,academyPaths,combineAcademy,loadAcademy};
+ const programCache=new Map();
+ function combineAcademyProgram(code,program,exams,file){
+   if(code!=="en"||file?.locale!==code||file.editorial_state!=="draft_not_independently_reviewed"||!program||!Array.isArray(exams)||!exams.length)throw Error("Invalid academy program");
+   // Identifiers and module order remain identical to the Norwegian assessment.
+   validateAcademyNode(program,file.study_program,["study_program"]);
+   validateAcademyNode(exams,file.chapter_exams,["chapter_exams"]);
+   return {program:file.study_program,exams:file.chapter_exams};
+ }
+ async function loadAcademyProgram(code,program,exams,fetcher,root){
+   if(code!=="en")return null;
+   const cached=programCache.get(code);if(cached?.program===program&&cached?.exams===exams)return cached.promise;
+   const path="data/psychology/locales/en/academy-program.json";
+   const promise=(async()=>{const response=await fetcher(root?new URL(path,root).href:path,{cache:"no-cache"});if(!response.ok)throw Error("Program HTTP "+response.status);return combineAcademyProgram(code,program,exams,await response.json());})();
+   programCache.set(code,{program,exams,promise});
+   try{return await promise;}catch(e){if(programCache.get(code)?.promise===promise)programCache.delete(code);throw e;}
+ }
+ return {codes,paths,strings,combine,load,phenomenonPaths,combinePhenomena,loadPhenomena,academyPaths,combineAcademy,loadAcademy,combineAcademyProgram,loadAcademyProgram};
 }
 const api=createApi(labels);
 if(typeof module!=="undefined"&&module.exports)module.exports=api;else root.PsykoTheoryLocale=api;
