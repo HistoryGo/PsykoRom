@@ -358,7 +358,39 @@ function createApi(labels){
    phenomenonCache.set(code,{base,promise});
    try{return await promise;}catch(e){if(phenomenonCache.get(code)?.promise===promise)phenomenonCache.delete(code);throw e;}
  }
- return {codes,paths,strings,combine,load,phenomenonPaths,combinePhenomena,loadPhenomena};
+ // Academy content is versioned public data. The original catalog remains canonical.
+ const academyMetadata=new Set(["id","chapter","theory","phenomenon","tool","level","correct","best","editorial_state","source_urls","target_theory","source_module_id"]);
+ function academyPaths(code){
+   return code==="en"?["data/psychology/locales/en/academy-modules.json"]:[];
+ }
+ function validateAcademyNode(a,b,keys=[]){
+   if(Array.isArray(a)){
+     if(!Array.isArray(b)||a.length!==b.length)throw Error("Academy array mismatch "+keys.join("."));
+     a.forEach((v,i)=>validateAcademyNode(v,b[i],[...keys,i]));
+   }else if(a!==null&&typeof a==="object"){
+     if(!b||typeof b!=="object"||Array.isArray(b)||!equal(Object.keys(a).sort(),Object.keys(b).sort()))throw Error("Academy structure mismatch "+keys.join("."));
+     for(const k of Object.keys(a))validateAcademyNode(a[k],b[k],[...keys,k]);
+   }else if(typeof a==="string"&&!keys.some(k=>academyMetadata.has(k))){
+     if(!nonempty(b)||a===b)throw Error("Missing academy translation "+keys.join("."));
+   }else if(a!==b)throw Error("Academy metadata mismatch "+keys.join("."));
+ }
+ function combineAcademy(code,base,file){
+   if(!academyPaths(code).length||!Array.isArray(base)||!base.length||new Set(base.map(m=>m.id)).size!==base.length||
+      file?.locale!==code||file.editorial_state!=="draft_not_independently_reviewed"||!Array.isArray(file.modules)||
+      file.modules.length!==base.length||new Set(file.modules.map(m=>m.id)).size!==base.length)throw Error("Invalid academy catalog");
+   const map=new Map(file.modules.map(m=>[m.id,m]));
+   const modules=base.map(m=>{const translated=map.get(m.id);validateAcademyNode(m,translated,[m.id]);return translated;});
+   return {code,labels:strings(code),modules,byId:new Map(modules.map(m=>[m.id,m]))};
+ }
+ const academyCache=new Map();
+ async function loadAcademy(code,base,fetcher,root){
+   const path=academyPaths(code)[0];if(!path)return null;
+   const cached=academyCache.get(code);if(cached?.base===base)return cached.promise;
+   const promise=(async()=>{const response=await fetcher(root?new URL(path,root).href:path,{cache:"no-cache"});if(!response.ok)throw Error("Academy HTTP "+response.status);return combineAcademy(code,base,await response.json());})();
+   academyCache.set(code,{base,promise});
+   try{return await promise;}catch(e){if(academyCache.get(code)?.promise===promise)academyCache.delete(code);throw e;}
+ }
+ return {codes,paths,strings,combine,load,phenomenonPaths,combinePhenomena,loadPhenomena,academyPaths,combineAcademy,loadAcademy};
 }
 const api=createApi(labels);
 if(typeof module!=="undefined"&&module.exports)module.exports=api;else root.PsykoTheoryLocale=api;
