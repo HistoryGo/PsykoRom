@@ -5024,6 +5024,373 @@
           "editorial_state": "draft_not_independently_reviewed"
         }
       ]
+    },
+    {
+      "id": "fordypning_stigma",
+      "chapter": "sosialpsykologi-normalitet-og-stigma",
+      "theory": "stigma_sosial_merking",
+      "title": "Stigma, social labeling and institutions",
+      "goal": "Distinguish labeling, social interaction and documented institutional barriers.",
+      "case": "A fictional study compares applicants' experiences with a service, written rules and recorded decisions.",
+      "level": "advanced",
+      "questions": [
+        {
+          "prompt": "What can stigma encompass beyond personal prejudice?",
+          "options": [
+            "Only the individual's own perception.",
+            "A clinical diagnosis.",
+            "Barriers to participation and access to opportunities."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Stigma also involves social interaction and institutions.",
+            "Social labeling is not the same as diagnosis.",
+            "Power and the distribution of opportunities may be relevant."
+          ]
+        },
+        {
+          "prompt": "Why compare several sources of data?",
+          "options": [
+            "To investigate differences between rules, interaction and actual practice.",
+            "To assume that all experiences are identical.",
+            "To let a label replace documentation."
+          ],
+          "correct": 0,
+          "feedback": [
+            "The sources illuminate different mechanisms and levels.",
+            "People may encounter and experience barriers differently.",
+            "Claims must be connected to relevant evidence."
+          ]
+        },
+        {
+          "prompt": "What is needed to substantiate a claim of discrimination in the study?",
+          "options": [
+            "Only a theory of stigma.",
+            "Documented events or patterns relevant to the claim.",
+            "An assumption about every employee's motives."
+          ],
+          "correct": 1,
+          "feedback": [
+            "A theory provides concepts but not proof of a particular event.",
+            "Documentation must be appropriate to the specific question.",
+            "Motives cannot be established by assumption alone."
+          ]
+        }
+      ],
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "From social labeling to power",
+            "paragraphs": [
+              "Goffman investigated how socially discredited identities influence interaction and how people respond to others' expectations. Link and Phelan later connected stigma to a combination of labeling, stereotypes, social separation, status loss and discrimination in contexts characterized by unequal power.",
+              "A negative statement is therefore not necessarily sufficient to document this entire process. Researchers must investigate which categories are used, what consequences they have and which actors can influence those consequences."
+            ]
+          },
+          {
+            "title": "Individual, social and structural levels",
+            "paragraphs": [
+              "Public stigma concerns negative beliefs and reactions in the social environment, among other things. Internalized stigma refers to the possibility that such beliefs become incorporated into a person's self-understanding. Structural stigma draws attention to rules and institutional arrangements that can restrict opportunities.",
+              "A study of attitudes does not necessarily reveal what happens in hiring or access to services. To investigate different levels, researchers can combine interviews, analysis of rules and data on actual decisions."
+            ]
+          },
+          {
+            "title": "A category can have different consequences",
+            "paragraphs": [
+              "In a fictional example, a professional classification provides access to an adapted service but may also be used by others to limit their expectations of the participant. The example shows why a category and its social consequences are not the same phenomenon.",
+              "Describe how researchers could investigate whether a hypothetical intervention changes actual access to a service. Distinguish changes in attitudes, changes in practice and participants' own experiences; none can simply replace the others."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://books.google.com/books?id=cfBGAAAAMAAJ",
+          "https://www.annualreviews.org/content/journals/10.1146/annurev.soc.27.1.363",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC6261312/",
+          "https://pubmed.ncbi.nlm.nih.gov/27977256/"
+        ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "sosial_identitet",
+        "shared": "Both perspectives investigate social categorization and how perceptions of groups can influence behavior and social relationships.",
+        "difference": "Social identity theory illuminates identification and judgments of groups. Stigma theory additionally investigates discrediting, status differences, discrimination and the power to translate categories into actual restrictions.",
+        "synthesis": "A study can investigate how group membership relates to attitudes while also examining whether institutional decisions create unequal opportunities. Attitudes and documented discrimination are separate measures.",
+        "question": "Two groups express different preferences in a questionnaire. Is that enough to document structural stigma?",
+        "model_answer": "No. Investigate which rules, decisions and power relations actually restrict opportunities, and consider alternative explanations. Group preferences alone do not document institutional discrimination."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "Rules and opportunities",
+        "stages": [
+          {
+            "evidence": "A fictional service uses categories when processing applications; some groups receive offers less frequently.",
+            "prompt": "What should be investigated?",
+            "best": 0,
+            "options": [
+              {
+                "label": "Rules, decisions, categorization and applicants' experiences.",
+                "feedback": "This can illuminate how attitudes and institutional mechanisms interact."
+              },
+              {
+                "label": "Only how friendly the staff are perceived to be.",
+                "feedback": "Positive interaction does not rule out institutional barriers."
+              },
+              {
+                "label": "Assume all differences express the same motive.",
+                "feedback": "Different decision-making processes may underlie observed differences."
+              }
+            ]
+          },
+          {
+            "evidence": "An assessment shows that a rule creates an additional barrier for one category.",
+            "prompt": "How should researchers follow up?",
+            "best": 1,
+            "options": [
+              {
+                "label": "Draw conclusions about every employee's personal attitudes.",
+                "feedback": "A rule does not document each employee's motives."
+              },
+              {
+                "label": "Investigate the effects of the rule and power relations, and consider alternatives.",
+                "feedback": "This illuminates structural inequality without confusing it with individual attitudes."
+              },
+              {
+                "label": "Ignore the rule if nobody uses negative words.",
+                "feedback": "Institutional barriers can exist without explicitly negative language."
+              }
+            ]
+          }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "Which words, rules or decisions can be described without guessing other people's motives?",
+          "What is the difference between an attitude and an actual restriction of opportunities?"
+        ]
+      },
+      "transfer_questions": [
+        {
+          "id": "fordypning_stigma_transfer_01",
+          "prompt": "A service has formally identical rules, but records show systematic differences in actual access. What should be investigated?",
+          "options": [
+            "Only whether the rules are worded identically.",
+            "The relationship between rules, interaction and documented practice.",
+            "Whether every inequality is caused by one particular person's motives."
+          ],
+          "correct": 1,
+          "feedback": [
+            "This option draws a conclusion not sufficiently supported by the example. The relationship between rules, interaction and documented practice.",
+            "Correct. The relationship between rules, interaction and documented practice. This applies the principle from the module's learning goal.",
+            "This option draws a conclusion not sufficiently supported by the example. The relationship between rules, interaction and documented practice."
+          ],
+          "source_module_id": "fordypning_stigma",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "critical_questions": [
+        {
+          "id": "fordypning_stigma_critical_01",
+          "prompt": "An interview describes a possible barrier to access. What next step could strengthen a claim about a systematic institutional pattern?",
+          "options": [
+            "Use the single interview to estimate the prevalence throughout the institution.",
+            "Investigate only formal rules and disregard experiences.",
+            "Compare interviews, relevant access data and documented practice across multiple cases."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Reconsider the limitation of the investigation. A claim about a systematic pattern requires relevant patterns in the data, not just one source.",
+            "Reconsider the limitation of the investigation. A claim about a systematic pattern requires relevant patterns in the data, not just one source.",
+            "A claim about a systematic pattern requires relevant patterns in the data, not just one source."
+          ],
+          "source_module_id": "fordypning_stigma",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
+    },
+    {
+      "id": "fordypning_kollektiv_krise",
+      "chapter": "traume-krise-resiliens-og-omsorg",
+      "theory": "kollektiv_krise_flerniva",
+      "title": "Collective crises and multilevel research",
+      "goal": "Distinguish a shared event from individual experiences and assess longitudinal studies.",
+      "case": "In a fictional research project following a natural hazard event, different groups are followed over time. Researchers record support, services and self-reported experiences.",
+      "level": "advanced",
+      "questions": [
+        {
+          "prompt": "What does it mean that many people have experienced the same event?",
+          "options": [
+            "Shared exposure can be investigated, but experiences may vary.",
+            "Everyone receives the same diagnosis.",
+            "Everyone has the same future needs."
+          ],
+          "correct": 0,
+          "feedback": [
+            "A shared event does not mean an identical experience.",
+            "Exposure alone does not establish a diagnosis.",
+            "Needs and developmental trajectories can vary among people."
+          ]
+        },
+        {
+          "prompt": "What is an important methodological challenge in repeated rounds of interviews?",
+          "options": [
+            "All researchers must obtain the same answers.",
+            "Attrition and differences in who responds.",
+            "All reactions must be measured with one variable."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Agreement on all answers is not the goal.",
+            "Attrition can affect the interpretation of change over time.",
+            "Multiple measures can illuminate different aspects of experience."
+          ]
+        },
+        {
+          "prompt": "Which levels can crisis research investigate?",
+          "options": [
+            "Only individual emotions.",
+            "Only the number of services.",
+            "Individual responses, social connections and services."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Individual responses are one of several levels.",
+            "Service counts alone do not capture experiences or support.",
+            "A multilevel perspective brings these questions together."
+          ]
+        }
+      ],
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "A shared event, different experiences",
+            "paragraphs": [
+              "Collective crises can affect several levels of a society simultaneously: people's everyday lives, relationships, institutions and access to essential services. However, a shared historical event does not mean that everyone affected has the same experience or trajectory.",
+              "Lindemann's early clinical observations and later psychosocial research frameworks illustrate different ways of studying crises. Historical observations can generate questions but must not be used as a universal timeline for people's reactions."
+            ]
+          },
+          {
+            "title": "Multilevel research designs",
+            "paragraphs": [
+              "Longitudinal studies make it possible to examine change at several points in time. An average at one measurement point reveals less about individual trajectories than repeated observations, but such studies must also consider attrition and sample composition.",
+              "Researchers can investigate social support, access to services and self-reported experiences as separate variables. Associations between them do not automatically establish a particular causal direction or demonstrate that a particular assistance program has worked."
+            ]
+          },
+          {
+            "title": "Historical remembrance and service evaluation",
+            "paragraphs": [
+              "A historical archive or memorial center can document events and how they have been understood over time. That is a different research task from investigating whether a service has reached particular groups or how those groups experience the support.",
+              "Develop a simple evaluation plan for a fictional community following a natural hazard event. Distinguish historical documentation, individual experiences and institutional conditions, and describe what data are missing. The task must not be used to predict real people's health."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://psychiatryonline.org/doi/full/10.1176/ajp.101.2.141",
+          "https://pubmed.ncbi.nlm.nih.gov/18181708/",
+          "https://www.nkvts.no/rapport/opplevelser-og-reaksjoner-hos-de-som-var-pa-utoya-22-juli-2011-en-oppsummering-av-tredje-intervjurunde/",
+          "https://www.22julisenteret.no/no/om-senteret/mandat",
+          "https://pubmed.ncbi.nlm.nih.gov/41255188/"
+        ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "resiliens",
+        "shared": "Both perspectives investigate variation in experiences, support and adaptation following adversity, and emphasize the importance of tracking change over time.",
+        "difference": "Research on collective crises encompasses society, institutions and different groups following a shared event. Resilience research investigates adaptation under defined risks and relevant protective conditions.",
+        "synthesis": "A study can investigate whether services are restored at different times in different areas and how this covaries with individual adaptation trajectories. Community-level and individual-level data must be kept analytically distinct.",
+        "question": "A community has restored public services after a natural hazard event. Does this show that all residents have adapted well?",
+        "model_answer": "No. Restoration is an institutional outcome. Individual experiences, resources and adaptation measures must be investigated separately, and groups not reached by data collection must be considered."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "The community after the flood",
+        "stages": [
+          {
+            "evidence": "A fictional longitudinal study records the reopening of services and residents' experiences after a flood.",
+            "prompt": "Which levels of analysis must be distinguished?",
+            "best": 2,
+            "options": [
+              {
+                "label": "Only the average experience in the municipality.",
+                "feedback": "An average can conceal differences between groups and areas."
+              },
+              {
+                "label": "Only the time when services reopened.",
+                "feedback": "Service status does not automatically describe residents' experiences."
+              },
+              {
+                "label": "Institutional conditions, group differences and individual trajectories.",
+                "feedback": "This enables a multilevel analysis that does not equate societal and individual outcomes."
+              }
+            ]
+          },
+          {
+            "evidence": "After two years, responses are missing from several people with unstable housing.",
+            "prompt": "What is a sound research decision?",
+            "best": 0,
+            "options": [
+              {
+                "label": "Investigate attrition and how it may affect the conclusions.",
+                "feedback": "Systematic attrition can make results less representative."
+              },
+              {
+                "label": "Assume that the missing responses indicate successful adaptation.",
+                "feedback": "Missing data do not document an absence of adversity."
+              },
+              {
+                "label": "Delete all data from the first measurement.",
+                "feedback": "Earlier measurements can still be valuable for assessing trajectories and attrition."
+              }
+            ]
+          }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "Which conditions concern the individual, the community or the services?",
+          "What becomes invisible if different experiences are combined into one explanation?"
+        ]
+      },
+      "transfer_questions": [
+        {
+          "id": "fordypning_kollektiv_krise_transfer_01",
+          "prompt": "Following a fictional natural hazard event, several participants stop responding to the follow-up study. What should researchers consider?",
+          "options": [
+            "That everyone who does not respond has the same experience as those who do.",
+            "That the shared event makes sample composition irrelevant.",
+            "Whether attrition affects representativeness and the interpretation of change."
+          ],
+          "correct": 2,
+          "feedback": [
+            "This option draws a conclusion not sufficiently supported by the example. Whether attrition affects representativeness and the interpretation of change.",
+            "This option draws a conclusion not sufficiently supported by the example. Whether attrition affects representativeness and the interpretation of change.",
+            "Correct. Whether attrition affects representativeness and the interpretation of change. This applies the principle from the module's learning goal."
+          ],
+          "source_module_id": "fordypning_kollektiv_krise",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "critical_questions": [
+        {
+          "id": "fordypning_kollektiv_krise_critical_01",
+          "prompt": "A longitudinal study reports improvement, but people who experienced the greatest early adversity participate less frequently at follow-up. What should researchers do?",
+          "options": [
+            "Analyze who dropped out and investigate how sensitive the conclusion is to missing data.",
+            "Calculate improvement only among respondents and generalize without qualification.",
+            "Remove early measures of adversity because later measurements are unavailable for some participants."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Selective attrition may affect the estimated trajectory and must be considered.",
+            "Reconsider the limitation of the investigation. Selective attrition may affect the estimated trajectory and must be considered.",
+            "Reconsider the limitation of the investigation. Selective attrition may affect the estimated trajectory and must be considered."
+          ],
+          "source_module_id": "fordypning_kollektiv_krise",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
     }
   ]
 }
