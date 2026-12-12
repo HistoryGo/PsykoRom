@@ -158,3 +158,24 @@ test("Advanced study loading is local, retryable and cached",async()=>{
  assert.equal(await api.loadAcademyAdvanced("fr",original,fetcher,root),null);
  assert.equal(seen.length,1);
 });
+
+test("French academy draft preserves all catalog identities and complete translated module structures",()=>{
+ const data=read("locales/fr/academy-modules.json"),catalog=read("locales/fr/academy-catalog.json");
+ assert.equal(data.locale,"fr");
+ assert.equal(data.editorial_state,"draft_not_independently_reviewed");
+ assert.equal(catalog.locale,"fr");
+ assert.deepEqual(catalog.modules.map(m=>m.id),source.map(m=>m.id));
+ assert.ok(data.modules.length>=6&&data.modules.length<=source.length);
+ assert.equal(new Set(data.modules.map(m=>m.id)).size,data.modules.length);
+ for(const original of source.slice(0,6))assert.ok(data.modules.some(m=>m.id===original.id),original.id);
+ for(const original of source){
+  const listing=catalog.modules.find(m=>m.id===original.id);
+  for(const key of ["title","goal"]){assert.ok(typeof listing[key]==="string"&&listing[key].trim());assert.notEqual(listing[key],original[key]);}
+ }
+ for(const m of data.modules){
+  const original=source.find(x=>x.id===m.id);
+  assert.ok(original,m.id);validate(original,m,[m.id]);
+  const listing=catalog.modules.find(x=>x.id===m.id);
+  assert.equal(m.title,listing.title);assert.equal(m.goal,listing.goal);
+ }
+});
