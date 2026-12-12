@@ -1685,3 +1685,60 @@ for(const [name,engine,options] of [
   }finally{await browser.close();}
  });
 }
+
+for(const [name,engine,options] of [
+ ["desktop Chromium",chromium,{viewport:{width:1440,height:900}}],
+ ["mobile Chromium",chromium,{viewport:{width:390,height:844},isMobile:true,hasTouch:true}],
+ ["iPad WebKit",webkit,devices["iPad Pro 11"]]
+]){
+ test(name+" English advanced studies preserve canonical badges and private answers",async()=>{
+  const browser=await engine.launch({headless:true});
+  try{
+   const page=await browser.newPage(options),errors=[];
+   page.on("pageerror",e=>errors.push(String(e)));
+   await page.goto(origin+"/");
+   await page.locator("#psyko-language-select").selectOption("en");
+   await page.locator('[data-psych-nav="academy"]').click();
+   await page.locator('[data-academy-locale="en"] [data-open-advanced]').click();
+   await page.locator('[data-academy-locale="en"] [data-advanced-project="measurement"]').waitFor();
+   assert.equal(await page.locator("[data-advanced-project]").count(),12);
+   const project=require("../data/psychology/locales/en/academy-advanced.json").advanced_studies.find(p=>p.id==="measurement");
+   const original=require("../data/psychology/psykoakademiet.json").advanced_studies.find(p=>p.id===project.id);
+   await page.locator('[data-advanced-project="measurement"]').click();
+   assert.equal(await page.locator(".academy-lesson h3").innerText(),project.title);
+   const form=page.locator("#advanced-choice-form");
+   assert.equal(await form.locator("[data-advanced-task]").count(),3);
+   const session=()=>page.evaluate(()=>localStorage.getItem(window.PsychologyRoom.storageKeys.sessions));
+   const before=await session();
+   await form.locator("details").last().locator("summary").click();
+   await form.locator("textarea").fill("PRIVATE SYNTHETIC ANSWER");
+   for(const [i,t] of project.tasks.entries())await form.locator('input[name="advanced_'+i+'"][value="'+(i===0?(t.correct+1)%t.options.length:t.correct)+'"]').check();
+   await form.locator('button[type="submit"]').click();
+   assert.match(await form.locator("[data-advanced-pass]").innerText(),/Not passed yet/);
+   assert.equal(await session(),before);
+   await form.locator('input[name="advanced_0"][value="'+project.tasks[0].correct+'"]').check();
+   await form.locator('button[type="submit"]').click();
+   assert.match(await form.locator("[data-advanced-pass]").innerText(),/Passed and saved/);
+   await form.locator('button[type="submit"]').click();
+   const rows=JSON.parse(await session()).filter(e=>e.type==="academy_advanced_pass");
+   assert.equal(rows.length,1);
+   assert.equal(rows[0].source_id,project.id);
+   assert.equal(rows[0].study_signature,JSON.stringify([original.scenario,original.module_ids,original.tasks.map(t=>[t.choice_prompt||t.prompt,t.options,t.correct])]));
+   assert.ok(!(await session()).includes("PRIVATE SYNTHETIC ANSWER"));
+   assert.equal(await page.evaluate(()=>window.PsychologyRoom.getAcademyAdvancedMastery().find(m=>m.id==="measurement").passed),true);
+   await page.locator("#psyko-language-select").selectOption("nb");
+   assert.equal(await page.locator("[data-academy-locale]").count(),0);
+   assert.equal(await page.evaluate(()=>window.PsychologyRoom.getAcademyAdvancedMastery().find(m=>m.id==="measurement").passed),true);
+   await page.locator("#psyko-language-select").selectOption("en");
+   await page.locator('[data-academy-locale="en"] #advanced-choice-form').waitFor();
+   await page.locator("[data-advanced-module]").first().click();
+   assert.equal(await page.locator('[data-academy-locale="en"] #academy-quiz').count(),1);
+   await page.locator('[data-psych-back="project:measurement"]').click();
+   await page.locator('[data-academy-locale="en"] #advanced-choice-form').waitFor();
+   await page.locator('[data-psych-back="advanced"]').click();
+   await page.locator('[data-academy-locale="en"] [data-advanced-project="measurement"]').waitFor();
+   assert.match(await page.locator('[data-advanced-project="measurement"] [data-advanced-badge]').innerText(),/Passed/);
+   assert.deepEqual(errors,[]);
+  }finally{await browser.close();}
+ });
+}
