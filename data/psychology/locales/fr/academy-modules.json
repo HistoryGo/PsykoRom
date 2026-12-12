@@ -2105,6 +2105,373 @@
           "editorial_state": "draft_not_independently_reviewed"
         }
       ]
+    },
+    {
+      "id": "fordypning_klassifikasjon",
+      "chapter": "fagtradisjoner-teori-og-sinnet",
+      "theory": "diagnostisk_klassifikasjon_historie",
+      "title": "Histoire du diagnostic et de la classification",
+      "goal": "Distinguer les catégories historiques, l’accord interévaluateurs et la validité.",
+      "case": "Deux chercheurs fictifs comparent des manuels diagnostiques de différentes époques. Ils constatent des modifications de la terminologie et des exigences d’évaluation.",
+      "level": "advanced",
+      "questions": [
+        {
+          "prompt": "Que peut documenter cette comparaison ?",
+          "options": [
+            "L’évolution des catégories et des critères.",
+            "Que les anciens diagnostics étaient toujours exacts.",
+            "Que les catégories ont des frontières biologiques immuables."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Les manuels sont des sources datées qui documentent l’évolution des classifications.",
+            "L’usage historique ne constitue pas une preuve de validité.",
+            "Une catégorie ne suffit pas à établir des frontières biologiques."
+          ]
+        },
+        {
+          "prompt": "Deux évaluateurs utilisent la même catégorie. Qu’est-ce que cela montre avant tout ?",
+          "options": [
+            "Que la catégorie est biologiquement démontrée.",
+            "Que les évaluateurs sont d’accord dans ce cas précis.",
+            "Qu’aucune autre recherche n’est nécessaire."
+          ],
+          "correct": 1,
+          "feedback": [
+            "L’accord ne constitue pas en soi une preuve biologique.",
+            "L’accord et la validité sont deux questions différentes.",
+            "L’interprétation et la validité nécessitent une évaluation indépendante."
+          ]
+        },
+        {
+          "prompt": "À quoi peut servir ici un bref questionnaire de connaissances ?",
+          "options": [
+            "À poser un diagnostic.",
+            "À classer un autre étudiant.",
+            "À évaluer la compréhension de l’histoire des classifications."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Un questionnaire de connaissances n’est pas une évaluation clinique.",
+            "L’exercice porte sur des connaissances scientifiques et non sur la catégorisation de personnes.",
+            "Le questionnaire permet d’évaluer la compréhension des concepts."
+          ]
+        }
+      ],
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "De l’évolution de la maladie à une classification commune",
+            "paragraphs": [
+              "Une classification organise les descriptions de phénomènes selon un ensemble de critères. Dans l’histoire de la psychiatrie, Kraepelin a privilégié les configurations de symptômes et l’évolution des maladies. Des manuels ultérieurs, comme le DSM et la CIM, ont fourni aux professionnels une terminologie normalisée et des exigences plus explicites pour l’évaluation clinique.",
+              "Une terminologie commune peut faciliter la comparaison des statistiques et des recherches, sans que les catégories soient pour autant immuables. Les modifications entre éditions témoignent aussi de l’importance des connaissances, des institutions et des priorités professionnelles."
+            ]
+          },
+          {
+            "title": "Deux dimensions distinctes de la qualité",
+            "paragraphs": [
+              "La fidélité d’une classification concerne notamment la capacité de différents évaluateurs à retenir la même catégorie à partir des mêmes informations. La validité soulève une autre question : dans quelle mesure la catégorie et les inférences qui en découlent sont-elles justifiées ?",
+              "Imaginons un manuel fictif aux critères clairs que tous les évaluateurs respectent. Ils peuvent s’accorder sur une classification même si celle-ci distingue mal différents mécanismes sous-jacents. L’accord seul ne détermine donc pas la validité scientifique d’une catégorie."
+            ]
+          },
+          {
+            "title": "Comparer les époques sans anachronisme",
+            "paragraphs": [
+              "Lorsqu’ils étudient des dossiers ou des manuels anciens, les chercheurs doivent examiner les concepts disponibles à l’époque. Un même terme peut avoir changé de sens, tandis que des termes différents peuvent avoir décrit des expériences partiellement similaires.",
+              "Comparez deux éditions fictives d’un manuel en décrivant les exigences qui ont changé et les informations nécessaires à une évaluation professionnelle. L’exercice concerne les systèmes de classification et non le diagnostic de personnes réelles."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC4421901/",
+          "https://www.psychiatry.org/psychiatrists/practice/dsm/about-dsm/history-of-the-dsm",
+          "https://www.who.int/standards/classifications/classification-of-diseases",
+          "https://www.who.int/publications/b/68103",
+          "https://www.testingstandards.net/about.html"
+        ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "psykometri_validitet",
+        "shared": "Les deux domaines étudient comment des évaluations systématiques peuvent constituer une base de connaissances justifiée et comparable. Tous deux doivent distinguer l’accord de la validité.",
+        "difference": "La classification organise des catégories cliniques et des critères de décision. La psychométrie étudie la qualité des mesures et l’interprétation des scores. Une catégorie n’équivaut pas à une dimension mesurée.",
+        "synthesis": "Les études psychométriques peuvent préciser la fidélité d’un instrument utilisé en évaluation clinique. La validité de la classification nécessite aussi ses propres arguments cliniques et scientifiques.",
+        "question": "Deux évaluateurs retiennent la même catégorie après avoir utilisé un questionnaire. Que peut-on conclure respectivement sur leur accord et sur la validité ?",
+        "model_answer": "L’accord montre une concordance dans ce cas, mais pas nécessairement une fidélité élevée dans un échantillon plus large. La validité exige des données indépendantes étayant l’interprétation ; ce bref exemple ne permet pas non plus de poser un diagnostic clinique."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "Des manuels de deux époques",
+        "stages": [
+          {
+            "evidence": "Deux manuels historiques utilisent le même nom de catégorie, mais des exigences d’évaluation différentes.",
+            "prompt": "Comment comparer ces documents ?",
+            "best": 1,
+            "options": [
+              {
+                "label": "Regrouper tous les dossiers portant le même nom.",
+                "feedback": "Un même nom peut avoir des significations historiques différentes."
+              },
+              {
+                "label": "Dater les éditions et comparer les définitions avant d’interpréter les chiffres.",
+                "feedback": "Cela évite de considérer des critères de classification différents comme équivalents."
+              },
+              {
+                "label": "Reclasser toutes les personnes mentionnées dans les archives.",
+                "feedback": "Les documents peuvent ne pas contenir les informations cliniques nécessaires."
+              }
+            ]
+          },
+          {
+            "evidence": "Deux évaluateurs suivent le même manuel et sont souvent d’accord.",
+            "prompt": "Que faut-il pour étudier la validité ?",
+            "best": 2,
+            "options": [
+              {
+                "label": "Davantage d’exemplaires imprimés du manuel.",
+                "feedback": "La disponibilité ne renseigne pas sur la validité de la catégorie."
+              },
+              {
+                "label": "Uniquement un accord encore plus élevé.",
+                "feedback": "La fidélité et la validité sont des exigences distinctes."
+              },
+              {
+                "label": "Des données indépendantes sur la signification et l’usage des catégories.",
+                "feedback": "Cela éclaire la validité au-delà de l’accord entre évaluateurs."
+              }
+            ]
+          }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "Quelles descriptions sont des observations, et lesquelles sont des catégories ou des concepts ?",
+          "Que nécessiterait une évaluation qualifiée au-delà de cette note ?"
+        ]
+      },
+      "transfer_questions": [
+        {
+          "id": "fordypning_klassifikasjon_transfer_01",
+          "prompt": "Deux professionnels appliquent le même critère de classification et obtiennent le même résultat. Qu’a-t-on directement examiné ?",
+          "options": [
+            "L’accord interévaluateurs dans cette situation précise.",
+            "La validité clinique complète du critère.",
+            "Le fait que la catégorie soit restée inchangée au cours de l’histoire."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Exact. L’accord interévaluateurs dans cette situation précise. Cela applique le principe de l’objectif pédagogique du module.",
+            "Cette option tire une conclusion insuffisamment étayée par l’exemple. Il s’agit de l’accord interévaluateurs dans cette situation précise.",
+            "Cette option tire une conclusion insuffisamment étayée par l’exemple. Il s’agit de l’accord interévaluateurs dans cette situation précise."
+          ],
+          "source_module_id": "fordypning_klassifikasjon",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "critical_questions": [
+        {
+          "id": "fordypning_klassifikasjon_critical_01",
+          "prompt": "Un nouvel ensemble de critères augmente l’accord entre évaluateurs. Quelle question reste à examiner avant de considérer les critères comme plus valides ?",
+          "options": [
+            "Si les évaluateurs peuvent obtenir un accord encore plus élevé sans autre recherche.",
+            "Si la catégorie fournit des informations pertinentes et solidement étayées pour l’usage envisagé.",
+            "Si la nouvelle catégorie porte le même nom que la précédente."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Reconsidérez les limites de l’étude. L’accord interévaluateurs et la validité sont des propriétés distinctes d’une classification.",
+            "L’accord interévaluateurs et la validité sont des propriétés distinctes d’une classification.",
+            "Reconsidérez les limites de l’étude. L’accord interévaluateurs et la validité sont des propriétés distinctes d’une classification."
+          ],
+          "source_module_id": "fordypning_klassifikasjon",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
+    },
+    {
+      "id": "fordypning_psykoanalyse",
+      "chapter": "fagtradisjoner-teori-og-sinnet",
+      "theory": "psykoanalyse",
+      "title": "Psychanalyse et interprétation",
+      "goal": "Distinguer les hypothèses historiques des données probantes sur l’efficacité des traitements.",
+      "case": "Un groupe fictif de professionnels lit un récit clinique historique et une étude plus récente portant sur un traitement psychodynamique.",
+      "level": "advanced",
+      "questions": [
+        {
+          "prompt": "Que peut apporter le récit clinique ?",
+          "options": [
+            "Une preuve universelle de causalité.",
+            "Un éclairage sur la manière dont une interprétation historique a été élaborée.",
+            "Une conclusion définitive concernant tous les patients."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Un récit unique ne permet pas d’établir une cause universelle.",
+            "Le matériel clinique peut éclairer des interprétations et des hypothèses.",
+            "Sa portée se limite au matériel et à son contexte."
+          ]
+        },
+        {
+          "prompt": "Une étude récente sur un traitement fait état de résultats positifs. Qu’est-ce qui n’en découle pas automatiquement ?",
+          "options": [
+            "Que la méthodologie de l’étude peut être évaluée.",
+            "Que le traitement peut faire l’objet de recherches supplémentaires.",
+            "Que toutes les théories historiques de Freud ont été confirmées."
+          ],
+          "correct": 2,
+          "feedback": [
+            "L’évaluation méthodologique demeure pertinente.",
+            "Des recherches supplémentaires peuvent éclairer les effets du traitement.",
+            "L’efficacité du traitement et les modèles explicatifs historiques doivent être évalués séparément."
+          ]
+        },
+        {
+          "prompt": "Comment comparer ces deux sources ?",
+          "options": [
+            "Distinguer leur importance historique, leur méthode et ce que chacune permet d’étayer.",
+            "Les considérer comme une seule et même expérience.",
+            "Choisir le récit parce qu’il est plus convaincant."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Il faut respecter les finalités et les méthodes distinctes des sources.",
+            "Un récit clinique et une étude de traitement constituent des types de matériel différents.",
+            "La force persuasive d’un récit ne remplace pas l’évaluation critique des sources."
+          ]
+        }
+      ],
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "Une rupture historique avec les explications de surface",
+            "paragraphs": [
+              "La psychanalyse est apparue au croisement d’observations cliniques et d’interprétations d’expériences qui n’étaient pas nécessairement accessibles à la réflexion consciente. Breuer et Freud ont décrit des cas dans lesquels ils cherchaient à relier les symptômes à des expériences antérieures. Freud a ensuite élaboré des théories portant notamment sur les rêves et les conflits inconscients.",
+              "Il importe de distinguer l’importance d’une tradition historique pour la psychologie des données empiriques qui étayent ou non chacune de ses hypothèses. Une interprétation intéressante d’un récit ne démontre pas automatiquement la cause d’un symptôme."
+            ]
+          },
+          {
+            "title": "Les cas cliniques comme sources de connaissances",
+            "paragraphs": [
+              "Un cas clinique peut fournir des détails sur le développement, les interactions et les relations possibles qui disparaissent facilement dans les synthèses statistiques. Toutefois, lorsque le matériel est sélectionné et qu’il n’existe pas de conditions de comparaison, il est difficile de distinguer l’observation, l’interprétation du thérapeute et les explications alternatives.",
+              "Breuer et Freud ont eux-mêmes décrit les limites imposées à la publication des observations cliniques afin de protéger l’identité des patients. Cela illustre une véritable tension entre le respect de la vie privée et la possibilité d’une vérification indépendante."
+            ]
+          },
+          {
+            "title": "L’interprétation et l’efficacité du traitement sont deux questions distinctes",
+            "paragraphs": [
+              "La psychothérapie psychodynamique contemporaine peut être étudiée au moyen d’essais cliniques et de revues systématiques de la littérature. Même si un programme thérapeutique produit de meilleurs résultats dans certaines conditions, cela n’établit pas la justesse de la théorie historique freudienne des rêves ni d’un mécanisme particulier de conflit.",
+              "Partez d’un récit fictif autorisant plusieurs interprétations. Décrivez les observations qui étayent chacune et celles qui pourraient la remettre en question. L’exercice porte sur l’application critique de la théorie et non sur l’analyse des motivations inconscientes d’une personne réelle."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://www.loc.gov/item/77450592/",
+          "https://www.loc.gov/item/76454571/",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC10168167/",
+          "https://de.wikisource.org/wiki/Studien_%C3%BCber_Hysterie"
+        ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "kognitiv_psykologi",
+        "shared": "Les deux traditions étudient des processus qui ne sont pas aisément observables directement. Elles remettent en cause l’idée que les récits explicites des personnes épuisent toutes les explications de leur comportement.",
+        "difference": "La théorie psychanalytique recourt notamment à l’interprétation clinique et aux hypothèses sur les conflits inconscients. La psychologie cognitive étudie des processus précis, comme l’attention et la mémoire, à l’aide de tâches permettant de tester des hypothèses.",
+        "synthesis": "Une interprétation peut inspirer une question de recherche concrète sur les informations mémorisées ou négligées. Cela nécessite une opérationnalisation indépendante, et un résultat cognitif concernant la mémoire ne démontre pas l’existence d’un mécanisme de conflit psychanalytique.",
+        "question": "Un participant fictif ne se souvient pas d’un détail du récit. Comment distinguer une interprétation fondée sur un conflit d’une hypothèse d’attention limitée ?",
+        "model_answer": "Un chercheur peut faire varier les exigences attentionnelles et mesurer le rappel ultérieur. Une interprétation fondée sur un conflit doit produire ses propres prédictions testables et être évaluée face aux explications alternatives. L’oubli seul ne permet pas de déterminer quelle explication est correcte."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "Interprétation ou mise à l’épreuve ?",
+        "stages": [
+          {
+            "evidence": "Deux étudiants en psychologie proposent des interprétations différentes des conflits dans un récit clinique historique.",
+            "prompt": "Comment évaluer ces propositions ?",
+            "best": 0,
+            "options": [
+              {
+                "label": "Distinguer l’observation de l’interprétation et rechercher des alternatives.",
+                "feedback": "Cela clarifie les fondements de chaque interprétation."
+              },
+              {
+                "label": "Choisir l’explication la plus spectaculaire.",
+                "feedback": "Un récit captivant ne fournit pas de données empiriques plus solides."
+              },
+              {
+                "label": "Considérer le désaccord comme la confirmation des deux propositions.",
+                "feedback": "Les explications doivent pouvoir être remises en question par des observations pertinentes."
+              }
+            ]
+          },
+          {
+            "evidence": "Une étude contemporaine constate une amélioration après un traitement psychodynamique.",
+            "prompt": "Que ne peut confirmer ce résultat à lui seul ?",
+            "best": 1,
+            "options": [
+              {
+                "label": "Que l’étude a examiné les résultats du traitement.",
+                "feedback": "Les résultats thérapeutiques constituaient précisément l’objet de la mesure."
+              },
+              {
+                "label": "Qu’un mécanisme historique particulier de conflit est exact.",
+                "feedback": "L’efficacité thérapeutique et les mécanismes sont des questions de recherche distinctes."
+              },
+              {
+                "label": "Que les travaux historiques et contemporains peuvent être comparés.",
+                "feedback": "La comparaison est possible lorsque les différents types de données probantes restent distincts."
+              }
+            ]
+          }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "Quelles interprétations sont possibles sans considérer les motivations cachées comme des faits établis ?",
+          "Quels types d’informations pourraient remettre en question une interprétation ?"
+        ]
+      },
+      "transfer_questions": [
+        {
+          "id": "fordypning_psykoanalyse_transfer_01",
+          "prompt": "Un cas historique présente une interprétation, tandis qu’un essai plus récent mesure un résultat thérapeutique. Comment comparer les sources ?",
+          "options": [
+            "Considérer les deux comme des études d’efficacité identiques.",
+            "Distinguer l’importance historique de l’interprétation du protocole de l’essai et des données empiriques sur l’efficacité.",
+            "Utiliser le résultat plus récent comme confirmation de toute la théorie historique."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Cette option tire une conclusion insuffisamment étayée. Il faut distinguer l’importance historique de l’interprétation du protocole de l’essai et des données empiriques sur l’efficacité.",
+            "Exact. Il faut distinguer l’importance historique de l’interprétation du protocole de l’essai et des données empiriques sur l’efficacité. Cela applique le principe de l’objectif pédagogique du module.",
+            "Cette option tire une conclusion insuffisamment étayée. Il faut distinguer l’importance historique de l’interprétation du protocole de l’essai et des données empiriques sur l’efficacité."
+          ],
+          "source_module_id": "fordypning_psykoanalyse",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "critical_questions": [
+        {
+          "id": "fordypning_psykoanalyse_critical_01",
+          "prompt": "Une étude contemporaine constate une amélioration avec un traitement historiquement associé à la psychanalyse. Quelle évaluation critique des données est précise ?",
+          "options": [
+            "Le résultat confirme la théorie historique si le nom du traitement a été conservé.",
+            "Les cas historiques peuvent remplacer la condition témoin de l’étude contemporaine.",
+            "Le résultat peut éclairer le traitement étudié, mais les affirmations théoriques historiques nécessitent leurs propres mises à l’épreuve."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Reconsidérez les limites de l’étude. L’efficacité thérapeutique empirique et les données étayant les hypothèses théoriques historiques sont deux questions distinctes.",
+            "Reconsidérez les limites de l’étude. L’efficacité thérapeutique empirique et les données étayant les hypothèses théoriques historiques sont deux questions distinctes.",
+            "L’efficacité thérapeutique empirique et les données étayant les hypothèses théoriques historiques sont deux questions distinctes."
+          ],
+          "source_module_id": "fordypning_psykoanalyse",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
     }
   ]
 }
