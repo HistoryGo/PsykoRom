@@ -2354,33 +2354,42 @@
     const current=Number(now);
     if(!Number.isFinite(current))return [];
     return modules.flatMap(m=>{
-      const q=m.transfer_questions?.[0];
-      if(!q||!Array.isArray(q.options)||!Number.isInteger(q.correct)||q.correct<0||q.correct>=q.options.length)return [];
+      const questions=academySpacedQuestions(m);
+      if(questions.length!==intervals.length)return [];
       const dates=rows.filter(e=>e?.type==="academy_lesson"&&e.source_id===m.id).map(e=>Date.parse(e.created_at)).filter(t=>Number.isFinite(t)&&t<=current);
       if(!dates.length)return [];
-      const signature=JSON.stringify([q.id,q.prompt,q.options,q.correct]);
+      const legacySignature=academyReviewSignature(questions[0]);
       let previous=Math.min(...dates),stage=0;
       for(let i=0;i<intervals.length;i++){
-        const eligible=rows.filter(e=>e?.type==="academy_spaced_review"&&e.source_id===m.id&&e.review_signature===signature&&e.stage===i+1).map(e=>Date.parse(e.created_at)).filter(t=>Number.isFinite(t)&&t>=previous+intervals[i]*day&&t<=current);
+        const eligible=rows.filter(e=>e?.type==="academy_spaced_review"&&e.source_id===m.id&&(e.review_signature===academyReviewSignature(questions[i])||e.review_signature===legacySignature)&&e.stage===i+1).map(e=>Date.parse(e.created_at)).filter(t=>Number.isFinite(t)&&t>=previous+intervals[i]*day&&t<=current);
         if(!eligible.length)break;
         previous=Math.min(...eligible);stage++;
       }
       const dueAt=stage<intervals.length?previous+intervals[stage]*day:null;
-      return [{id:m.id,title:m.title,stage,total:intervals.length,dueAt,due:dueAt!==null&&current>=dueAt,signature}];
+      return [{id:m.id,title:m.title,stage,total:intervals.length,dueAt,due:dueAt!==null&&current>=dueAt,signature:stage<intervals.length?academyReviewSignature(questions[stage]):null,question:questions[stage]||null}];
     }).sort((a,b)=>(a.dueAt??Infinity)-(b.dueAt??Infinity)||a.id.localeCompare(b.id));
+  }
+  function academyReviewSignature(q){
+    return JSON.stringify([q.id,q.prompt,q.options,q.correct]);
+  }
+  function academySpacedQuestions(m){
+    const p=m.practice?.stages?.[0];
+    const recall=i=>m.questions?.[i]?{...m.questions[i],id:m.id+"_recall_"+(i+1)}:null;
+    const caseQuestion=p?{id:m.id+"_review_case_01",prompt:p.evidence+" "+p.prompt,options:p.options?.map(o=>o.label),correct:p.best,feedback:p.options?.map(o=>o.feedback)}:null;
+    const pool=[m.transfer_questions?.[0],recall(0),m.critical_questions?.[0],recall(1),caseQuestion];
+    return pool.every(q=>q?.id&&q.prompt&&Array.isArray(q.options)&&q.options.length===3&&Number.isInteger(q.correct)&&q.correct>=0&&q.correct<q.options.length&&q.feedback?.length===3)&&new Set(pool.map(q=>q.prompt)).size===5?pool:[];
   }
   function getAcademySpacedReview(){
     return academySpacedReview(dataCache?.academyModules||[],readJson(STORAGE_KEYS.sessions,[]),Date.now());
   }
   function recordAcademySpacedReview(module,answer){
-    const q=module?.transfer_questions?.[0];
-    if(!q||answer!==q.correct)return false;
+    if(!module||!Number.isInteger(answer))return false;
     try{
       const raw=localStorage.getItem(STORAGE_KEYS.sessions);
       const rows=raw===null?[]:JSON.parse(raw);
       if(!Array.isArray(rows)||rows.some(e=>!e||typeof e!=="object"||Array.isArray(e)))return false;
       const now=Date.now(),state=academySpacedReview([module],rows,now)[0];
-      if(!state?.due)return false;
+      if(!state?.due||answer!==state.question?.correct)return false;
       rows.push({id:"academy_spaced_review_"+module.id+"_"+(state.stage+1)+"_"+now,type:"academy_spaced_review",source_id:module.id,title:"Gjennomført faglig repetisjon",reflection:"",insight_points:0,stage:state.stage+1,review_signature:state.signature,created_at:new Date(now).toISOString()});
       localStorage.setItem(STORAGE_KEYS.sessions,JSON.stringify(rows));return true;
     }catch{return false;}
@@ -2631,14 +2640,15 @@
       const sources=(theory?.reference_links||[]).filter(r=>r?.title&&r.supports&&/^https:\/\/[^\s"'<>]+$/.test(String(r.url||""))&&(m.lesson?.source_urls||[]).includes(r.url));
       const section=(title,value)=>`<section><h5>${title}</h5><p>${escapeHtml(value)}</p></section>`;
       const projects=(dataCache?.academyAdvanced||[]).filter(p=>p.module_ids.includes(m.id));
-      const practiceQuestions=mode==="critical"?(m.critical_questions||[]):mode==="transfer"?(m.transfer_questions||[]):(m.questions||[]);
+      const scheduled=spaced&&mode==="transfer"&&m.id===preferredId?getAcademySpacedReview().find(p=>p.id===m.id&&p.due):null;
+      const practiceQuestions=scheduled?[scheduled.question]:mode==="critical"?(m.critical_questions||[]):mode==="transfer"?(m.transfer_questions||[]):(m.questions||[]);
       const question=practiceQuestions[qIndex];
-      const review=spaced&&mode==="transfer"&&m.id===preferredId&&qIndex===0&&getAcademySpacedReview().some(p=>p.id===m.id&&p.due);
+      const review=Boolean(scheduled&&qIndex===0);
       let body="";
       if(mode==="explain")body=section("Læringsmål",m.goal)+section("Kjerneidé",reading?.idea||"")+section("Hvordan undersøkes dette?",reading?.method||"")+section("Hva kan vi ikke konkludere med?",reading?.limit||"")+(m.lesson?.sections||[]).map(s=>`<details><summary>${escapeHtml(s.title)}</summary>${s.paragraphs.map(p=>`<p>${escapeHtml(p)}</p>`).join("")}</details>`).join("");
       else if(mode==="compare"&&c)body=section("Likheter",c.shared)+section("Forskjeller",c.difference)+section("Mulig faglig syntese",c.synthesis)+section("Tenk selv",c.question)+`<details><summary>Vis faglig svarforslag</summary><p>${escapeHtml(c.model_answer)}</p></details>`+(paired?`<button type="button" class="psychology-room-back" data-tutor-paired="${escapeHtml(paired.id)}">Bytt til: ${escapeHtml(paired.title)} →</button>`:"");
       else if(mode==="practice"&&m.practice)body=`<p>${escapeHtml(m.practice.title)}</p><div data-practice-content></div>`;
-      else if(["recall","transfer","critical"].includes(mode)&&question)body=`<p data-tutor-question-count>Spørsmål ${qIndex+1} av ${practiceQuestions.length}</p><fieldset class="psychology-room-question"><legend>${escapeHtml(question.prompt)}</legend>${question.options.map((o,i)=>`<label><input type="radio" name="tutor_answer" value="${i}"> <span>${escapeHtml(o)}</span></label>`).join("")}</fieldset><p role="status" data-tutor-feedback></p>${review?'<button type="button" class="psychology-room-primary" data-spaced-save disabled>Registrer fullført repetisjon</button><p role="status" data-spaced-result></p>':""}<details data-tutor-elaboration><summary>Utdyp med egne ord (valgfritt)</summary><label class="psychology-room-textarea-label">Frivillig faglig utdyping<textarea rows="3" maxlength="2400" placeholder="Du trenger ikke skrive noe"></textarea></label><p class="psychology-room-muted">Teksten lagres ikke og forsvinner når du går videre eller bytter oppgave.</p></details><button type="button" class="psychology-room-back" data-tutor-next-question disabled>${qIndex+1===practiceQuestions.length?"Start repetisjon på nytt":"Neste spørsmål"}</button>`;
+      else if(["recall","transfer","critical"].includes(mode)&&question)body=`${review?`<p data-spaced-stage>Planlagt repetisjon · trinn ${scheduled.stage+1}/${scheduled.total} · ${["Anvendelse","Begrepsforståelse","Kritisk analyse","Begrepsforståelse","Kasus"][scheduled.stage]}</p>`:""}<p data-tutor-question-count>Spørsmål ${qIndex+1} av ${practiceQuestions.length}</p><fieldset class="psychology-room-question"><legend>${escapeHtml(question.prompt)}</legend>${question.options.map((o,i)=>`<label><input type="radio" name="tutor_answer" value="${i}"> <span>${escapeHtml(o)}</span></label>`).join("")}</fieldset><p role="status" data-tutor-feedback></p>${review?'<button type="button" class="psychology-room-primary" data-spaced-save disabled>Registrer fullført repetisjon</button><p role="status" data-spaced-result></p>':""}<details data-tutor-elaboration><summary>Utdyp med egne ord (valgfritt)</summary><label class="psychology-room-textarea-label">Frivillig faglig utdyping<textarea rows="3" maxlength="2400" placeholder="Du trenger ikke skrive noe"></textarea></label><p class="psychology-room-muted">Teksten lagres ikke og forsvinner når du går videre eller bytter oppgave.</p></details><button type="button" class="psychology-room-back" data-tutor-next-question disabled>${qIndex+1===practiceQuestions.length?"Start repetisjon på nytt":"Neste spørsmål"}</button>`;
       else if(mode==="deepen")body=`<h5>Videregående studier</h5>${projects.map(p=>`<section><h5>${escapeHtml(p.title)}</h5><p>${escapeHtml(p.scenario)}</p><button type="button" class="psychology-room-back" data-tutor-project="${escapeHtml(p.id)}">Åpne fordypningsstudium →</button></section>`).join("")||"<p>Ingen fordypningsstudier er koblet til denne modulen.</p>"}`;
       else body="<p>Dette fagstoffet er ikke tilgjengelig i den valgte modulen.</p>";
       host.innerHTML=`<h4>${escapeHtml(m.title)}</h4><p>Redaksjonelt undervisningsutkast – ikke uavhengig fagvurdert.</p>${body}<details data-tutor-sources><summary>Vis registrerte kilder og begrensninger</summary><p>Fagstoff fra PsykoAkademiet og Psykoteori. Referansene er ikke kontrollert på nytt.</p><ul>${sources.map(r=>`<li><a href="${escapeHtml(r.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(r.title)} ↗</a><p>${escapeHtml(r.supports)}</p></li>`).join("")}</ul></details><button type="button" class="psychology-room-back" data-tutor-full-module>Åpne hele undervisningsmodulen →</button>`;
