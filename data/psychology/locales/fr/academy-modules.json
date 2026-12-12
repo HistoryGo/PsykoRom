@@ -1376,6 +1376,371 @@
           "editorial_state": "draft_not_independently_reviewed"
         }
       ]
+    },
+    {
+      "id": "fordypning_motivasjon",
+      "chapter": "utvikling-oppvekst-og-laring",
+      "theory": "selvbestemmelsesteori",
+      "title": "Motivation et autodétermination",
+      "goal": "Distinguer différentes raisons d’agir et examiner le rôle de l’environnement d’apprentissage.",
+      "case": "Trois élèves fictifs réalisent la même tâche : l’un pour obtenir une récompense, l’autre parce que le sujet est important pour elle, le troisième parce qu’il redoute les critiques.",
+      "questions": [
+        {
+          "prompt": "Qu’illustre la différence entre les raisons invoquées par les élèves ?",
+          "options": [
+            "Qu’ils ont tous exactement la même motivation.",
+            "Que seule une récompense externe peut motiver.",
+            "Qu’une même action peut reposer sur différentes motivations."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Une action identique n’implique pas une raison identique.",
+            "La motivation peut aussi être liée à l’intérêt personnel ou à l’importance perçue.",
+            "La théorie de l’autodétermination étudie notamment les raisons pour lesquelles les actions sont effectuées."
+          ]
+        },
+        {
+          "prompt": "À quoi l’autonomie ne doit-elle pas être assimilée ?",
+          "options": [
+            "À l’absence de toute règle.",
+            "À la possibilité de vivre un choix comme librement consenti.",
+            "À un aspect pertinent de la motivation."
+          ],
+          "correct": 0,
+          "feedback": [
+            "L’autonomie peut exister dans un cadre clairement défini.",
+            "Le sentiment d’autodétermination est pertinent.",
+            "L’autonomie est un concept central de la théorie."
+          ]
+        },
+        {
+          "prompt": "Que faut-il examiner avant de conclure sur les effets d’une récompense ?",
+          "options": [
+            "Uniquement si la récompense est coûteuse.",
+            "La tâche, l’environnement d’apprentissage et la manière dont la récompense est utilisée.",
+            "Uniquement si les élèves appartiennent à la même tranche d’âge."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Le prix seul renseigne peu sur la motivation.",
+            "L’effet d’une récompense doit être compris dans son contexte.",
+            "L’âge seul ne couvre pas les conditions pertinentes."
+          ]
+        }
+      ],
+      "level": "advanced",
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "Pourquoi faisons-nous ce que nous faisons ?",
+            "paragraphs": [
+              "La théorie de l’autodétermination distingue l’intensité de la motivation de sa qualité. Une personne peut travailler intensément par intérêt, parce que la tâche lui semble importante, ou parce qu’elle attend une récompense ou redoute une réaction négative si elle ne travaille pas.",
+              "La motivation extrinsèque n’est donc pas une catégorie homogène. Une activité qui n’est pas plaisante en elle-même peut néanmoins être vécue comme librement choisie si la personne en comprend l’importance."
+            ]
+          },
+          {
+            "title": "Trois besoins dans la théorie",
+            "paragraphs": [
+              "L’autonomie désigne le sentiment d’être à l’origine de ses actions, la compétence le sentiment de pouvoir relever des défis pertinents, et l’appartenance sociale le sentiment d’être en relation avec autrui. La théorie de l’autodétermination examine comment les conditions environnementales peuvent soutenir ou entraver ces besoins.",
+              "Une structure claire peut coexister avec l’autonomie. Dans l’enseignement, le professeur peut expliquer les exigences et laisser une marge de choix dans le cadre établi. La théorie ne fournit cependant pas de recette automatique fonctionnant de la même manière pour tous les élèves."
+            ]
+          },
+          {
+            "title": "Étudier les différences entre les élèves",
+            "paragraphs": [
+              "Les trois élèves fictifs accomplissent la même tâche pour des raisons différentes. On ne peut déterminer la qualité de leur motivation simplement en constatant qu’ils ont tous rendu leur travail. Les études doivent aussi examiner comment ils vivent la tâche et leur environnement.",
+              "Les recherches sur les récompenses et le soutien aux besoins portent sur diverses tâches, mesures et méthodes. Distinguez ce qu’une étude contrôlée peut établir concernant une condition précise de ce qu’une enquête peut révéler sur les associations dans le milieu scolaire."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://doi.org/10.1037/h0030644",
+          "https://doi.org/10.1207/S15327965PLI1104_01",
+          "https://doi.org/10.1016/j.cedpsych.2020.101860"
+        ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "sosial_laring",
+        "shared": "Les deux perspectives étudient pourquoi les personnes s’engagent dans une tâche et le rôle que peuvent jouer l’expérience et l’environnement d’apprentissage.",
+        "difference": "Le sentiment d’efficacité personnelle décrit l’attente de pouvoir accomplir une action précise. La théorie de l’autodétermination étudie la qualité de la motivation et notamment les sentiments d’autonomie, de compétence et d’appartenance sociale.",
+        "synthesis": "Une élève peut croire qu’elle est capable de réaliser une tâche tout en se sentant contrainte de la faire. Une autre peut avoir librement choisi cette tâche tout en doutant de ses capacités. Les perspectives permettent de distinguer ces situations.",
+        "question": "Quelles deux questions peuvent aider un chercheur à distinguer le sentiment d’efficacité personnelle de l’autonomie perçue ?",
+        "model_answer": "Demandez séparément si le participant pense pouvoir réussir la tâche précise et s’il estime que la décision de la réaliser lui appartient. Aucune des réponses ne mesure à elle seule l’autre dimension."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "Choix ou récompense ?",
+        "stages": [
+          {
+            "evidence": "Un cours introduit le choix des sujets en même temps qu’une récompense pour la participation.",
+            "prompt": "Comment étudier la qualité de la motivation ?",
+            "best": 2,
+            "options": [
+              {
+                "label": "Compter uniquement les travaux rendus.",
+                "feedback": "Une même action peut reposer sur différentes raisons."
+              },
+              {
+                "label": "Demander uniquement si les élèves apprécient la récompense.",
+                "feedback": "Cela ne mesure ni l’autodétermination perçue ni le sentiment de compétence."
+              },
+              {
+                "label": "Faire varier séparément la récompense et la possibilité de choisir ; mesurer les raisons invoquées.",
+                "feedback": "Cela permet de distinguer les conditions motivationnelles de la participation observable."
+              }
+            ]
+          },
+          {
+            "evidence": "La participation est élevée dans les deux groupes, mais les raisons diffèrent.",
+            "prompt": "Comment interpréter ce résultat ?",
+            "best": 0,
+            "options": [
+              {
+                "label": "Une même action peut reposer sur différentes motivations.",
+                "feedback": "La qualité de la motivation doit être étudiée en plus de la quantité d’activité."
+              },
+              {
+                "label": "Tous les élèves sont motivés intrinsèquement.",
+                "feedback": "Une forte participation ne révèle pas la forme de motivation."
+              },
+              {
+                "label": "Les récompenses sont toujours nocives.",
+                "feedback": "L’expérience ne démontre pas un effet universel des récompenses."
+              }
+            ]
+          }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "Qu’est-ce qui rendait la tâche importante, indépendamment de son intérêt ?",
+          "Quel rôle ont pu jouer la liberté de choix, le soutien et le sentiment de compétence ?"
+        ]
+      },
+      "transfer_questions": [
+        {
+          "id": "fordypning_motivasjon_transfer_01",
+          "prompt": "Deux élèves s’exercent autant ; l’un trouve la tâche intéressante, l’autre souhaite obtenir une récompense. Qu’illustre cette situation ?",
+          "options": [
+            "Une durée d’exercice identique montre que la motivation est identique.",
+            "Une récompense exclut toujours l’intérêt pour la tâche.",
+            "Un même comportement peut reposer sur différentes motivations."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Cette réponse tire une conclusion insuffisamment étayée par l’exemple. Un même comportement peut reposer sur différentes motivations.",
+            "Cette réponse tire une conclusion insuffisamment étayée par l’exemple. Un même comportement peut reposer sur différentes motivations.",
+            "Exact. Un même comportement peut reposer sur différentes motivations. Cela applique le principe de l’objectif pédagogique."
+          ],
+          "source_module_id": "fordypning_motivasjon",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "critical_questions": [
+        {
+          "id": "fordypning_motivasjon_critical_01",
+          "prompt": "Une école introduit simultanément des récompenses et une participation accrue des élèves aux décisions. L’intérêt augmente. Comment distinguer les explications ?",
+          "options": [
+            "Faire varier séparément les récompenses et la participation aux décisions, puis mesurer l’intérêt et la participation effective.",
+            "Attribuer le changement aux récompenses parce qu’elles sont plus faciles à enregistrer.",
+            "Mesurer uniquement la participation et la considérer comme un indicateur certain de motivation intrinsèque."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Des actions identiques peuvent avoir des raisons différentes ; les conditions et les mesures doivent être distinguées.",
+            "Réexaminez la limite de l’étude. Des actions identiques peuvent avoir des raisons différentes ; les conditions et les mesures doivent être distinguées.",
+            "Réexaminez la limite de l’étude. Des actions identiques peuvent avoir des raisons différentes ; les conditions et les mesures doivent être distinguées."
+          ],
+          "source_module_id": "fordypning_motivasjon",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
+    },
+    {
+      "id": "fordypning_grupper",
+      "chapter": "sosialpsykologi-normalitet-og-stigma",
+      "theory": "sosial_identitet",
+      "title": "Appartenance à un groupe et catégorisation sociale",
+      "goal": "Étudier la catégorisation sans tirer de conclusions générales sur les individus.",
+      "case": "Dans une expérience fictive, les participants sont répartis aléatoirement en deux groupes. Ils distribuent ensuite des points à des membres anonymes des groupes.",
+      "phenomenon": "sosial_sammenligning",
+      "questions": [
+        {
+          "prompt": "Que peut étudier un tel dispositif ?",
+          "options": [
+            "Si la catégorisation influence la distribution des points.",
+            "Si tous les membres d’un groupe ont la même personnalité.",
+            "S’il existe nécessairement un conflit de longue durée."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Le dispositif peut éclairer la relation entre catégorisation et choix.",
+            "L’appartenance au groupe n’implique pas une personnalité identique.",
+            "Les groupes viennent d’être constitués ; un conflit de longue durée n’est pas établi."
+          ]
+        },
+        {
+          "prompt": "Quelle conclusion ne découle pas d’une tendance moyenne de groupe ?",
+          "options": [
+            "Que cette tendance peut être étudiée davantage.",
+            "Que nous savons avec certitude comment un participant particulier agira.",
+            "Que les conditions expérimentales sont pertinentes."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Des études supplémentaires peuvent être informatives.",
+            "Une tendance de groupe ne détermine pas l’action d’une personne.",
+            "Les conditions expérimentales doivent être prises en compte dans l’interprétation."
+          ]
+        },
+        {
+          "prompt": "Comment évaluer la transposition aux conflits réels ?",
+          "options": [
+            "Supposer que le laboratoire explique tout.",
+            "Ignorer les conditions historiques.",
+            "Étudier séparément les contextes réels et les autres explications."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Les expériences construites ont une portée limitée.",
+            "Les facteurs historiques et sociaux peuvent jouer un rôle.",
+            "La transposition exige des recherches spécifiques."
+          ]
+        }
+      ],
+      "level": "advanced",
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "De l’identité individuelle à l’identité sociale",
+            "paragraphs": [
+              "L’identité sociale désigne la manière dont l’appartenance à un groupe peut devenir une composante de la compréhension de soi. La catégorisation sociale permet de percevoir les personnes, dans une situation donnée, comme membres de groupes plutôt que seulement comme individus.",
+              "Le groupe qui devient important dépend de la situation. Une même personne peut s’identifier à sa classe dans un contexte et à son équipe sportive dans un autre. L’appartenance seule ne détermine pas son comportement."
+            ]
+          },
+          {
+            "title": "Qu’étudient les expériences de groupes minimaux ?",
+            "paragraphs": [
+              "Dans les recherches sur les groupes minimaux, les participants sont catégorisés selon un critère limité ou arbitraire. Les chercheurs peuvent ensuite étudier si cette catégorisation influence la répartition des ressources entre les membres de leur propre groupe et ceux d’autres groupes.",
+              "Ces expériences permettent d’étudier la catégorisation sans supposer un conflit prolongé. Elles ne montrent cependant ni que tous les groupes développent de l’hostilité ni que toute différence entre groupes découle de l’identité sociale."
+            ]
+          },
+          {
+            "title": "Des groupes expérimentaux à la vie quotidienne",
+            "paragraphs": [
+              "Dans les communautés réelles, plusieurs facteurs interagissent, notamment les normes du groupe, l’histoire, les rapports de pouvoir et les intérêts pratiques. Les études de terrain peuvent examiner ces facteurs, mais doivent distinguer l’appartenance librement choisie des effets de la situation.",
+              "Analysez une collaboration fictive dans laquelle deux groupes reçoivent un objectif commun. Décrivez ce qu’un chercheur pourrait enregistrer pour étudier une modification de l’identification au groupe, et pourquoi un seul choix ne permet pas de caractériser les attitudes d’une personne."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://doi.org/10.1002/ejsp.2420010202",
+          "https://pubmed.ncbi.nlm.nih.gov/32931718/",
+          "https://www.yorku.ca/pclassic/Sherif/chap2.htm"
+        ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "femfaktormodellen",
+        "shared": "Les deux perspectives peuvent contribuer à décrire les différences d’action et de jugement entre les personnes, mais organisent différemment les questions explicatives.",
+        "difference": "Le modèle des cinq facteurs décrit des dimensions de traits relativement stables. La théorie de l’identité sociale examine comment les catégories de groupe et l’identification peuvent influencer les actions dans des contextes précis.",
+        "synthesis": "Un chercheur peut étudier si la répartition en groupes modifie les jugements même chez des participants aux profils de traits similaires. On distingue ainsi les contributions possibles de la situation des différences individuelles.",
+        "question": "Deux personnes aux profils de traits similaires évaluent différemment une affirmation lorsqu’elles sont placées dans des groupes distincts. Que peut-on étudier ensuite ?",
+        "model_answer": "Examinez si l’appartenance au groupe est effectivement modifiée par une attribution aléatoire et si le jugement suit cette modification. Les profils de traits seuls n’expliquent pas l’effet de la situation, et une observation unique ne détermine pas le mécanisme."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "Des équipes constituées au hasard",
+        "stages": [
+          {
+            "evidence": "Les participants sont répartis en deux équipes fictives avant une tâche anonyme de distribution de points.",
+            "prompt": "Quelle condition fournit la meilleure base de comparaison ?",
+            "best": 1,
+            "options": [
+              {
+                "label": "Laisser les amis choisir leurs équipes.",
+                "feedback": "Les relations préexistantes peuvent influencer la répartition."
+              },
+              {
+                "label": "Utiliser une attribution aléatoire et une condition de contrôle.",
+                "feedback": "Le rôle de la catégorisation peut alors être étudié plus systématiquement."
+              },
+              {
+                "label": "Donner à une équipe davantage de points au départ.",
+                "feedback": "La différence de ressources devient une explication alternative."
+              }
+            ]
+          },
+          {
+            "evidence": "Plusieurs participants attribuent un peu plus de points à leur propre groupe.",
+            "prompt": "Quelle interprétation est défendable ?",
+            "best": 2,
+            "options": [
+              {
+                "label": "Tous sont hostiles envers l’autre groupe.",
+                "feedback": "La différence de répartition ne démontre pas une hostilité individuelle."
+              },
+              {
+                "label": "La personnalité explique tout.",
+                "feedback": "La condition de groupe peut aussi jouer un rôle."
+              },
+              {
+                "label": "Le résultat peut étayer un effet de catégorisation dépendant de la situation.",
+                "feedback": "Le résultat doit rester limité à la tâche et être confronté à d’autres explications."
+              }
+            ]
+          }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "Quelles communautés et quelles normes étaient pertinentes dans cette situation ?",
+          "Qu’est-ce qui aurait pu être différent si l’appartenance au groupe n’avait pas été mise en avant ?"
+        ]
+      },
+      "transfer_questions": [
+        {
+          "id": "fordypning_grupper_transfer_01",
+          "prompt": "Des chercheurs répartissent aléatoirement des participants en deux équipes et étudient leur distribution des points. Que peut éclairer le résultat ?",
+          "options": [
+            "Si la catégorisation en groupes influence la distribution dans cette situation.",
+            "Si tous les membres de chaque équipe ont la même personnalité.",
+            "Si tout conflit réel résulte de ce seul mécanisme."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Exact. Il s’agit d’étudier si la catégorisation en groupes influence la distribution dans cette situation. Cela applique le principe de l’objectif pédagogique.",
+            "Cette réponse tire une conclusion insuffisamment étayée par l’exemple. Il faut étudier si la catégorisation en groupes influence la distribution.",
+            "Cette réponse tire une conclusion insuffisamment étayée par l’exemple. Il faut étudier si la catégorisation en groupes influence la distribution."
+          ],
+          "source_module_id": "fordypning_grupper",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "critical_questions": [
+        {
+          "id": "fordypning_grupper_critical_01",
+          "prompt": "Une différence entre groupes dans la distribution de points apparaît clairement en laboratoire. Que faut-il examiner avant de l’utiliser pour expliquer un conflit social ?",
+          "options": [
+            "Si les participants appréciaient en moyenne leur propre groupe, comme preuve suffisante.",
+            "Le rôle des conditions historiques, institutionnelles et situationnelles dans le conflit concerné.",
+            "Si la même tendance de groupe peut être attribuée à chaque individu impliqué dans le conflit."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Réexaminez la limite de l’étude. La transposition d’une expérience délimitée à un conflit complexe exige des données spécifiques.",
+            "La transposition d’une expérience délimitée à un conflit complexe exige des données spécifiques.",
+            "Réexaminez la limite de l’étude. La transposition d’une expérience délimitée à un conflit complexe exige des données spécifiques."
+          ],
+          "source_module_id": "fordypning_grupper",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
     }
   ]
 }
