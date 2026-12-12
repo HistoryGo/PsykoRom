@@ -227,3 +227,33 @@ test('spaced review honors five sequential due intervals and current question id
  assert.equal(calculate([revised],rows,previous)[0].stage,0);
  assert.equal(calculate([module],[{...rows[0],type:'journal'}],previous).length,0);
 });
+
+test('five distinct spaced questions per module preserve legacy completion and validate stage-specific content',()=>{
+ const vm=require('node:vm'),source=fs.readFileSync('js/psychologyRoom.js','utf8');
+ const start=source.indexOf('  function academySpacedReview('),end=source.indexOf('  function getAcademySpacedReview(',start);
+ const api=vm.runInNewContext(source.slice(start,end)+'\n({academySpacedReview,academySpacedQuestions,academyReviewSignature})');
+ const modules=read('psykoakademiet').modules,day=86400000,base=Date.parse('2026-01-01T00:00:00Z');
+ for(const m of modules){
+  const pool=api.academySpacedQuestions(m);
+  assert.equal(pool.length,5,m.id);
+  assert.equal(new Set(pool.map(q=>q.id)).size,5,m.id);
+  assert.equal(new Set(pool.map(q=>q.prompt)).size,5,m.id);
+  const rows=[{type:'academy_lesson',source_id:m.id,created_at:new Date(base).toISOString()}];
+  const legacy=api.academyReviewSignature(pool[0]);
+  let previous=base;
+  for(const [i,interval] of [1,3,7,14,30].entries()){
+   const now=previous+interval*day;
+   const state=api.academySpacedReview([m],rows,now)[0];
+   assert.equal(state.stage,i,m.id);
+   assert.equal(state.question.id,pool[i].id,m.id);
+   assert.equal(state.due,true,m.id);
+   rows.push({type:'academy_spaced_review',source_id:m.id,stage:i+1,review_signature:i<2?legacy:state.signature,created_at:new Date(now).toISOString()});
+   previous=now;
+  }
+  assert.equal(api.academySpacedReview([m],rows,previous)[0].stage,5,m.id);
+  const wrong=rows.map((row,i)=>i===3?{...row,review_signature:'invalid'}:row);
+  assert.equal(api.academySpacedReview([m],wrong,previous)[0].stage,2,m.id);
+  const revised={...m,critical_questions:[{...m.critical_questions[0],prompt:'Changed critical question'}]};
+  assert.equal(api.academySpacedReview([revised],rows,previous)[0].stage,2,m.id);
+ }
+});
