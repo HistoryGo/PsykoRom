@@ -3567,6 +3567,371 @@
           "editorial_state": "draft_not_independently_reviewed"
         }
       ]
+    },
+    {
+      "id": "fordypning_bevissthet",
+      "chapter": "fagtradisjoner-teori-og-sinnet",
+      "theory": "globalt_arbeidsrom_bevissthet",
+      "title": "Conscience et espace de travail global",
+      "goal": "Distinguer le traitement de l’information, le rapport conscient et l’explication théorique.",
+      "case": "Dans une expérience fictive, des symboles masqués sont présentés brièvement. Les chercheurs comparent les impressions rapportées, les performances et l’activité cérébrale.",
+      "level": "advanced",
+      "questions": [
+        {
+          "prompt": "Que cherche à expliquer le modèle de l’espace de travail ?",
+          "options": [
+            "Quand une information devient disponible pour plusieurs tâches et pour le rapport conscient.",
+            "Que toute activité cérébrale est consciente.",
+            "Qu’une seule mesure cérébrale explique toute expérience."
+          ],
+          "correct": 0,
+          "feedback": [
+            "La disponibilité de l’information pour plusieurs tâches est centrale dans ce modèle.",
+            "Un traitement peut avoir lieu sans prise de conscience rapportée.",
+            "Une mesure unique ne fournit pas une théorie exhaustive de la conscience."
+          ]
+        },
+        {
+          "prompt": "Pourquoi comparer plusieurs types de mesures ?",
+          "options": [
+            "Pour remplacer les témoignages des participants par des suppositions.",
+            "Pour tester des hypothèses précises sur les relations entre traitement et rapport conscient.",
+            "Pour prouver que toutes les mesures sont identiques."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Les témoignages font eux-mêmes partie du matériel de recherche.",
+            "Différentes mesures peuvent éclairer différentes parties de l’hypothèse.",
+            "Les mesures peuvent diverger et doivent être interprétées séparément."
+          ]
+        },
+        {
+          "prompt": "Qu’est-ce qui ne découle pas de l’absence de rapport concernant un symbole ?",
+          "options": [
+            "Que le rapport conscient peut être étudié.",
+            "Que l’expérience comporte une tâche précise.",
+            "Que toute expérience et tout traitement étaient certainement absents."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Le rapport conscient est une variable de résultat pertinente.",
+            "Le dispositif expérimental a une portée limitée.",
+            "L’absence de rapport ne prouve pas de façon concluante l’absence de toute expérience."
+          ]
+        }
+      ],
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "Expérience et accès à l’information",
+            "paragraphs": [
+              "William James a décrit l’expérience consciente comme un flux plutôt que comme une succession de moments isolés. Les recherches ultérieures ont notamment distingué l’expérience subjective de la disponibilité de l’information pour le rapport conscient, la mémoire et l’action. Ces questions se recoupent sans être nécessairement identiques.",
+              "L’espace de travail global de Baars est un modèle dans lequel l’information peut devenir disponible pour plusieurs processus spécialisés. Sa variante neuronale étudie comment cette disponibilité pourrait être liée à l’activité de différentes régions cérébrales."
+            ]
+          },
+          {
+            "title": "De la théorie à l’expérience",
+            "paragraphs": [
+              "Dans une expérience de masquage, un stimulus visuel bref peut être présenté avec d’autres stimuli qui réduisent sa détectabilité. Les chercheurs comparent notamment les rapports conscients, les performances et les signaux neuronaux dans différentes conditions.",
+              "L’interprétation des différences exige de distinguer les signaux associés à l’expérience elle-même de ceux associés à l’attention, à la prise de décision et au rapport conscient. Cette distinction rend précisément difficile la comparaison des théories de la conscience."
+            ]
+          },
+          {
+            "title": "Ce qu’un modèle ne permet pas de trancher",
+            "paragraphs": [
+              "L’espace de travail global décrit un mécanisme possible de l’accès conscient. Même si un modèle explique pourquoi l’information peut servir à plusieurs tâches, des questions restent ouvertes sur la manière de comprendre l’expérience subjective et de départager empiriquement les modèles concurrents.",
+              "Proposez deux explications différentes de l’absence de rapport conscient dans une expérience fictive. L’absence de réponse ne permet pas à elle seule de déterminer si une personne réelle a une expérience consciente."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://psychclassics.yorku.ca/James/Principles/",
+          "https://pubmed.ncbi.nlm.nih.gov/16186014/",
+          "https://pubmed.ncbi.nlm.nih.gov/11164022/",
+          "https://pubmed.ncbi.nlm.nih.gov/21521609/",
+          "https://plato.stanford.edu/entries/consciousness/"
+        ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "kognitiv_psykologi",
+        "shared": "Les deux perspectives étudient le traitement de l’information à l’aide de tâches systématiques et de modèles qui doivent être confrontés aux résultats observables.",
+        "difference": "La psychologie cognitive étudie un vaste ensemble de processus, notamment ceux qui ne font pas l’objet d’un rapport conscient. L’espace de travail global se concentre plus précisément sur la manière dont l’information devient largement disponible pour une utilisation coordonnée.",
+        "synthesis": "Un modèle cognitif peut engendrer des hypothèses sur les performances sans rapport explicite. Une théorie de la conscience peut également examiner quand l’information devient disponible pour plusieurs tâches ; cette relation exige une mise à l’épreuve empirique.",
+        "question": "Un participant présente une légère différence de performance entre deux stimuli sans déclarer les avoir vus. Quelle distinction entre les perspectives est pertinente ?",
+        "model_answer": "Les performances peuvent renseigner sur le traitement, tandis que l’absence de rapport ne suffit pas à établir l’absence d’expérience subjective. Examinez les exigences du rapport, l’attention et les modèles alternatifs."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "Un symbole non rapporté",
+        "stages": [
+          {
+            "evidence": "Dans une expérience fictive, des symboles sont présentés brièvement ; les participants doivent choisir une réponse et rapporter ce qu’ils ont vu.",
+            "prompt": "Quel protocole fournit les informations les plus pertinentes ?",
+            "best": 2,
+            "options": [
+              {
+                "label": "Enregistrer uniquement l’activité cérébrale.",
+                "feedback": "Les signaux neuronaux doivent être interprétés en fonction de la tâche et des conditions de rapport."
+              },
+              {
+                "label": "Demander uniquement si les participants étaient concentrés.",
+                "feedback": "La concentration ressentie n’est pas une mesure exhaustive du traitement de l’information."
+              },
+              {
+                "label": "Comparer les performances, les rapports et les signaux dans différentes conditions.",
+                "feedback": "Cela fournit plusieurs mesures empiriques susceptibles d’éclairer les modèles concurrents."
+              }
+            ]
+          },
+          {
+            "evidence": "Certains participants choisissent la bonne réponse plus souvent que ne le voudrait le hasard, mais ne déclarent pas avoir vu le symbole.",
+            "prompt": "Quelle inférence est la plus défendable ?",
+            "best": 0,
+            "options": [
+              {
+                "label": "Le traitement et le rapport peuvent différer ; il faut évaluer les mesures et les explications alternatives.",
+                "feedback": "Le résultat peut être informatif sans résoudre toutes les questions sur l’expérience subjective."
+              },
+              {
+                "label": "L’espace de travail global est ainsi définitivement réfuté.",
+                "feedback": "Une seule tâche ne détermine pas la validité d’une théorie entière."
+              },
+              {
+                "label": "Les participants sont dépourvus de toute expérience consciente.",
+                "feedback": "L’absence de rapport sur un symbole n’étaye pas une telle conclusion."
+              }
+            ]
+          }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "Quelle différence y a-t-il entre éprouver une expérience, rapporter une information et agir à partir de celle-ci ?",
+          "Sur lesquels de ces processus ai-je réellement des informations ?"
+        ]
+      },
+      "transfer_questions": [
+        {
+          "id": "fordypning_bevissthet_transfer_01",
+          "prompt": "Un participant répond à un stimulus sans pouvoir ensuite le rapporter. Que peut conclure le chercheur ?",
+          "options": [
+            "L’absence de rapport prouve l’absence totale de traitement.",
+            "La réponse prouve quelle expérience le participant a vécue.",
+            "Il faut distinguer le traitement du rapport ; ce résultat seul ne permet pas de trancher la question de l’expérience subjective."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Cette option tire une conclusion insuffisamment étayée. Il faut distinguer le traitement du rapport ; le résultat seul ne tranche pas la question de l’expérience subjective.",
+            "Cette option tire une conclusion insuffisamment étayée. Il faut distinguer le traitement du rapport ; le résultat seul ne tranche pas la question de l’expérience subjective.",
+            "Exact. Il faut distinguer le traitement du rapport ; le résultat seul ne tranche pas la question de l’expérience subjective. Cela applique le principe de l’objectif pédagogique du module."
+          ],
+          "source_module_id": "fordypning_bevissthet",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "critical_questions": [
+        {
+          "id": "fordypning_bevissthet_critical_01",
+          "prompt": "Un modèle prédit qu’un large partage de l’information est associé au rapport conscient. Une expérience mesure uniquement les rapports verbaux. Quelle est sa limite ?",
+          "options": [
+            "La mesure du rapport seule ne permet pas de distinguer le traitement de l’information, l’expérience et la capacité à rapporter.",
+            "Le rapport verbal suffit à résoudre toutes les questions sur la conscience.",
+            "L’absence de rapport rend les autres prédictions du modèle sans intérêt."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Plusieurs types de mesures sont nécessaires pour tester des hypothèses précises sur le traitement et le rapport conscient.",
+            "Reconsidérez les limites de l’étude. Plusieurs types de mesures sont nécessaires pour tester des hypothèses précises sur le traitement et le rapport conscient.",
+            "Reconsidérez les limites de l’étude. Plusieurs types de mesures sont nécessaires pour tester des hypothèses précises sur le traitement et le rapport conscient."
+          ],
+          "source_module_id": "fordypning_bevissthet",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
+    },
+    {
+      "id": "fordypning_kognisjon",
+      "chapter": "fagtradisjoner-teori-og-sinnet",
+      "theory": "kognitiv_psykologi",
+      "title": "Processus et modèles cognitifs",
+      "goal": "Évaluer comment des tâches peuvent départager des modèles concurrents de processus cognitifs.",
+      "case": "Deux modèles fictifs de reconnaissance des mots prédisent le même temps de réaction dans une tâche simple. Les chercheurs préparent une nouvelle tâche.",
+      "level": "advanced",
+      "questions": [
+        {
+          "prompt": "Qu’est-ce qu’une représentation mentale dans ce matériel pédagogique ?",
+          "options": [
+            "Un objet physique directement visible dans l’expérience.",
+            "Un concept théorique utilisé pour expliquer les processus mentaux.",
+            "Une catégorie clinique."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Une représentation n’est pas directement observable comme un tel objet.",
+            "Les modèles relient les processus mentaux aux résultats observables.",
+            "Les modèles cognitifs ne sont pas des catégories diagnostiques."
+          ]
+        },
+        {
+          "prompt": "Que peut signifier un ajustement aussi bon de deux modèles aux mêmes données ?",
+          "options": [
+            "Que les deux modèles ont été universellement démontrés.",
+            "Que les données n’ont aucune valeur.",
+            "Que la tâche ne permet pas encore de départager les modèles."
+          ],
+          "correct": 2,
+          "feedback": [
+            "L’ajustement seul ne démontre pas la validité universelle.",
+            "Les données peuvent étayer ou contraindre les hypothèses même si plusieurs modèles s’y ajustent.",
+            "Une nouvelle tâche produisant des prédictions différentes peut être informative."
+          ]
+        },
+        {
+          "prompt": "Comment étudier la portée d’un modèle ?",
+          "options": [
+            "Tester des prédictions précises dans d’autres tâches et d’autres échantillons.",
+            "Supposer qu’une seule expérience couvre toute la pensée.",
+            "Choisir le modèle dont le nom est le plus convaincant."
+          ],
+          "correct": 0,
+          "feedback": [
+            "De nouvelles tâches peuvent montrer dans quelles conditions l’explication reste valable.",
+            "Un seul résultat a une portée limitée.",
+            "Les noms et leur attrait ne remplacent pas l’évaluation empirique."
+          ]
+        }
+      ],
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "Les processus mentaux comme objets de recherche",
+            "paragraphs": [
+              "La psychologie cognitive étudie la manière dont les personnes perçoivent, mémorisent, comprennent le langage et résolvent des problèmes. Le traitement de l’information est un cadre permettant de formuler des hypothèses sur les processus entre une situation et une réponse observable, et non une affirmation selon laquelle les personnes fonctionnent exactement comme des ordinateurs.",
+              "Les représentations mentales sont des construits théoriques. Les chercheurs peuvent les étudier indirectement en déduisant les réponses, les erreurs ou les temps de réaction que prédit un modèle dans différentes conditions de tâche."
+            ]
+          },
+          {
+            "title": "Comment comparer les modèles de processus",
+            "paragraphs": [
+              "Dans une expérience hypothétique, deux groupes doivent repérer une lettre parmi d’autres symboles. On peut modifier la tâche en faisant varier le nombre de symboles ou leur similarité. Les différences de temps de réaction et d’exactitude peuvent renseigner sur les processus sollicités par la tâche.",
+              "Un modèle doit expliquer plusieurs caractéristiques des résultats et non une seule moyenne. Si deux modèles prédisent le même résultat, il faut concevoir une autre tâche dans laquelle ils produisent des attentes différentes."
+            ]
+          },
+          {
+            "title": "Du laboratoire à la vie quotidienne",
+            "paragraphs": [
+              "Cognitive Psychology, ouvrage de Neisser publié en 1967, constitue une contribution historique importante au domaine. Les théories cognitives se sont ensuite développées à travers de nombreux programmes de recherche ; aucun modèle unique ne couvre toute la pensée, l’expérience ou les interactions.",
+              "Décrivez comment une expérience fictive de mémoire pourrait être influencée par la langue, les connaissances préalables et les consignes. Distinguez le résultat d’une tâche des affirmations plus générales sur les capacités cognitives d’une personne."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://plato.stanford.edu/archives/spr2026/entries/cognitive-science/",
+          "https://jonas.salk.edu/cgi-bin/koha/opac-detail.pl?biblionumber=4239"
+        ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "behaviorisme",
+        "shared": "Les deux traditions recherchent des relations systématiques entre les conditions des tâches et les actions observables. Elles peuvent recourir à des expériences contrôlées.",
+        "difference": "Le béhaviorisme opérant décrit notamment les modifications du comportement selon les différentes conséquences. La psychologie cognitive formule aussi des hypothèses sur les processus mentaux intermédiaires, tels que les attentes, l’attention et les représentations.",
+        "synthesis": "Une expérience d’apprentissage peut enregistrer la fréquence de répétition d’une action tandis que le chercheur teste un modèle des attentes formées par le participant. Ces attentes doivent être mesurées ou testées indépendamment.",
+        "question": "Deux modèles d’apprentissage prédisent le même nombre de réponses correctes. Comment les chercheurs peuvent-ils les départager ?",
+        "model_answer": "Déduire des prédictions différentes pour de nouvelles conditions, par exemple lorsque des relations précédemment apprises changent. Comparer les réponses, les temps de réaction et les types d’erreurs là où les modèles produisent des attentes différentes."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "Deux modèles concurrents",
+        "stages": [
+          {
+            "evidence": "Deux modèles fictifs de reconnaissance des mots prédisent le même temps de réaction moyen.",
+            "prompt": "Comment les chercheurs peuvent-ils les départager ?",
+            "best": 1,
+            "options": [
+              {
+                "label": "Répéter la même comparaison sans rien modifier.",
+                "feedback": "La réplication peut consolider le résultat, mais ne départagera pas nécessairement les modèles."
+              },
+              {
+                "label": "Déduire des prédictions différentes pour de nouvelles tâches et de nouveaux profils d’erreurs.",
+                "feedback": "Cela permet de comparer les modèles dans des conditions où ils prédisent des résultats différents."
+              },
+              {
+                "label": "Choisir le modèle comportant le plus de concepts.",
+                "feedback": "La complexité n’est pas une preuve indépendante du pouvoir explicatif."
+              }
+            ]
+          },
+          {
+            "evidence": "Dans une nouvelle tâche, le modèle A s’ajuste mieux aux données, mais les deux modèles s’ajustent à la première tâche.",
+            "prompt": "Comment présenter ce résultat ?",
+            "best": 2,
+            "options": [
+              {
+                "label": "Le modèle B n’est jamais utile.",
+                "feedback": "Le résultat limite son pouvoir explicatif dans la nouvelle condition."
+              },
+              {
+                "label": "Le modèle A décrit directement tout ce qui se passe dans le cerveau.",
+                "feedback": "Un modèle de processus est une explication théorique, non une observation directe de chaque mécanisme."
+              },
+              {
+                "label": "Le modèle A bénéficie d’un soutien relativement plus important dans la nouvelle tâche ; d’autres tests sont nécessaires.",
+                "feedback": "Cela exprime les données comparatives sans en exagérer la portée."
+              }
+            ]
+          }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "Quels différents processus mentaux pourraient intervenir dans une tâche ?",
+          "Quelle observation pourrait départager deux explications concurrentes ?"
+        ]
+      },
+      "transfer_questions": [
+        {
+          "id": "fordypning_kognisjon_transfer_01",
+          "prompt": "Deux modèles de processus expliquent aussi bien les mêmes données de temps de réaction. Quelle expérience serait informative ensuite ?",
+          "options": [
+            "Une tâche dans laquelle les modèles produisent des prédictions testables différentes.",
+            "Répéter uniquement la tâche dans laquelle les modèles produisent des prédictions identiques.",
+            "Choisir le modèle dont le nom est le plus connu."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Exact. Une tâche dans laquelle les modèles produisent des prédictions testables différentes. Cela applique le principe de l’objectif pédagogique du module.",
+            "Cette option tire une conclusion insuffisamment étayée. Il faut une tâche dans laquelle les modèles produisent des prédictions testables différentes.",
+            "Cette option tire une conclusion insuffisamment étayée. Il faut une tâche dans laquelle les modèles produisent des prédictions testables différentes."
+          ],
+          "source_module_id": "fordypning_kognisjon",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "critical_questions": [
+        {
+          "id": "fordypning_kognisjon_critical_01",
+          "prompt": "Un modèle de processus ajusté aux données avec de nombreux paramètres libres présente un meilleur ajustement qu’un modèle plus simple. Comment obtenir une comparaison plus solide ?",
+          "options": [
+            "Choisir le modèle le plus flexible en fonction de son ajustement aux mêmes données.",
+            "Tester les prédictions sur de nouvelles données non utilisées pour l’ajustement, en tenant compte de la complexité des modèles.",
+            "Comparer uniquement le nombre de concepts employés par les modèles."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Reconsidérez les limites de l’étude. Un bon ajustement ne montre pas à lui seul que le modèle produit de meilleures prédictions nouvelles.",
+            "Un bon ajustement ne montre pas à lui seul que le modèle produit de meilleures prédictions nouvelles.",
+            "Reconsidérez les limites de l’étude. Un bon ajustement ne montre pas à lui seul que le modèle produit de meilleures prédictions nouvelles."
+          ],
+          "source_module_id": "fordypning_kognisjon",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
     }
   ]
 }
