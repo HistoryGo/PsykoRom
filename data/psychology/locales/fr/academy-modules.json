@@ -2842,8 +2842,8 @@
       "id": "fordypning_tilknytning",
       "chapter": "utvikling-oppvekst-og-laring",
       "theory": "tilknytning",
-      "title": "Attachement et exploration sécurisée",
-      "goal": "Distinguer les concepts relationnels de recherche des types fixes de personnalité.",
+      "title": "Attachement et exploration en sécurité",
+      "goal": "Distinguer les concepts de recherche sur les relations des types de personnalité fixes.",
       "case": "Dans un exemple pédagogique fictif, on observe l’exploration d’enfants et leurs contacts avec une personne familière qui prend soin d’eux, dans un cadre standardisé.",
       "level": "advanced",
       "questions": [
@@ -3026,7 +3026,7 @@
       "chapter": "sosialpsykologi-normalitet-og-stigma",
       "theory": "ensomhet_sosial_tilhorighet",
       "title": "Solitude, réseaux et appartenance",
-      "goal": "Distinguer le vécu subjectif des liens sociaux de la taille observable du réseau relationnel.",
+      "goal": "Distinguer le vécu subjectif des liens sociaux de la taille observable du réseau.",
       "case": "Une étude fictive compare les descriptions que les participants donnent de leurs liens sociaux au nombre de contacts recensés.",
       "level": "advanced",
       "questions": [
@@ -3573,7 +3573,7 @@
       "chapter": "fagtradisjoner-teori-og-sinnet",
       "theory": "globalt_arbeidsrom_bevissthet",
       "title": "Conscience et espace de travail global",
-      "goal": "Distinguer le traitement de l’information, le rapport conscient et l’explication théorique.",
+      "goal": "Distinguer le traitement de l’information, le compte rendu conscient et l’explication théorique.",
       "case": "Dans une expérience fictive, des symboles masqués sont présentés brièvement. Les chercheurs comparent les impressions rapportées, les performances et l’activité cérébrale.",
       "level": "advanced",
       "questions": [
@@ -3757,7 +3757,7 @@
       "chapter": "fagtradisjoner-teori-og-sinnet",
       "theory": "kognitiv_psykologi",
       "title": "Processus et modèles cognitifs",
-      "goal": "Évaluer comment des tâches peuvent départager des modèles concurrents de processus cognitifs.",
+      "goal": "Évaluer comment des tâches permettent de départager des modèles concurrents des processus cognitifs.",
       "case": "Deux modèles fictifs de reconnaissance des mots prédisent le même temps de réaction dans une tâche simple. Les chercheurs préparent une nouvelle tâche.",
       "level": "advanced",
       "questions": [
@@ -4120,7 +4120,7 @@
       "chapter": "fagtradisjoner-teori-og-sinnet",
       "theory": "emosjonsregulering",
       "title": "Régulation et expression des émotions",
-      "goal": "Distinguer les modifications de l’interprétation, la suppression expressive et les différentes mesures de l’émotion.",
+      "goal": "Distinguer les changements d’interprétation, la suppression expressive et les différentes mesures des émotions.",
       "case": "Dans une expérience fictive utilisant un film, un groupe reçoit la consigne de réinterpréter une scène et un autre celle de ne pas manifester l’émotion.",
       "level": "advanced",
       "questions": [
