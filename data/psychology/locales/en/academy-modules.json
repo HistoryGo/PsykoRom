@@ -3203,6 +3203,370 @@
           "editorial_state": "draft_not_independently_reviewed"
         }
       ]
+    },
+    {
+      "id": "fordypning_krisetrygghet",
+      "chapter": "traume-krise-resiliens-og-omsorg",
+      "theory": "trygghet_tillit_krisehjelp",
+      "title": "Safety, support and crisis assistance",
+      "goal": "Distinguish perceived safety, actual protection and access to support.",
+      "case": "In a fictional evaluation, a service records that a support program has been established. Researchers also investigate whether those affected can actually access it.",
+      "level": "advanced",
+      "questions": [
+        {
+          "prompt": "What does the establishment of a program demonstrate?",
+          "options": [
+            "That the program exists, but not necessarily that needs are being met.",
+            "That everyone affected has received help.",
+            "That the effectiveness of the program has been conclusively documented."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Availability on paper must be distinguished from actual access.",
+            "Establishing a program does not show who receives support.",
+            "Effectiveness must be investigated separately."
+          ]
+        },
+        {
+          "prompt": "How should safety be investigated?",
+          "options": [
+            "Only by counting telephone inquiries.",
+            "By distinguishing perceived safety from actual protection and support.",
+            "By assuming a calm appearance proves safety."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Contact records alone do not capture safety.",
+            "Different aspects of safety can be investigated separately.",
+            "Visible calm is not evidence of physical safety."
+          ]
+        },
+        {
+          "prompt": "What is an important limitation of psychological first aid?",
+          "options": [
+            "That it replaces all services.",
+            "That a guideline proves actual effectiveness.",
+            "That it is not the same as therapy."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Practical support does not replace every form of assistance.",
+            "Recommended practice and documented effectiveness are different questions.",
+            "First aid and therapy have different purposes."
+          ]
+        }
+      ],
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "Safety is more than a feeling",
+            "paragraphs": [
+              "In crisis research, it is important to distinguish actual protection from danger from the experience of safety. Access to reliable information, practical resources and available services may also be relevant aspects of the situation.",
+              "Hobfoll and colleagues described five broad principles of support following extensive adversity: safety, calming, individual and collective efficacy, social connectedness and hope. These principles provide a professional framework, not a guarantee of a particular individual outcome."
+            ]
+          },
+          {
+            "title": "Practical support and the research evidence",
+            "paragraphs": [
+              "WHO guidance describes psychological first aid as humane, practical support that respects people's needs and freedom of choice. It must be distinguished from a specific psychotherapy, diagnosis and compulsory recounting of traumatic experiences.",
+              "When evaluating a service, researchers can investigate whether information reached people, whether basic needs were met and how support was experienced. A guideline describes recommended principles but is not itself an effectiveness study of every intervention."
+            ]
+          },
+          {
+            "title": "Analyze the fictional service situation",
+            "paragraphs": [
+              "Imagine that a support program has informed all registered participants, but some still lack practical access to help. This shows why recorded contact and actual accessibility should be investigated separately.",
+              "Describe one measure of actual accessibility and another of perceived safety. Discuss which groups may be missing from the data. The task concerns service evaluation, not judging how a real person affected by a crisis should respond."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://pubmed.ncbi.nlm.nih.gov/18181708/",
+          "https://www.who.int/publications/i/item/9789241548205",
+          "https://www.nkvts.no/english/academic-article/early-outreach-to-survivors-of-the-shootings-in-norway-on-the-22nd-of-july-2011/"
+        ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "kollektiv_krise_flerniva",
+        "shared": "Both perspectives investigate how stressful events affect people's access to resources, services and social support.",
+        "difference": "Research on collective crises examines multiple levels and trajectories following a shared event. The safety perspective focuses on protection, perceived safety, information and practical support.",
+        "synthesis": "An evaluation of a fictional municipal support service can examine both overall accessibility and how different groups actually experience safety and support. This may reveal differences between planned assistance and experienced assistance.",
+        "question": "A support program has formally been established throughout a municipality. How can researchers investigate whether it has also contributed to safety?",
+        "model_answer": "Assess actual access, real safety conditions and residents' experiences separately at several points in time. Formal coverage is not proof that needs have been met or safety has improved."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "Safety after a natural hazard event",
+        "stages": [
+          {
+            "evidence": "A fictional municipality has opened a support center, but some affected people lack transportation to it.",
+            "prompt": "What should the evaluation investigate?",
+            "best": 1,
+            "options": [
+              {
+                "label": "The number of brochures distributed.",
+                "feedback": "The volume of information does not document actual access to help."
+              },
+              {
+                "label": "Actual safety, perceived safety and access separately.",
+                "feedback": "This distinguishes different conditions that do not necessarily change at the same time."
+              },
+              {
+                "label": "Only how calm those attending appear.",
+                "feedback": "Visible behavior is not an adequate measure of safety."
+              }
+            ]
+          },
+          {
+            "evidence": "After a week, more people report receiving good information, while practical needs remain unmet.",
+            "prompt": "How should the result be interpreted?",
+            "best": 2,
+            "options": [
+              {
+                "label": "The information demonstrates that all needs have been met.",
+                "feedback": "Good information can coexist with a lack of resources."
+              },
+              {
+                "label": "The program has no value.",
+                "feedback": "The result may reveal a strength in information provision and a weakness in access."
+              },
+              {
+                "label": "Report improvements and shortcomings as separate outcomes.",
+                "feedback": "This makes it possible to investigate which parts of the support are still not functioning."
+              }
+            ]
+          }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "Which actual conditions, available resources and experiences should be kept distinct?",
+          "Which practical conditions remain unclear in the description?"
+        ]
+      },
+      "transfer_questions": [
+        {
+          "id": "fordypning_krisetrygghet_transfer_01",
+          "prompt": "An organization opens a support program but does not know who can actually access it. What should be evaluated?",
+          "options": [
+            "Access, actual protection and perceived safety as distinct aspects.",
+            "Only whether the program has been established.",
+            "Only the number of advertisements for the program."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Correct. Access, actual protection and perceived safety as distinct aspects. This applies the principle from the module's learning goal.",
+            "This option draws a conclusion not sufficiently supported by the example. Access, actual protection and perceived safety as distinct aspects.",
+            "This option draws a conclusion not sufficiently supported by the example. Access, actual protection and perceived safety as distinct aspects."
+          ],
+          "source_module_id": "fordypning_krisetrygghet",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "critical_questions": [
+        {
+          "id": "fordypning_krisetrygghet_critical_01",
+          "prompt": "A crisis center reports high satisfaction among its users, but many potential users never gained access. What should be added to the evaluation?",
+          "options": [
+            "More satisfaction surveys among only the same users.",
+            "An assessment of access barriers, who actually received help and conditions of protection.",
+            "A calculation of opening hours as the sole measure of safety."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Reconsider the limitation of the investigation. Satisfaction among current users alone tells us nothing definitive about unmet needs or actual protection.",
+            "Satisfaction among current users alone tells us nothing definitive about unmet needs or actual protection.",
+            "Reconsider the limitation of the investigation. Satisfaction among current users alone tells us nothing definitive about unmet needs or actual protection."
+          ],
+          "source_module_id": "fordypning_krisetrygghet",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
+    },
+    {
+      "id": "fordypning_medvirkning",
+      "chapter": "psykisk-helse-institusjoner-og-behandling",
+      "theory": "pasientrolle_medvirkning_historie",
+      "title": "The patient role, rights and participation",
+      "goal": "Distinguish formal information, documented choices and experienced participation.",
+      "case": "A fictional researcher compares treatment plans with interviews about how patients experienced participating in decisions.",
+      "level": "advanced",
+      "questions": [
+        {
+          "prompt": "What can documented choices and patient interviews illuminate?",
+          "options": [
+            "That everyone experienced the decisions identically.",
+            "Different aspects of participation.",
+            "That plans always lead to effective treatment."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Experiences may vary.",
+            "Documentation and experienced participation are different sources of knowledge.",
+            "A plan alone does not document treatment effectiveness."
+          ]
+        },
+        {
+          "prompt": "What does participation mean in the learning material?",
+          "options": [
+            "Only that the patient receives a brochure.",
+            "That one patient represents all others.",
+            "More than information; the patient's experience and participation are relevant."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Information alone does not document meaningful participation.",
+            "A single account cannot represent everyone.",
+            "The patient is both a rights holder and a source of knowledge about their own course of care."
+          ]
+        },
+        {
+          "prompt": "How should we assess whether an arrangement works?",
+          "options": [
+            "Investigate practice, patient experience and relevant outcomes separately.",
+            "Assume the arrangement works because it is formally described.",
+            "Use one model as evidence for every result."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Different questions require relevant sources.",
+            "Formal goals and actual practice must be distinguished.",
+            "A conceptual model alone cannot establish effectiveness."
+          ]
+        }
+      ],
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "From recipient to collaborative partner",
+            "paragraphs": [
+              "The patient role has been understood differently throughout the history of professions and institutions. Parsons analyzed the sick role in terms of social expectations, whereas later work on shared decision-making emphasizes how professional knowledge, options and a person's goals can inform a decision.",
+              "These perspectives were developed in specific historical and medical contexts. They can be used to investigate the distribution of roles, but not to claim that all earlier patients were passive or that all modern services provide meaningful participation."
+            ]
+          },
+          {
+            "title": "Three aspects of participation",
+            "paragraphs": [
+              "Formal opportunities to participate, actual influence over a decision and a person's experience of being heard are analytically distinct. A signed plan documents one step in the decision-making process but does not necessarily reveal how the conversation unfolded.",
+              "In a fictional case, several options may have been presented without the person feeling that they understood the differences. Researchers can examine documented decision-making steps and participants' accounts separately to illuminate both aspects."
+            ]
+          },
+          {
+            "title": "From experience to evaluation",
+            "paragraphs": [
+              "Qualitative interviews can provide knowledge about how people experience collaboration. Medical record studies can show what has been documented, while questionnaires can identify patterns in larger groups. None of these methods alone answers every question about participation.",
+              "Investigating whether a new decision aid influences treatment outcomes requires a design that considers alternative explanations and selection effects. The task concerns academic analysis of participation, not legal or clinical decisions about individuals."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://onlinelibrary.wiley.com/doi/10.1111/j.1939-0025.1951.tb00003.x",
+          "https://www.sciencedirect.com/science/article/pii/S0277953696002213",
+          "https://www.who.int/publications/i/item/9789240025707"
+        ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "behandling_omsorg_relationshistorie",
+        "shared": "Both perspectives investigate healthcare quality, including how people are treated and how collaboration is organized.",
+        "difference": "The care perspective examines practical assistance, relationships and continuity, among other things. The participation perspective examines understandable information, the person's goals and influence over decisions.",
+        "synthesis": "A service may provide good continuity without giving a person sufficient influence over its content. Conversely, a good decision-making conversation may be followed by inadequate follow-up. Both dimensions of quality must be investigated.",
+        "question": "A follow-up plan has been signed and implemented. What information is missing when assessing meaningful participation?",
+        "model_answer": "Investigate which options were presented, whether the information was understandable and how the person's goals and wishes influenced the decision. Implementation of the plan and experienced influence are different measures."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "Who got to decide?",
+        "stages": [
+          {
+            "evidence": "A fictional service documents signed plans but has not investigated how choices were made.",
+            "prompt": "What should researchers add?",
+            "best": 0,
+            "options": [
+              {
+                "label": "Interviews about options, understanding and actual influence.",
+                "feedback": "This illuminates participation beyond the existence of a documented plan."
+              },
+              {
+                "label": "More copies of the signed plans.",
+                "feedback": "The volume of documentation does not necessarily provide new knowledge about the decision-making process."
+              },
+              {
+                "label": "Only staff perceptions of the meetings.",
+                "feedback": "These are relevant but cannot replace the service user's perspective."
+              }
+            ]
+          },
+          {
+            "evidence": "A person reports that the information was clear but that their wishes did not influence the decision.",
+            "prompt": "What does the example demonstrate?",
+            "best": 1,
+            "options": [
+              {
+                "label": "Participation was necessarily complete.",
+                "feedback": "Understandable information is not identical to actual influence."
+              },
+              {
+                "label": "Information and influence over decisions must be investigated separately.",
+                "feedback": "This provides a more precise picture of which aspects of participation have been addressed."
+              },
+              {
+                "label": "All documentation is worthless.",
+                "feedback": "Documentation can illuminate formal steps even if it does not capture every experience."
+              }
+            ]
+          }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "What was the difference between receiving information and having meaningful influence?",
+          "Which options and goals were actually discussed?"
+        ]
+      },
+      "transfer_questions": [
+        {
+          "id": "fordypning_medvirkning_transfer_01",
+          "prompt": "A hospital provides written information before a choice is made. What is needed to investigate participation beyond this?",
+          "options": [
+            "Only confirmation that the information sheet was printed.",
+            "Information about actual participation and how the patient experienced their influence.",
+            "An assumption that information automatically provides influence."
+          ],
+          "correct": 1,
+          "feedback": [
+            "This option draws a conclusion not sufficiently supported by the example. Information about actual participation and how the patient experienced their influence.",
+            "Correct. Information about actual participation and how the patient experienced their influence. This applies the principle from the module's learning goal.",
+            "This option draws a conclusion not sufficiently supported by the example. Information about actual participation and how the patient experienced their influence."
+          ],
+          "source_module_id": "fordypning_medvirkning",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "critical_questions": [
+        {
+          "id": "fordypning_medvirkning_critical_01",
+          "prompt": "A project finds that almost all medical records contain documented consent. What is needed to investigate meaningful participation?",
+          "options": [
+            "Use recorded consent as a comprehensive measure of influence.",
+            "Count the number of pages of information patients received.",
+            "Investigate which options were actually offered and how patients experienced their participation."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Reconsider the limitation of the investigation. Documentation of choices, understanding and perceived influence illuminates different aspects of participation.",
+            "Reconsider the limitation of the investigation. Documentation of choices, understanding and perceived influence illuminates different aspects of participation.",
+            "Documentation of choices, understanding and perceived influence illuminates different aspects of participation."
+          ],
+          "source_module_id": "fordypning_medvirkning",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
     }
   ]
 }
