@@ -3567,6 +3567,371 @@
           "editorial_state": "draft_not_independently_reviewed"
         }
       ]
+    },
+    {
+      "id": "fordypning_bevissthet",
+      "chapter": "fagtradisjoner-teori-og-sinnet",
+      "theory": "globalt_arbeidsrom_bevissthet",
+      "title": "Consciousness and the global workspace",
+      "goal": "Distinguish information processing, conscious reporting and theoretical explanation.",
+      "case": "In a fictional experiment, briefly presented masked symbols are used. Researchers compare reported impressions, task performance and brain activity.",
+      "level": "advanced",
+      "questions": [
+        {
+          "prompt": "What does the workspace model attempt to explain?",
+          "options": [
+            "When information becomes available for multiple tasks and reporting.",
+            "That all brain activity is conscious.",
+            "That a single brain measurement explains all experience."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Availability across tasks is central to the model.",
+            "Processing can occur without reported awareness.",
+            "A single measurement does not provide a comprehensive theory of consciousness."
+          ]
+        },
+        {
+          "prompt": "Why compare several types of measurement?",
+          "options": [
+            "To replace participants' reports with assumptions.",
+            "To test specific hypotheses about the relationship between processing and reporting.",
+            "To prove that all the measures are identical."
+          ],
+          "correct": 1,
+          "feedback": [
+            "The reports are themselves part of the research material.",
+            "Different measures can illuminate different parts of the hypothesis.",
+            "The measures may differ and must be interpreted separately."
+          ]
+        },
+        {
+          "prompt": "What does not follow from a symbol going unreported?",
+          "options": [
+            "That reporting can be investigated.",
+            "That the experiment involves a specific task.",
+            "That all experience and processing were certainly absent."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Reporting is a relevant outcome variable.",
+            "The experimental setup has a limited scope.",
+            "A missing report is not conclusive evidence of the absence of all experience."
+          ]
+        }
+      ],
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "Experience and access to information",
+            "paragraphs": [
+              "William James described conscious experience as a stream rather than a collection of isolated moments. Later research has distinguished, among other things, subjective experience from the availability of information for reporting, memory and action. These questions overlap but are not necessarily identical.",
+              "Baars's global workspace is a model in which information can become available to multiple specialized processes. The neuronal variant investigates how such availability may relate to activity across the brain."
+            ]
+          },
+          {
+            "title": "From theory to experiment",
+            "paragraphs": [
+              "In a masking experiment, a brief visual stimulus can be presented alongside other stimuli that reduce its detectability. Researchers compare reports, task performance and neural signals under different conditions, among other measures.",
+              "Interpreting the differences requires distinguishing signals associated with experience itself from signals associated with attention, decision-making and reporting. This distinction is precisely what makes comparing theories of consciousness challenging."
+            ]
+          },
+          {
+            "title": "What a model does not settle",
+            "paragraphs": [
+              "The global workspace describes a possible mechanism for conscious access. Even if a model explains why information can be used in several tasks, questions remain about how subjective experience should be understood and how competing models can be distinguished empirically.",
+              "Suggest two different explanations for a failure to report in a fictional experiment. A lack of response alone provides no basis for deciding whether a real person has conscious experience."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://psychclassics.yorku.ca/James/Principles/",
+          "https://pubmed.ncbi.nlm.nih.gov/16186014/",
+          "https://pubmed.ncbi.nlm.nih.gov/11164022/",
+          "https://pubmed.ncbi.nlm.nih.gov/21521609/",
+          "https://plato.stanford.edu/entries/consciousness/"
+        ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "kognitiv_psykologi",
+        "shared": "Both perspectives investigate information processing through systematic tasks and models that must be assessed against observable results.",
+        "difference": "Cognitive psychology investigates a broad range of processes, including processes that are not consciously reported. The global workspace focuses more specifically on how information becomes widely available for coordinated use.",
+        "synthesis": "A cognitive process model can generate hypotheses about performance without explicit reporting. A theory of consciousness can additionally examine when information becomes available to multiple tasks; this relationship requires empirical testing.",
+        "question": "A participant shows a small performance difference between two stimuli without reporting having seen them. What is the relevant distinction between the perspectives?",
+        "model_answer": "Performance can provide information about processing, whereas a lack of reporting does not by itself establish the absence of subjective experience. Investigate reporting demands, attention and alternative models."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "An unreported symbol",
+        "stages": [
+          {
+            "evidence": "In a fictional experiment, symbols are presented briefly; participants must both select an answer and report what they saw.",
+            "prompt": "Which design provides the most relevant information?",
+            "best": 2,
+            "options": [
+              {
+                "label": "Record only brain activity.",
+                "feedback": "Neural signals must be interpreted in relation to the task and reporting conditions."
+              },
+              {
+                "label": "Ask only whether participants were concentrating.",
+                "feedback": "Perceived concentration is not a comprehensive measure of information processing."
+              },
+              {
+                "label": "Compare performance, reporting and signals under different conditions.",
+                "feedback": "This provides several empirical measures that can illuminate competing models."
+              }
+            ]
+          },
+          {
+            "evidence": "Some participants choose correctly more often than chance but do not report seeing the symbol.",
+            "prompt": "Which inference is most defensible?",
+            "best": 0,
+            "options": [
+              {
+                "label": "Processing and reporting may differ; assess the measurements and alternative explanations.",
+                "feedback": "The result can be informative without settling every question about subjective experience."
+              },
+              {
+                "label": "The global workspace has thereby been conclusively disproven.",
+                "feedback": "A single task does not determine the validity of an entire theory."
+              },
+              {
+                "label": "Participants lack all conscious experience.",
+                "feedback": "Failure to report one symbol does not support such a conclusion."
+              }
+            ]
+          }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "What is the difference between experiencing, reporting and acting on information?",
+          "Which of these processes do I actually have information about?"
+        ]
+      },
+      "transfer_questions": [
+        {
+          "id": "fordypning_bevissthet_transfer_01",
+          "prompt": "A participant responds to a stimulus without subsequently being able to report it. What can the researcher conclude?",
+          "options": [
+            "A lack of reporting proves the complete absence of processing.",
+            "The response proves what experience the participant had.",
+            "Processing and reporting must be distinguished; the finding alone does not settle subjective experience."
+          ],
+          "correct": 2,
+          "feedback": [
+            "This option draws a conclusion not sufficiently supported by the example. Processing and reporting must be distinguished; the finding alone does not settle subjective experience.",
+            "This option draws a conclusion not sufficiently supported by the example. Processing and reporting must be distinguished; the finding alone does not settle subjective experience.",
+            "Correct. Processing and reporting must be distinguished; the finding alone does not settle subjective experience. This applies the principle from the module's learning goal."
+          ],
+          "source_module_id": "fordypning_bevissthet",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "critical_questions": [
+        {
+          "id": "fordypning_bevissthet_critical_01",
+          "prompt": "A model predicts that broad information sharing is associated with reporting. An experiment measures only verbal reports. What is a limitation?",
+          "options": [
+            "The report measure alone cannot distinguish information processing, experience and the ability to report.",
+            "Verbal reporting is sufficient to settle every question about consciousness.",
+            "A lack of reporting makes the model's other predictions irrelevant."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Several types of measurement are needed to test specific hypotheses about processing and reporting.",
+            "Reconsider the limitation of the investigation. Several types of measurement are needed to test specific hypotheses about processing and reporting.",
+            "Reconsider the limitation of the investigation. Several types of measurement are needed to test specific hypotheses about processing and reporting."
+          ],
+          "source_module_id": "fordypning_bevissthet",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
+    },
+    {
+      "id": "fordypning_kognisjon",
+      "chapter": "fagtradisjoner-teori-og-sinnet",
+      "theory": "kognitiv_psykologi",
+      "title": "Cognitive processes and models",
+      "goal": "Assess how tasks can distinguish competing models of cognitive processes.",
+      "case": "Two fictional models of word recognition predict the same reaction time in a simple task. Researchers plan a new task.",
+      "level": "advanced",
+      "questions": [
+        {
+          "prompt": "What is a mental representation in this learning material?",
+          "options": [
+            "A physical object directly visible in the experiment.",
+            "A theoretical concept used to explain mental processes.",
+            "A clinical category."
+          ],
+          "correct": 1,
+          "feedback": [
+            "A representation is not directly observed as such an object.",
+            "Models connect mental processes to observable results.",
+            "Cognitive models are not diagnostic categories."
+          ]
+        },
+        {
+          "prompt": "What might equally good fits to the same data mean?",
+          "options": [
+            "That both models have been proven universally.",
+            "That the data have no value.",
+            "That the task does not yet distinguish the models."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Fit alone does not prove universal validity.",
+            "Data can support or constrain hypotheses even when several fit.",
+            "A new task with different predictions can be informative."
+          ]
+        },
+        {
+          "prompt": "How can the scope of a model be investigated?",
+          "options": [
+            "Test specific predictions in other tasks and samples.",
+            "Assume that one experiment covers all thinking.",
+            "Choose the model with the most convincing name."
+          ],
+          "correct": 0,
+          "feedback": [
+            "New tasks can show when the explanation holds.",
+            "A single result has limited scope.",
+            "Names and appeal do not replace empirical assessment."
+          ]
+        }
+      ],
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "Mental processes as research questions",
+            "paragraphs": [
+              "Cognitive psychology investigates how people perceive, remember, understand language and solve problems. Information processing is a framework for formulating hypotheses about processes between a situation and an observable response, not a claim that people function exactly like computers.",
+              "Mental representations are theoretical constructs. Researchers can investigate them indirectly by deriving expectations about the responses, errors or reaction times a model predicts under different task conditions."
+            ]
+          },
+          {
+            "title": "How to compare process models",
+            "paragraphs": [
+              "In a hypothetical experiment, two groups must find a letter among other symbols. The task can be varied by changing the number of symbols or their similarity. Differences in reaction time and accuracy can provide information about the processes the task requires.",
+              "A model should explain several features of the results, not just one average. If two models predict the same result, another task must be developed in which they generate different expectations."
+            ]
+          },
+          {
+            "title": "From laboratory to everyday life",
+            "paragraphs": [
+              "Neisser's Cognitive Psychology, published in 1967, represents an important historical contribution to the field. Cognitive theories have subsequently developed through many different research programs; no single model covers all thinking, experience or interaction.",
+              "Describe how a fictional memory experiment could be influenced by language, prior knowledge and task instructions. Distinguish a task result from broader claims about a person's general cognitive abilities."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://plato.stanford.edu/archives/spr2026/entries/cognitive-science/",
+          "https://jonas.salk.edu/cgi-bin/koha/opac-detail.pl?biblionumber=4239"
+        ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "behaviorisme",
+        "shared": "Both traditions seek systematic relationships between task conditions and observable actions. They can use controlled experiments as a method.",
+        "difference": "Operant behaviorism describes, among other things, changes in behavior under different consequence conditions. Cognitive psychology also formulates hypotheses about intervening mental processes such as expectation, attention and representation.",
+        "synthesis": "A learning experiment can record how often an action is repeated while the researcher tests a model of the expectations the participant has formed. Expectations must be measured or tested independently.",
+        "question": "Two models of learning predict the same number of correct answers. How can researchers distinguish them?",
+        "model_answer": "Derive different predictions for new conditions, for example when previously learned relationships change. Compare responses, reaction times and error patterns where the models generate different expectations."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "Two competing models",
+        "stages": [
+          {
+            "evidence": "Two fictional models of word recognition predict the same average reaction time.",
+            "prompt": "How can researchers distinguish them?",
+            "best": 1,
+            "options": [
+              {
+                "label": "Repeat the same comparison without changing anything.",
+                "feedback": "Replication can strengthen the finding but will not necessarily distinguish the models."
+              },
+              {
+                "label": "Derive different predictions for new tasks and error patterns.",
+                "feedback": "This makes the models comparable under conditions where they predict different results."
+              },
+              {
+                "label": "Choose the model with the most concepts.",
+                "feedback": "Complexity is not independent evidence of explanatory power."
+              }
+            ]
+          },
+          {
+            "evidence": "In a new task, model A fits better, but both fit the first task.",
+            "prompt": "How would you report this?",
+            "best": 2,
+            "options": [
+              {
+                "label": "Model B is never useful.",
+                "feedback": "The result limits its explanatory power under the new condition."
+              },
+              {
+                "label": "Model A directly describes everything that happens in the brain.",
+                "feedback": "A process model is a theoretical explanation, not direct observation of every mechanism."
+              },
+              {
+                "label": "Model A receives relatively stronger support in the new task; further testing is needed.",
+                "feedback": "This expresses the comparative evidence without exaggerating its scope."
+              }
+            ]
+          }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "Which different mental processes might be relevant to a task?",
+          "Which observation could distinguish two competing explanations?"
+        ]
+      },
+      "transfer_questions": [
+        {
+          "id": "fordypning_kognisjon_transfer_01",
+          "prompt": "Two process models explain the same reaction time data equally well. What would be an informative next experiment?",
+          "options": [
+            "A task in which the models make different testable predictions.",
+            "Only repeat the task in which the models make identical predictions.",
+            "Choose the model with the best-known name."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Correct. A task in which the models make different testable predictions. This applies the principle from the module's learning goal.",
+            "This option draws a conclusion not sufficiently supported by the example. A task in which the models make different testable predictions.",
+            "This option draws a conclusion not sufficiently supported by the example. A task in which the models make different testable predictions."
+          ],
+          "source_module_id": "fordypning_kognisjon",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "critical_questions": [
+        {
+          "id": "fordypning_kognisjon_critical_01",
+          "prompt": "A process model is fitted to data using many free parameters and fits better than a simpler model. What would provide a stronger comparison?",
+          "options": [
+            "Choose the most flexible model based on its fit to the same dataset.",
+            "Test predictions on new data not used for fitting, taking model complexity into account.",
+            "Compare only the number of concepts used by the models."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Reconsider the limitation of the investigation. Good fit alone does not show that the model makes better new predictions.",
+            "Good fit alone does not show that the model makes better new predictions.",
+            "Reconsider the limitation of the investigation. Good fit alone does not show that the model makes better new predictions."
+          ],
+          "source_module_id": "fordypning_kognisjon",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
     }
   ]
 }
