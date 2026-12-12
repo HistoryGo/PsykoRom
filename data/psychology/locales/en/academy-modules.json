@@ -5391,6 +5391,373 @@
           "editorial_state": "draft_not_independently_reviewed"
         }
       ]
+    },
+    {
+      "id": "fordypning_tvangskontroll",
+      "chapter": "traume-krise-resiliens-og-omsorg",
+      "theory": "vold_belastning_tvangskontroll",
+      "title": "Violence, autonomy and prolonged adversity",
+      "goal": "Understand the importance of documented patterns and distinguish research from clinical and legal assessment.",
+      "case": "A fictional academic group examines accounts of repeated threats, isolation and changes in access to support before and after a relationship ends.",
+      "level": "advanced",
+      "questions": [
+        {
+          "prompt": "What can a focus on patterns illuminate?",
+          "options": [
+            "That adversity always ends when a relationship ends.",
+            "How repeated actions can restrict autonomy over time.",
+            "That a single reaction proves every event occurred."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Adversity can continue after a relationship ends.",
+            "Patterns and change over time are relevant to this material.",
+            "Reactions alone do not document specific events."
+          ]
+        },
+        {
+          "prompt": "Which information is relevant to the research?",
+          "options": [
+            "Only assumptions about hidden motives.",
+            "Only a snapshot of emotions.",
+            "Documented events, safety, living conditions and access to assistance."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Motives must not be inferred from a label.",
+            "A single observation does not capture an ongoing pattern.",
+            "Multiple sources can illuminate adversity and protection."
+          ]
+        },
+        {
+          "prompt": "What is an important limitation of the concept taught here?",
+          "options": [
+            "It does not replace legal assessment, clinical evaluation or protection.",
+            "It provides a definitive verdict in every situation.",
+            "It automatically establishes a diagnosis."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Academic concepts, assessment of evidence and assistance serve different functions.",
+            "A general model does not determine the outcome of a particular case.",
+            "Clinical assessment requires a different evidential basis."
+          ]
+        }
+      ],
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "Adversity as a pattern over time",
+            "paragraphs": [
+              "Coercive control is a perspective on repeated controlling actions and restrictions on another person's freedom to act. It focuses on relationships between events, access to resources and the ability to make independent choices, rather than only isolated visible injuries.",
+              "Stark's conceptual work combines empirical and theoretical analyses. It is important to distinguish responsibility for harmful actions from the affected person's responses, which may vary considerably between people and situations."
+            ]
+          },
+          {
+            "title": "Documentation and safety conditions",
+            "paragraphs": [
+              "A study can examine documented events over time, changes in practical safety and access to support as separate aspects. Research on post-separation abuse examines why the formal end of a relationship does not necessarily mean that adversity has actually ceased.",
+              "Psychological responses alone do not provide a basis for establishing which events a person has experienced. Research data must be evaluated in light of source quality, temporal order and alternative explanations."
+            ]
+          },
+          {
+            "title": "From individual description to a service perspective",
+            "paragraphs": [
+              "In a fictional service case, researchers can examine whether assistance is actually accessible, whether necessary resources are available and whether the affected person's autonomy is protected. Recorded contact with a service is not the same as documented safety.",
+              "Describe which information a researcher needs to evaluate such a support service. This teaching material must not replace safety assessment, investigation or legal evaluation of evidence in real situations."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://academic.oup.com/book/54159",
+          "https://www.nkvts.no/vitenskapelig-artikkel/fortsettelsesvold-etter-samlivsbrudd-konsekvenser-for-modres-helse-og-livskvalitet/",
+          "https://www.who.int/news-room/fact-sheets/detail/mental-health-in-emergencies",
+          "https://www.nkvts.no/tv/traumer-og-posttraumatisk-stresslidelse/"
+        ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "stressvurdering",
+        "shared": "Both perspectives focus on adversity and opportunities for action, and can be used to investigate the significance of external conditions.",
+        "difference": "Stress appraisal examines how demands and resources are perceived, among other things. The coercive control perspective analyzes documented patterns of harmful actions, restrictions and the responsibility of those carrying them out.",
+        "synthesis": "Research can investigate how changes in actual access to support and resources relate to perceived opportunities for action. Changes in experience can never replace an assessment of actual safety or responsibility.",
+        "question": "A fictional service evaluation shows that a participant reports less stress. Does this document that controlling actions have ceased?",
+        "model_answer": "No. Perceived strain and documented actions must be investigated separately. Actual safety and access to support are distinct questions; psychological measures do not determine responsibility or legal matters."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "Adversity and documentation",
+        "stages": [
+          {
+            "evidence": "A fictional service evaluation examines reported controlling actions and access to support before and after a relationship ends.",
+            "prompt": "What should be kept analytically distinct?",
+            "best": 1,
+            "options": [
+              {
+                "label": "Only the degree of visible distress.",
+                "feedback": "Visible distress can have many explanations and does not document the actions."
+              },
+              {
+                "label": "Documented actions, actual safety and perceived strain.",
+                "feedback": "This preserves the distinction between external conditions, experience and responsibility."
+              },
+              {
+                "label": "Whether the person has the correct reaction.",
+                "feedback": "There is no obligatory reaction that establishes whether adversity has occurred."
+              }
+            ]
+          },
+          {
+            "evidence": "After a period, less stress is reported, but safety information is incomplete.",
+            "prompt": "What is academically defensible?",
+            "best": 2,
+            "options": [
+              {
+                "label": "Controlling actions have definitively ceased.",
+                "feedback": "Reduced stress does not provide sufficient evidence of a change in actual safety."
+              },
+              {
+                "label": "The person's earlier reports were therefore inaccurate.",
+                "feedback": "A change in strain does not disprove earlier experiences or events."
+              },
+              {
+                "label": "Report the change in stress and indicate that actual safety remains unresolved.",
+                "feedback": "This distinguishes outcomes from documentation and avoids clinical or legal conclusions."
+              }
+            ]
+          }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "What are documented actions, and what are descriptions of responses?",
+          "What information about actual safety and autonomy is missing?"
+        ]
+      },
+      "transfer_questions": [
+        {
+          "id": "fordypning_tvangskontroll_transfer_01",
+          "prompt": "A fictional research record contains several documented restrictions on a person's autonomy over time. What can pattern analysis illuminate?",
+          "options": [
+            "How repeated actions and conditions can restrict autonomy.",
+            "A legal decision without further assessment.",
+            "A clinical diagnosis based on the list of events alone."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Correct. How repeated actions and conditions can restrict autonomy. This applies the principle from the module's learning goal.",
+            "This option draws a conclusion not sufficiently supported by the example. How repeated actions and conditions can restrict autonomy.",
+            "This option draws a conclusion not sufficiently supported by the example. How repeated actions and conditions can restrict autonomy."
+          ],
+          "source_module_id": "fordypning_tvangskontroll",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "critical_questions": [
+        {
+          "id": "fordypning_tvangskontroll_critical_01",
+          "prompt": "A study has only isolated event records and seeks to investigate ongoing restrictions on autonomy. What is particularly lacking?",
+          "options": [
+            "A larger number of isolated records without temporal order or context.",
+            "Information about patterns over time, context, consequences and access to support.",
+            "An assessment of personality based on the category assigned to the events."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Reconsider the limitation of the investigation. Pattern analysis requires temporal and contextual evidence; it does not resolve clinical or legal questions.",
+            "Pattern analysis requires temporal and contextual evidence; it does not resolve clinical or legal questions.",
+            "Reconsider the limitation of the investigation. Pattern analysis requires temporal and contextual evidence; it does not resolve clinical or legal questions."
+          ],
+          "source_module_id": "fordypning_tvangskontroll",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
+    },
+    {
+      "id": "fordypning_kognitiv_terapi",
+      "chapter": "psykisk-helse-institusjoner-og-behandling",
+      "theory": "kognitiv_terapi",
+      "title": "Cognitive therapy: model, method and effectiveness",
+      "goal": "Distinguish cognitive explanatory models, clinical methods and evidence of effectiveness.",
+      "case": "A fictional academic group compares a description of cognitive therapy with a treatment study and a research review.",
+      "level": "advanced",
+      "questions": [
+        {
+          "prompt": "What does the cognitive model investigate?",
+          "options": [
+            "Only physiology without any relationship to behavior.",
+            "A fixed personality type.",
+            "The relationship between interpretations, thoughts, emotions and actions."
+          ],
+          "correct": 2,
+          "feedback": [
+            "The model addresses several interrelated processes.",
+            "It is not a classification of people into types.",
+            "The interplay among these processes is central."
+          ]
+        },
+        {
+          "prompt": "What must be considered when assessing effectiveness?",
+          "options": [
+            "Research question, method and comparison group.",
+            "Only the name of the treatment.",
+            "The assumption that everyone responds identically."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Effectiveness studies must be interpreted in light of their design and participants.",
+            "The name of a method does not provide an effect size.",
+            "Results may vary across situations and groups."
+          ]
+        },
+        {
+          "prompt": "What does a positive treatment outcome not prove on its own?",
+          "options": [
+            "That the outcome can be investigated.",
+            "That changes in thoughts were the sole cause of the improvement.",
+            "That the study's method is relevant."
+          ],
+          "correct": 1,
+          "feedback": [
+            "The outcome is precisely something the study can record.",
+            "Effectiveness and mechanisms of action are distinct research questions.",
+            "The method matters for interpretation."
+          ]
+        }
+      ],
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "From clinical observations to a model",
+            "paragraphs": [
+              "Beck's early clinical research described thought content in patients with depression and proposed relationships between self-evaluations, interpretations and emotions. Ellis developed a distinct tradition in which the interpretation and evaluation of events played a central role.",
+              "A cognitive model provides a way of formulating possible mechanisms. It does not imply that difficult emotions always result from faulty thinking or that biological and social factors can be omitted from an academic analysis."
+            ]
+          },
+          {
+            "title": "The difference between model and method",
+            "paragraphs": [
+              "Cognitive behavioral therapy encompasses different treatment methods with cognitive and behavioral elements. A fictional teaching example can illustrate how a situation may be interpreted in several ways without requiring learners to decide which treatment a real person needs.",
+              "A historical observational study of thought content answers different questions from a trial in which participants are allocated to treatment conditions. The latter can investigate differences in outcomes but does not necessarily explain the mechanism underlying any difference."
+            ]
+          },
+          {
+            "title": "What can treatment research demonstrate?",
+            "paragraphs": [
+              "Systematic reviews such as the analysis of CBT for depression by Cuijpers and colleagues synthesize trials conducted under different conditions. Understanding the results requires consideration of the comparison group, variation between studies and risk of bias, among other factors.",
+              "Improvement after treatment does not in itself prove that changes in thoughts preceded changes in emotions. Formulate a research question about the temporal order of these changes and distinguish it from the question of overall treatment effectiveness."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://www.guilford.com/books/Cognitive-Therapy-of-Depression/Beck-Rush-Shaw-Emery/9781572305823/prior-editions",
+          "https://pubmed.ncbi.nlm.nih.gov/36640411/",
+          "https://pubmed.ncbi.nlm.nih.gov/14045261/",
+          "https://doi.org/10.1080/00221309.1958.9710170",
+          "https://www.sciencedirect.com/science/article/pii/0165032781900240"
+        ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "psykoanalyse",
+        "shared": "Both traditions have developed explanatory models and treatment methods that can be investigated academically. Modern cognitive and psychodynamic treatments have their own empirical research programs.",
+        "difference": "Cognitive therapy investigates interpretation, thought content and behavior, among other things. Psychodynamic traditions investigate relational patterns and emotional processing, among other topics. Freud's historical theories are not identical to modern psychodynamic treatment.",
+        "synthesis": "A treatment study can examine outcomes in both approaches, whereas mechanism studies must measure changes in the processes each model proposes. Similar effectiveness does not mean the mechanisms are identical.",
+        "question": "Two treatment groups show comparable improvement. Has the researcher thereby confirmed both the cognitive and psychoanalytic causal models?",
+        "model_answer": "No. The result concerns measured outcomes under the conditions of the study. Testing mechanisms requires separate measurements, temporal ordering and consideration of competing explanations."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "Effectiveness or mechanism?",
+        "stages": [
+          {
+            "evidence": "A fictional controlled trial finds better outcomes in a cognitive treatment group than in the control group.",
+            "prompt": "Which question remains open?",
+            "best": 0,
+            "options": [
+              {
+                "label": "Whether the proposed cognitive mechanism explains the change.",
+                "feedback": "An effect on an outcome does not automatically prove the theoretical mechanism."
+              },
+              {
+                "label": "Whether the study included a control group.",
+                "feedback": "The control condition is already specified in the fictional design."
+              },
+              {
+                "label": "Whether the treatment is identical to all other therapies.",
+                "feedback": "This is not a relevant question arising from the outcome."
+              }
+            ]
+          },
+          {
+            "evidence": "Thought content and mood change at roughly the same time.",
+            "prompt": "How can the mechanism be investigated further?",
+            "best": 1,
+            "options": [
+              {
+                "label": "Assume that thoughts necessarily changed first.",
+                "feedback": "Simultaneous measurements do not establish such a temporal order."
+              },
+              {
+                "label": "Measure both processes repeatedly and consider alternative explanations.",
+                "feedback": "This can illuminate temporal order without proving causation on its own."
+              },
+              {
+                "label": "Declare all effectiveness research unnecessary.",
+                "feedback": "Mechanism and effectiveness research answer different relevant questions."
+              }
+            ]
+          }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "What is the difference between a situation, an interpretation and an observed response?",
+          "What cannot be established about causation or treatment effectiveness from this note?"
+        ]
+      },
+      "transfer_questions": [
+        {
+          "id": "fordypning_kognitiv_terapi_transfer_01",
+          "prompt": "A study finds improvement following a cognitively oriented treatment. What is needed to investigate why the change occurred?",
+          "options": [
+            "Assume that changes in thoughts were necessarily the sole cause.",
+            "Specific process hypotheses and data that can distinguish possible mechanisms.",
+            "Use the positive outcome as proof of every claim made by the model."
+          ],
+          "correct": 1,
+          "feedback": [
+            "This option draws a conclusion not sufficiently supported by the example. Specific process hypotheses and data that can distinguish possible mechanisms.",
+            "Correct. Specific process hypotheses and data that can distinguish possible mechanisms. This applies the principle from the module's learning goal.",
+            "This option draws a conclusion not sufficiently supported by the example. Specific process hypotheses and data that can distinguish possible mechanisms."
+          ],
+          "source_module_id": "fordypning_kognitiv_terapi",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "critical_questions": [
+        {
+          "id": "fordypning_kognitiv_terapi_critical_01",
+          "prompt": "Two treatments produce similar outcomes in a controlled trial, but their theories describe different mechanisms of action. What should be investigated further?",
+          "options": [
+            "Select the mechanism of the treatment developed first.",
+            "Conclude that the two theories must therefore describe exactly the same mechanism.",
+            "Process measures and predictions that can distinguish the mechanisms, with relevant control conditions."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Reconsider the limitation of the investigation. Similar treatment outcomes do not necessarily distinguish competing explanatory mechanisms.",
+            "Reconsider the limitation of the investigation. Similar treatment outcomes do not necessarily distinguish competing explanatory mechanisms.",
+            "Similar treatment outcomes do not necessarily distinguish competing explanatory mechanisms."
+          ],
+          "source_module_id": "fordypning_kognitiv_terapi",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
     }
   ]
 }
