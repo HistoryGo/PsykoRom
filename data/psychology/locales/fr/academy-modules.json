@@ -1741,6 +1741,370 @@
           "editorial_state": "draft_not_independently_reviewed"
         }
       ]
+    },
+    {
+      "id": "fordypning_sorg",
+      "chapter": "traume-krise-resiliens-og-omsorg",
+      "theory": "sorg_dobbelprosessmodell",
+      "title": "Deuil et adaptation au fil du temps",
+      "goal": "Comprendre le modèle du double processus sans considérer le deuil comme une succession obligatoire d’étapes.",
+      "case": "Une personne fictive alterne entre le souvenir d’un ami décédé et les activités de la vie quotidienne. Certains jours, le manque occupe le premier plan ; d’autres jours, ce sont les tâches pratiques.",
+      "questions": [
+        {
+          "prompt": "Quelle perspective correspond au modèle du double processus ?",
+          "options": [
+            "Le deuil doit toujours suivre cinq étapes déterminées.",
+            "L’attention peut alterner entre la perte et la vie quotidienne.",
+            "Les activités pratiques montrent que le deuil est terminé."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Le modèle ne suppose pas une succession fixe d’étapes.",
+            "L’alternance entre l’orientation vers la perte et la restauration est centrale.",
+            "Le fait de mener des activités pratiques ne prouve pas que le manque a disparu."
+          ]
+        },
+        {
+          "prompt": "Que peut-on conclure du fait que la personne rit un jour ?",
+          "options": [
+            "Que la personne n’est pas en deuil.",
+            "Que la personne dissimule certainement son chagrin.",
+            "Qu’une observation unique ne révèle pas l’ensemble de son expérience."
+          ],
+          "correct": 2,
+          "feedback": [
+            "La joie et le chagrin peuvent coexister pendant une même période de vie.",
+            "Une expression extérieure ne permet pas d’établir des sentiments cachés.",
+            "Une observation isolée fournit des informations limitées."
+          ]
+        },
+        {
+          "prompt": "Comment appliquer le modèle dans l’enseignement ?",
+          "options": [
+            "Comme une perspective sur la variabilité, et non comme un calendrier imposé.",
+            "Comme une exigence de réactions identiques chez tous.",
+            "Comme un test déterminant le stade du deuil de la personne."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Le modèle décrit un processus possible, pas une obligation.",
+            "Les réactions au deuil varient.",
+            "Le modèle ne constitue pas un tel test diagnostique."
+          ]
+        }
+      ],
+      "level": "advanced",
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "Le deuil comme changement, et non comme calendrier fixe",
+            "paragraphs": [
+              "Le deuil peut comprendre le manque, les souvenirs, des changements pratiques et des réactions émotionnelles variables. Les modèles historiques par étapes ont influencé la manière de parler du deuil, mais ne doivent pas être compris comme une succession obligatoire pour toutes les personnes endeuillées.",
+              "Les travaux de Kübler-Ross s’appuyaient sur des entretiens portant sur la mort et la perte. Le fait que certaines réactions se retrouvent dans de nombreux récits ne démontre pas que toutes les personnes traversent les mêmes étapes de la même manière."
+            ]
+          },
+          {
+            "title": "Les deux orientations du modèle du double processus",
+            "paragraphs": [
+              "Stroebe et Schut décrivent une orientation vers la perte, dans laquelle l’attention peut notamment se porter sur les souvenirs et le manque, et une orientation vers la restauration, centrée sur les changements de rôles et les tâches quotidiennes.",
+              "Le modèle admet que l’attention puisse alterner entre ces orientations. Une personne fictive peut se consacrer aux souvenirs un jour et aux activités pratiques un autre. Il ne s’agit pas nécessairement d’un passage d’un stade antérieur du deuil à un stade ultérieur."
+            ]
+          },
+          {
+            "title": "Comment étudier le modèle ?",
+            "paragraphs": [
+              "Un chercheur peut suivre des participants au fil du temps et examiner les changements de leur attention, de leurs activités et de leurs expériences rapportées. L’interprétation doit également tenir compte de la relation, des circonstances de la perte et du contexte culturel.",
+              "Le modèle est un cadre théorique, et non une règle déterminant comment une personne devrait vivre son deuil. Dans un exemple pédagogique, nous pouvons discuter d’autres explications sans hiérarchiser le deuil, poser un diagnostic ni prescrire un traitement individuel."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://www.ekrfoundation.org/5-stages-of-grief/on-death-and-dying/",
+          "https://pubmed.ncbi.nlm.nih.gov/10848151/",
+          "https://pubmed.ncbi.nlm.nih.gov/21058610/"
+        ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "resiliens",
+        "shared": "Les deux perspectives étudient la manière dont les personnes font face à des épreuves importantes au fil du temps. Toutes deux exigent de la prudence lorsqu’on généralise une trajectoire à l’ensemble des personnes.",
+        "difference": "Le modèle du double processus décrit l’alternance entre activités orientées vers la perte et activités orientées vers la restauration. La recherche sur la résilience examine l’adaptation en fonction de risques, de périodes et de facteurs de protection définis.",
+        "synthesis": "Les chercheurs peuvent étudier les liens entre ressources pratiques, soutien social et possibilités d’activités diverses après une perte. Un bon fonctionnement dans un domaine n’exclut pas le manque ou des difficultés dans un autre.",
+        "question": "Une personne fictive reprend le travail tout en ressentant un manque intense. Ces observations sont-elles incompatibles avec les modèles ?",
+        "model_answer": "Non. Le modèle du double processus admet l’alternance des orientations vers la perte et la restauration, tandis que la recherche sur la résilience distingue différents domaines d’adaptation. Une observation unique ne fournit pas une évaluation complète."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "Deux aspects de la vie quotidienne",
+        "stages": [
+          {
+            "evidence": "Un journal fictif décrit une alternance entre les souvenirs et les tâches pratiques après une perte.",
+            "prompt": "Comment analyser ce document ?",
+            "best": 0,
+            "options": [
+              {
+                "label": "Étudier les orientations vers la perte et vers la restauration.",
+                "feedback": "Cela applique le modèle du double processus sans imposer un calendrier du deuil."
+              },
+              {
+                "label": "Classer chaque journée dans une étape obligatoire.",
+                "feedback": "Le modèle ne décrit pas une succession imposée."
+              },
+              {
+                "label": "Utiliser le travail comme indicateur d’absence de deuil.",
+                "feedback": "Le fonctionnement quotidien et le manque peuvent coexister."
+              }
+            ]
+          },
+          {
+            "evidence": "Un autre participant fictif présente un profil d’activités différent, mais décrit aussi le manque.",
+            "prompt": "Que devrait faire l’étudiant ?",
+            "best": 1,
+            "options": [
+              {
+                "label": "Conclure que la personne vit mal son deuil.",
+                "feedback": "Il n’existe pas de trajectoire universelle que tous doivent suivre."
+              },
+              {
+                "label": "Examiner la relation, la situation et la variabilité sans établir de classement.",
+                "feedback": "Cela respecte les limites du modèle et la diversité des conditions."
+              },
+              {
+                "label": "Attribuer le même diagnostic aux deux personnes.",
+                "feedback": "Les notes du journal ne permettent pas une classification clinique."
+              }
+            ]
+          }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "Quels aspects distincts de la vie quotidienne est-ce que je décris sans les hiérarchiser ?",
+          "Quelles conditions pratiques et relationnelles peuvent contribuer à cette variabilité ?"
+        ]
+      },
+      "transfer_questions": [
+        {
+          "id": "fordypning_sorg_transfer_01",
+          "prompt": "Dans un récit fictif, une personne endeuillée alterne entre le souvenir du défunt et des tâches pratiques. Quelle interprétation convient ?",
+          "options": [
+            "Les tâches pratiques montrent que le deuil est terminé.",
+            "L’alternance entre orientation vers la perte et restauration peut faire partie de l’adaptation.",
+            "L’adaptation doit suivre une succession universelle et fixe d’étapes."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Cette réponse tire une conclusion insuffisamment étayée par l’exemple. L’alternance entre orientation vers la perte et restauration peut faire partie de l’adaptation.",
+            "Exact. L’alternance entre orientation vers la perte et restauration peut faire partie de l’adaptation. Cela applique le principe de l’objectif pédagogique.",
+            "Cette réponse tire une conclusion insuffisamment étayée par l’exemple. L’alternance entre orientation vers la perte et restauration peut faire partie de l’adaptation."
+          ],
+          "source_module_id": "fordypning_sorg",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "critical_questions": [
+        {
+          "id": "fordypning_sorg_critical_01",
+          "prompt": "Une étude mesure le deuil à un seul moment et décrit tous les participants comme suivant une même succession d’étapes. Quelle objection est la plus pertinente ?",
+          "options": [
+            "Un échantillon plus important mesuré au même moment suffirait à documenter les trajectoires individuelles.",
+            "Une succession temporelle fixe est nécessaire pour comparer scientifiquement les participants.",
+            "Une mesure unique ne peut pas retracer l’alternance ni l’évolution ; des observations répétées sont nécessaires."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Réexaminez la limite de l’étude. Le modèle du double processus laisse place à une variabilité dans le temps qu’une étude transversale ne peut montrer.",
+            "Réexaminez la limite de l’étude. Le modèle du double processus laisse place à une variabilité dans le temps qu’une étude transversale ne peut montrer.",
+            "Le modèle du double processus laisse place à une variabilité dans le temps qu’une étude transversale ne peut montrer."
+          ],
+          "source_module_id": "fordypning_sorg",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
+    },
+    {
+      "id": "fordypning_allianse",
+      "chapter": "psykisk-helse-institusjoner-og-behandling",
+      "theory": "terapeutisk_allianse_og_terapirom",
+      "title": "Alliance thérapeutique et collaboration",
+      "goal": "Distinguer les relations, les objectifs et les tâches des affirmations concernant l’efficacité démontrée d’un traitement.",
+      "case": "Dans des données de recherche fictives, les patients décrivent leur collaboration avec le thérapeute et les changements intervenus au cours du traitement.",
+      "questions": [
+        {
+          "prompt": "Quels aspects sont centraux dans le concept d’alliance ?",
+          "options": [
+            "Uniquement l’aménagement de la pièce.",
+            "Uniquement le nombre d’entretiens.",
+            "La collaboration autour des objectifs, des tâches et du lien relationnel."
+          ],
+          "correct": 2,
+          "feedback": [
+            "La pièce ne décrit pas à elle seule l’alliance.",
+            "Le nombre de contacts ne renseigne pas sur la manière dont la collaboration est vécue.",
+            "Les objectifs, les tâches et le lien relationnel font partie du modèle de Bordin."
+          ]
+        },
+        {
+          "prompt": "Que ne démontre pas une association entre l’alliance et les résultats ?",
+          "options": [
+            "Que l’alliance a causé à elle seule le changement.",
+            "Que les chercheurs peuvent décrire une covariation.",
+            "Que cette association peut être étudiée davantage."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Une covariation ne suffit pas à établir une causalité.",
+            "La covariation peut être décrite dans les données.",
+            "Il est possible d’étudier d’autres explications."
+          ]
+        },
+        {
+          "prompt": "De quoi avons-nous besoin pour comprendre l’expérience d’un patient particulier ?",
+          "options": [
+            "Uniquement d’une photographie de la salle de consultation.",
+            "D’informations pertinentes sur la collaboration et le vécu du patient lui-même.",
+            "De la supposition que tous les patients vivent la même expérience."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Une photographie de la pièce ne donne pas accès au vécu relationnel.",
+            "Le point de vue du patient est pertinent pour comprendre cette collaboration particulière.",
+            "Les expériences varient et ne doivent pas être supposées identiques."
+          ]
+        }
+      ],
+      "level": "advanced",
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "La collaboration dans une relation professionnelle",
+            "paragraphs": [
+              "L’alliance thérapeutique décrit la qualité de la collaboration dans le cadre du traitement. L’importance accordée par Rogers à l’empathie et à l’acceptation et la description de l’alliance de travail par Bordin représentent des perspectives apparentées, mais leurs concepts ne doivent pas être assimilés.",
+              "Bordin distingue l’accord sur les objectifs, l’accord sur les tâches et le lien relationnel. Un entretien agréable n’est donc pas nécessairement synonyme d’une collaboration efficace autour des objectifs du traitement."
+            ]
+          },
+          {
+            "title": "Différentes perspectives sur l’alliance",
+            "paragraphs": [
+              "Le patient, le thérapeute et un observateur indépendant peuvent décrire différemment un entretien. La recherche sur l’alliance doit donc préciser qui l’évalue, à quel moment et quels aspects de la collaboration l’instrument cherche à mesurer.",
+              "Dans un cas fictif, les deux parties peuvent s’accorder sur un objectif tout en étant en désaccord sur les modalités de travail. Cela montre pourquoi les objectifs et les tâches sont analytiquement distincts et pourquoi l’observation de la pièce ne permet pas d’établir la manière dont la collaboration est vécue."
+            ]
+          },
+          {
+            "title": "Une association n’est pas une explication causale établie",
+            "paragraphs": [
+              "La synthèse des recherches de Flückiger et de ses collègues a étudié l’association entre l’alliance et les résultats du traitement. Une covariation positive est compatible avec l’hypothèse que la collaboration joue un rôle, mais aussi avec l’hypothèse qu’une amélioration précoce influence les évaluations ultérieures de l’alliance.",
+              "Une tâche scientifique consiste à proposer des mesures à plusieurs moments et à discuter d’autres explications. Le texte pédagogique ne doit pas servir à juger un thérapeute ou un patient réel à partir d’une observation brève, ni à choisir un traitement personnel."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://pubmed.ncbi.nlm.nih.gov/13416422/",
+          "https://doi.org/10.1037/h0085885",
+          "https://pubmed.ncbi.nlm.nih.gov/29792475/"
+        ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "kognitiv_terapi",
+        "shared": "Les deux perspectives sont pertinentes pour la recherche en psychothérapie et peuvent être étudiées à travers le vécu des patients, la collaboration et les résultats du traitement.",
+        "difference": "La thérapie cognitive décrit des modèles et des méthodes thérapeutiques précis. L’alliance thérapeutique décrit la collaboration autour des objectifs, des tâches et de la relation, y compris dans différentes orientations thérapeutiques.",
+        "synthesis": "Une étude peut examiner si la collaboration autour des tâches est liée à la participation à un programme thérapeutique précis. C’est une hypothèse d’interaction, et non la preuve que l’alliance ou la méthode explique à elle seule le résultat.",
+        "question": "Le score d’alliance et les résultats du traitement s’améliorent simultanément. Comment le chercheur peut-il examiner les directions causales possibles ?",
+        "model_answer": "Mesurez plusieurs fois l’alliance et les résultats, examinez si le changement de l’un précède celui de l’autre et tenez compte d’une amélioration précoce ainsi que d’autres explications. L’ordre temporel seul ne suffit pas non plus à prouver une causalité."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "Collaborer autour du traitement",
+        "stages": [
+          {
+            "evidence": "Dans des données fictives, les patients et les thérapeutes s’accordent sur les objectifs, mais pas sur les tâches.",
+            "prompt": "Que faut-il mesurer ?",
+            "best": 2,
+            "options": [
+              {
+                "label": "Uniquement le caractère agréable de l’entretien.",
+                "feedback": "Le lien, les objectifs et les tâches sont des dimensions distinctes de l’alliance."
+              },
+              {
+                "label": "Uniquement l’évaluation du thérapeute.",
+                "feedback": "Le point de vue du patient peut apporter d’autres informations pertinentes."
+              },
+              {
+                "label": "Les objectifs, les tâches et le lien relationnel selon plusieurs perspectives.",
+                "feedback": "Cela fournit une base différenciée pour étudier la collaboration."
+              }
+            ]
+          },
+          {
+            "evidence": "Le score d’alliance augmente après une amélioration précoce observée dans l’étude.",
+            "prompt": "Que ne peut-on pas établir ?",
+            "best": 0,
+            "options": [
+              {
+                "label": "Que l’alliance a causé à elle seule l’amélioration.",
+                "feedback": "Une amélioration précoce peut influencer l’alliance ; le mécanisme exige des études spécifiques."
+              },
+              {
+                "label": "Que les mesures ont été effectuées dans un ordre donné.",
+                "feedback": "L’ordre temporel est indiqué, mais il ne constitue pas une preuve de causalité."
+              },
+              {
+                "label": "Que les participants ont rapporté des changements.",
+                "feedback": "Cela figure dans les données fictives."
+              }
+            ]
+          }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "Comment distinguer l’accord sur les objectifs, les tâches et le lien relationnel ?",
+          "Quelles informations manquent si je ne connais que l’évaluation de la collaboration par une seule partie ?"
+        ]
+      },
+      "transfer_questions": [
+        {
+          "id": "fordypning_allianse_transfer_01",
+          "prompt": "Une étude trouve qu’une bonne collaboration autour des objectifs et des tâches est associée à une amélioration ultérieure. Quelle conclusion est défendable ?",
+          "options": [
+            "Il est donc démontré que la collaboration est le seul facteur efficace.",
+            "L’amélioration montre que tous les participants ont vécu une relation de même qualité.",
+            "L’association est pertinente, mais ne détermine pas à elle seule le sens de la causalité."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Cette réponse tire une conclusion insuffisamment étayée par l’exemple. L’association est pertinente, mais ne détermine pas à elle seule le sens de la causalité.",
+            "Cette réponse tire une conclusion insuffisamment étayée par l’exemple. L’association est pertinente, mais ne détermine pas à elle seule le sens de la causalité.",
+            "Exact. L’association est pertinente, mais ne détermine pas à elle seule le sens de la causalité. Cela applique le principe de l’objectif pédagogique."
+          ],
+          "source_module_id": "fordypning_allianse",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "critical_questions": [
+        {
+          "id": "fordypning_allianse_critical_01",
+          "prompt": "Les patients qui vivent une bonne collaboration rapportent également une amélioration précoce. Quelle analyse met à l’épreuve l’affirmation selon laquelle l’alliance a causé à elle seule l’amélioration ?",
+          "options": [
+            "Examiner si une amélioration précoce peut influencer l’alliance et contrôler les facteurs explicatifs communs pertinents.",
+            "Mesurer l’alliance à la fin du traitement et considérer l’ordre temporel comme établi.",
+            "Ne retenir que les patients qui se sont améliorés et comparer leurs scores d’alliance."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Une causalité inverse et des causes communes peuvent toutes deux expliquer cette association.",
+            "Réexaminez la limite de l’étude. Une causalité inverse et des causes communes peuvent toutes deux expliquer cette association.",
+            "Réexaminez la limite de l’étude. Une causalité inverse et des causes communes peuvent toutes deux expliquer cette association."
+          ],
+          "source_module_id": "fordypning_allianse",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
     }
   ]
 }
