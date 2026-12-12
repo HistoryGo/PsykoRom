@@ -1874,3 +1874,37 @@ test("English internal certificate requires current canonical passes in every su
   assert.equal(await page.locator("[data-program-certificate]").count(),0);
  }finally{await browser.close();}
 });
+
+test("English scheduled review uses Norwegian canonical identity and shares the next due date",async()=>{
+ const browser=await chromium.launch({headless:true});
+ try{
+  const page=await browser.newPage(),original=require("../data/psychology/psykoakademiet.json").modules.find(m=>m.id==="metode"),translated=require("../data/psychology/locales/en/academy-modules.json").modules.find(m=>m.id==="metode");
+  await page.goto(origin+"/");
+  await page.evaluate(m=>localStorage.setItem(window.PsychologyRoom.storageKeys.sessions,JSON.stringify([{id:"synthetic",type:"academy_lesson",source_id:m.id,title:m.title,reflection:"",insight_points:0,created_at:new Date(Date.now()-2*86400000).toISOString()}])),original);
+  await page.locator("#psyko-language-select").selectOption("en");
+  await page.locator('[data-psych-nav="academy"]').click();
+  await page.locator('[data-academy-locale="en"] [data-spaced-module="metode"]').click();
+  await page.locator('[data-academy-locale="en"] [data-spaced-save]').waitFor();
+  assert.equal(await page.locator("#tutor-content legend").innerText(),translated.transfer_questions[0].prompt);
+  const save=page.locator("[data-spaced-save]");
+  assert.ok(await save.isDisabled());
+  const q=translated.transfer_questions[0];
+  await page.locator('input[name="tutor_answer"][value="'+((q.correct+1)%q.options.length)+'"]').check();
+  assert.ok(await save.isDisabled());
+  await page.locator('input[name="tutor_answer"][value="'+q.correct+'"]').check();
+  await save.click();
+  assert.match(await page.locator("[data-spaced-result]").innerText(),/Review stage saved/);
+  const rows=await page.evaluate(()=>JSON.parse(localStorage.getItem(window.PsychologyRoom.storageKeys.sessions)));
+  const review=rows.filter(e=>e.type==="academy_spaced_review");
+  assert.equal(review.length,1);
+  const canonical=original.transfer_questions[0];
+  assert.equal(review[0].review_signature,JSON.stringify([canonical.id,canonical.prompt,canonical.options,canonical.correct]));
+  assert.equal(await page.evaluate(()=>window.PsychologyRoom.getAcademySpacedReview().find(p=>p.id==="metode").stage),1);
+  await page.locator('[data-psych-back="academy"]').click();
+  await page.locator('[data-academy-locale="en"] [data-spaced-review]').waitFor();
+  assert.equal(await page.locator('[data-spaced-module="metode"]').count(),0);
+  await page.locator("#psyko-language-select").selectOption("nb");
+  assert.equal(await page.locator('[data-spaced-module="metode"]').count(),0);
+  assert.equal(await page.evaluate(()=>window.PsychologyRoom.getAcademySpacedReview().find(p=>p.id==="metode").stage),1);
+ }finally{await browser.close();}
+});
