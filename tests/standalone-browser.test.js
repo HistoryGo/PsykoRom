@@ -655,6 +655,29 @@ for(const [name,engine,options] of [
    assert.match(await page.locator('[data-spaced-progress]').innerText(),/^1 av 5/);
    await page.locator('[data-spaced-upcoming] summary').click();
    assert.equal(await page.locator('[data-spaced-upcoming-id="metode"]').count(),1);
+   const firstStageSessions=await page.evaluate(()=>localStorage.getItem(window.PsychologyRoom.storageKeys.sessions));
+   await page.evaluate(()=>{
+     const key=window.PsychologyRoom.storageKeys.sessions,rows=JSON.parse(localStorage.getItem(key));
+     rows.find(e=>e.type==='academy_lesson'&&e.source_id==='metode').created_at=new Date(Date.now()-6*86400000).toISOString();
+     rows.find(e=>e.type==='academy_spaced_review'&&e.source_id==='metode').created_at=new Date(Date.now()-4*86400000).toISOString();
+     localStorage.setItem(key,JSON.stringify(rows));
+   });
+   await page.reload();
+   await page.locator('[data-psych-nav="academy"]').click();
+   await page.locator('[data-spaced-module="metode"]').click();
+   const secondQuestion=require('../data/psychology/psykoakademiet.json').modules.find(m=>m.id==='metode').questions[0];
+   assert.match(await page.locator('[data-spaced-stage]').innerText(),/trinn 2\/5/);
+   assert.equal(await page.locator('#tutor-content fieldset legend').innerText(),secondQuestion.prompt);
+   assert.notEqual(secondQuestion.prompt,spacedQuestion.prompt);
+   await page.locator('input[name="tutor_answer"][value="'+((secondQuestion.correct+1)%3)+'"]').check();
+   assert.ok(await page.locator('[data-spaced-save]').isDisabled());
+   await page.locator('input[name="tutor_answer"][value="'+secondQuestion.correct+'"]').check();
+   await page.locator('[data-spaced-save]').click();
+   assert.match(await page.locator('[data-spaced-result]').innerText(),/lagret/);
+   assert.equal(await page.evaluate(()=>window.PsychologyRoom.getAcademySpacedReview().find(p=>p.id==='metode').stage),2);
+   await page.evaluate(before=>localStorage.setItem(window.PsychologyRoom.storageKeys.sessions,before),firstStageSessions);
+   await page.reload();
+   await page.locator('[data-psych-nav="academy"]').click();
    const allReviewModules=require('../data/psychology/psykoakademiet.json').modules.slice(1,8);
    await page.evaluate(modules=>{
      const key=window.PsychologyRoom.storageKeys.sessions,rows=JSON.parse(localStorage.getItem(key));
