@@ -1800,3 +1800,37 @@ for(const [name,engine,options] of [
   }finally{await browser.close();}
  });
 }
+
+test("English internal certificate requires current canonical passes in every subject",async()=>{
+ const browser=await chromium.launch({headless:true});
+ try{
+  const page=await browser.newPage(),original=require("../data/psychology/psykoakademiet.json");
+  await page.goto(origin+"/");
+  await page.locator("#psyko-language-select").selectOption("en");
+  await page.locator('[data-psych-nav="academy"]').click();
+  await page.locator('[data-academy-locale="en"] [data-program-competency]').waitFor();
+  assert.equal(await page.locator("[data-program-certificate]").count(),0);
+  const records=original.modules.map(m=>({id:"academy_"+m.id,type:"academy_lesson",source_id:m.id,title:m.title,reflection:"",insight_points:0,created_at:"2026-01-01T00:00:00Z"}));
+  for(const exam of original.chapter_exams){records.push({id:"test_"+exam.id,type:"academy_exam_pass",source_id:exam.id,title:"Synthetic exam pass",reflection:"",insight_points:0,score:exam.questions.length,total:exam.questions.length,exam_signature:JSON.stringify(exam.questions.map(q=>[q.prompt,q.options,q.correct,q.module_id])),created_at:"2026-01-01T00:00:00Z"});}
+  const save=async rows=>page.evaluate(rows=>localStorage.setItem(window.PsychologyRoom.storageKeys.sessions,JSON.stringify(rows)),rows);
+  await save(records.slice(0,-1));
+  await page.locator('[data-psych-nav="academy"]').click();
+  await page.locator('[data-academy-locale="en"] [data-program-competency]').waitFor();
+  assert.match(await page.locator("[data-program-status]").innerText(),/5 of 6/);
+  assert.equal(await page.locator("[data-program-certificate]").count(),0);
+  await save(records);
+  await page.locator('[data-psych-nav="academy"]').click();
+  await page.locator('[data-academy-locale="en"] [data-program-certificate]').waitFor();
+  await page.locator("[data-program-certificate] summary").click();
+  assert.equal(await page.locator("[data-program-certificate] li").count(),6);
+  assert.match(await page.locator("[data-program-certificate]").innerText(),/not a degree/);
+  await page.locator("#psyko-language-select").selectOption("nb");
+  assert.equal(await page.locator("[data-program-certificate]").count(),1);
+  assert.equal(await page.evaluate(()=>window.PsychologyRoom.getAcademyProgramCompetency().eligible),true);
+  records[records.length-1].exam_signature="outdated";
+  await save(records);
+  await page.locator("#psyko-language-select").selectOption("en");
+  await page.locator('[data-academy-locale="en"] [data-program-competency]').waitFor();
+  assert.equal(await page.locator("[data-program-certificate]").count(),0);
+ }finally{await browser.close();}
+});
