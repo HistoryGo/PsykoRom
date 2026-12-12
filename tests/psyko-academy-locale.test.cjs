@@ -23,7 +23,7 @@ test("English academy modules preserve complete current source structure and ass
  const catalog=read("locales/en/academy-catalog.json");
  assert.equal(data.locale,"en");
  assert.equal(data.editorial_state,"draft_not_independently_reviewed");
- assert.ok(data.modules.length>=6&&data.modules.length<=source.length);
+ assert.equal(data.modules.length,source.length);
  assert.equal(new Set(data.modules.map(m=>m.id)).size,data.modules.length);
  for(const original of source.slice(0,6))assert.ok(data.modules.some(m=>m.id===original.id),original.id);
  for(const m of data.modules){
@@ -34,4 +34,47 @@ test("English academy modules preserve complete current source structure and ass
   assert.equal(m.title,listing.title);
   assert.equal(m.goal,listing.goal);
  }
+});
+
+const api=require("../js/psykoTheoryLocale.js");
+test("runtime integrates all English academy modules in canonical order without mutation",()=>{
+ const data=read("locales/en/academy-modules.json"),before=JSON.stringify(source);
+ const reversed={...data,modules:[...data.modules].reverse()};
+ const bundle=api.combineAcademy("en",source,reversed);
+ assert.equal(bundle.byId.size,35);
+ assert.deepEqual(bundle.modules.map(m=>m.id),source.map(m=>m.id));
+ assert.equal(bundle.byId.get("metode").title,"Psychology as a science");
+ assert.equal(JSON.stringify(source),before);
+});
+test("runtime rejects incomplete, unsafe, changed and untranslated academy records",()=>{
+ const data=read("locales/en/academy-modules.json");
+ assert.throws(()=>api.combineAcademy("en",source,{...data,modules:data.modules.slice(1)}));
+ assert.throws(()=>api.combineAcademy("fr",source,data));
+ assert.throws(()=>api.combineAcademy("en",source,{...data,editorial_state:"approved"}));
+ const clone=()=>JSON.parse(JSON.stringify(data));
+ let x=clone();x.modules[0].questions[0].correct=(x.modules[0].questions[0].correct+1)%3;
+ assert.throws(()=>api.combineAcademy("en",source,x));
+ x=clone();x.modules[0].lesson.source_urls[0]="https://example.test/";
+ assert.throws(()=>api.combineAcademy("en",source,x));
+ x=clone();x.modules[0].title=source.find(m=>m.id===x.modules[0].id).title;
+ assert.throws(()=>api.combineAcademy("en",source,x));
+ x=clone();x.modules[0].goal="";
+ assert.throws(()=>api.combineAcademy("en",source,x));
+ x=clone();x.modules[1]=x.modules[0];
+ assert.throws(()=>api.combineAcademy("en",source,x));
+ assert.deepEqual(api.academyPaths("../en"),[]);
+ assert.deepEqual(api.academyPaths("nb"),[]);
+});
+test("academy locale loading is local, cached, and retryable",async()=>{
+ const data=read("locales/en/academy-modules.json"),seen=[];
+ const root="https://example.test/Psyko/";
+ await assert.rejects(api.loadAcademy("en",source,async()=>({ok:false,status:404}),root));
+ const fetcher=async url=>{seen.push(url);return {ok:true,json:async()=>data};};
+ const first=await api.loadAcademy("en",source,fetcher,root);
+ const second=await api.loadAcademy("en",source,fetcher,root);
+ assert.equal(first,second);
+ assert.equal(first.byId.size,35);
+ assert.deepEqual(seen,[root+"data/psychology/locales/en/academy-modules.json"]);
+ assert.equal(await api.loadAcademy("fr",source,fetcher,root),null);
+ assert.equal(seen.length,1);
 });
