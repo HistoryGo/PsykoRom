@@ -1010,6 +1010,372 @@
           "editorial_state": "draft_not_independently_reviewed"
         }
       ]
+    },
+    {
+      "id": "fordypning_atferd",
+      "chapter": "fagtradisjoner-teori-og-sinnet",
+      "theory": "behaviorisme",
+      "title": "Comportement, apprentissage et conséquences",
+      "goal": "Distinguer le renforcement de la punition et évaluer la portée d’une expérience d’apprentissage.",
+      "case": "Dans une expérience d’apprentissage fictive, une action devient plus fréquente lorsqu’elle entraîne l’arrêt d’un son désagréable. Les chercheurs enregistrent la fréquence de cette action.",
+      "phenomenon": "unngaelsesforsterkning",
+      "questions": [
+        {
+          "prompt": "Quel concept décrit l’augmentation de la fréquence de l’action lorsque le son disparaît ?",
+          "options": [
+            "Renforcement négatif.",
+            "Punition, puisque le son est désagréable.",
+            "Extinction, puisque tout apprentissage cesse."
+          ],
+          "correct": 0,
+          "feedback": [
+            "La suppression d’un stimulus désagréable après une action, lorsque celle-ci devient plus fréquente, constitue un renforcement négatif.",
+            "La punition désigne une conséquence qui réduit la fréquence d’une action. Ici, elle augmente.",
+            "L’action devient plus fréquente ; l’expérience ne montre pas d’extinction."
+          ]
+        },
+        {
+          "prompt": "Qu’est-ce que l’expérience ne peut pas expliquer à elle seule ?",
+          "options": [
+            "Si l’action a été enregistrée.",
+            "L’ensemble de l’expérience subjective et de la situation sociale du participant.",
+            "Si l’action devient plus fréquente dans l’expérience."
+          ],
+          "correct": 1,
+          "feedback": [
+            "L’enregistrement fait partie du protocole.",
+            "L’observation du comportement ne couvre pas à elle seule tous les autres niveaux d’explication.",
+            "La variation de fréquence peut être mesurée directement dans ce dispositif."
+          ]
+        },
+        {
+          "prompt": "Quelle conclusion serait scientifiquement prudente ?",
+          "options": [
+            "Une même conséquence agit toujours de la même façon sur tous.",
+            "Toute la motivation humaine a été expliquée.",
+            "Le comportement a changé dans les conditions observées."
+          ],
+          "correct": 2,
+          "feedback": [
+            "La généralisation à de nouvelles situations doit être étudiée.",
+            "L’expérience examine une relation délimitée.",
+            "La conclusion reste limitée à ce que l’expérience a effectivement étudié."
+          ]
+        }
+      ],
+      "level": "advanced",
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "Le comportement comme objet de recherche",
+            "paragraphs": [
+              "Le béhaviorisme a orienté l’attention vers les actions susceptibles d’être observées et mesurées systématiquement. Le programme méthodologique de Watson et l’analyse opérante de Skinner sont apparentés sans être identiques. L’apprentissage opérant étudie notamment la relation entre les conséquences et les variations de la probabilité d’une action.",
+              "Une conséquence est désignée selon sa fonction dans une situation donnée. Ce n’est donc pas l’intention du chercheur, mais le changement observé dans l’action qui détermine si une conséquence fonctionne comme renforcement ou comme punition."
+            ]
+          },
+          {
+            "title": "Le renforcement n’est pas synonyme de récompense",
+            "paragraphs": [
+              "Le renforcement positif consiste à ajouter quelque chose après une action dont la fréquence augmente. Dans le renforcement négatif, quelque chose est retiré ou cesse, et l’action devient plus fréquente. La punition désigne au contraire des conséquences qui réduisent la fréquence de l’action.",
+              "Dans l’expérience fictive du module, un son cesse après une action donnée. Si l’action devient plus fréquente dans ces conditions, le renforcement négatif est une description pertinente. Le caractère désagréable du son ne fait pas de cette conséquence une punition."
+            ]
+          },
+          {
+            "title": "De l’observation à l’explication",
+            "paragraphs": [
+              "Une étude peut enregistrer la fréquence du comportement avant et après une modification des conditions. Il est utile de maintenir les autres facteurs aussi constants que possible et d’examiner si le changement se reproduit lorsque les conditions de conséquence varient.",
+              "Un changement comportemental mesuré ne révèle pas nécessairement comment la personne vit la situation. Distinguez ce qu’étudie l’expérience des questions relatives au vécu, aux attentes, aux facteurs corporels et au contexte social, qui exigent d’autres données."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://doi.org/10.1037/h0074428",
+          "https://psychology.fas.harvard.edu/people/b-f-skinner",
+          "https://www.bfskinner.org/publications/books/"
+        ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "sosial_laring",
+        "shared": "Les deux perspectives étudient comment les actions peuvent changer par l’apprentissage et sous l’effet des conditions environnementales.",
+        "difference": "L’apprentissage opérant étudie comment les conséquences de ses propres actions influencent leur fréquence ultérieure. L’apprentissage social examine aussi comment l’observation d’autrui peut influencer ce qu’une personne apprend ou réalise.",
+        "synthesis": "Un élève fictif peut d’abord observer une solution, puis la répéter parce qu’elle fonctionne. L’observation et les conséquences peuvent alors contribuer à différents stades sans qu’il faille exclure l’une des explications.",
+        "question": "Comment distinguer l’apprentissage par observation de l’effet des conséquences de ses propres actions dans une expérience pédagogique ?",
+        "model_answer": "Donnez à certains participants un modèle à observer et pas aux autres, puis faites varier indépendamment les conséquences de leurs propres actions. Enregistrez séparément la première réalisation et les changements ultérieurs."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "L’expérience d’apprentissage",
+        "stages": [
+          {
+            "evidence": "Dans une simulation, une distraction visuelle disparaît après une pression sur un bouton ; les pressions deviennent plus fréquentes.",
+            "prompt": "Quel concept correspond à ce résultat ?",
+            "best": 1,
+            "options": [
+              {
+                "label": "Punition.",
+                "feedback": "La punition implique une diminution de la fréquence de l’action."
+              },
+              {
+                "label": "Renforcement négatif.",
+                "feedback": "Un stimulus disparaît après l’action et celle-ci devient plus fréquente."
+              },
+              {
+                "label": "Renforcement positif.",
+                "feedback": "Ici, un stimulus est retiré plutôt qu’ajouté."
+              }
+            ]
+          },
+          {
+            "evidence": "Un nouveau groupe appuie moins souvent dans les mêmes conditions de conséquence.",
+            "prompt": "Que devrait examiner le chercheur ?",
+            "best": 2,
+            "options": [
+              {
+                "label": "Rejeter tous les principes de l’apprentissage.",
+                "feedback": "La fonction d’une conséquence peut varier selon les conditions."
+              },
+              {
+                "label": "Attribuer une étiquette de personnalité aux participants.",
+                "feedback": "La fréquence d’une action ne décrit pas à elle seule la personnalité."
+              },
+              {
+                "label": "Examiner la fréquence initiale, la compréhension de la tâche et la fonction de la conséquence.",
+                "feedback": "Cela rend les explications alternatives concrètes et vérifiables."
+              }
+            ]
+          }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "Quels événements observables ont précédé et suivi une action ?",
+          "La fréquence de l’action a-t-elle réellement changé, ou est-ce une supposition ?"
+        ]
+      },
+      "transfer_questions": [
+        {
+          "id": "fordypning_atferd_transfer_01",
+          "prompt": "Une machine émet un son désagréable qui cesse lorsqu’on appuie sur un bouton. Les pressions deviennent plus fréquentes. Quel concept convient ?",
+          "options": [
+            "Renforcement négatif.",
+            "Punition positive.",
+            "Extinction des pressions sur le bouton."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Exact. Renforcement négatif. Cela applique le principe de l’objectif pédagogique.",
+            "Cette réponse tire une conclusion insuffisamment étayée par l’exemple. Le concept pertinent est le renforcement négatif.",
+            "Cette réponse tire une conclusion insuffisamment étayée par l’exemple. Le concept pertinent est le renforcement négatif."
+          ],
+          "source_module_id": "fordypning_atferd",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "critical_questions": [
+        {
+          "id": "fordypning_atferd_critical_01",
+          "prompt": "Une action devient plus fréquente après l’arrêt d’un son désagréable, mais le chercheur a simultanément introduit une récompense sous forme de points. Que faut-il étudier ?",
+          "options": [
+            "Classer le changement comme renforcement négatif sans distinguer les conditions.",
+            "Faire varier séparément l’arrêt du son et les points pour distinguer leurs éventuels effets renforçants.",
+            "Classer l’augmentation comme punition parce que le son était désagréable."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Réexaminez la limite de l’étude. La modification simultanée de deux conséquences rend difficile l’identification de celle qui a influencé l’action.",
+            "La modification simultanée de deux conséquences rend difficile l’identification de celle qui a influencé l’action.",
+            "Réexaminez la limite de l’étude. La modification simultanée de deux conséquences rend difficile l’identification de celle qui a influencé l’action."
+          ],
+          "source_module_id": "fordypning_atferd",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
+    },
+    {
+      "id": "fordypning_arbeidsminne",
+      "chapter": "kognisjon-folelser-og-atferd",
+      "theory": "arbeidsminne_flerkomponent",
+      "title": "Mémoire de travail et tâches simultanées",
+      "goal": "Comprendre le modèle de la mémoire de travail et distinguer les profils de performance des explications causales.",
+      "case": "Deux groupes fictifs réalisent la même tâche linguistique. L’un doit simultanément mémoriser une série de chiffres. Les chercheurs comparent leurs performances.",
+      "phenomenon": "arbeidsminne",
+      "questions": [
+        {
+          "prompt": "Quelle hypothèse le dispositif permet-il d’étudier ?",
+          "options": [
+            "Si les participants ont un type particulier de personnalité.",
+            "Si les tâches simultanées se disputent les ressources de la mémoire de travail.",
+            "Si tous les élèves disposent de la même capacité."
+          ],
+          "correct": 1,
+          "feedback": [
+            "La tâche ne mesure pas la personnalité.",
+            "Ce dispositif permet d’étudier comment des exigences simultanées influencent la performance.",
+            "La comparaison des groupes ne permet pas de supposer une capacité identique."
+          ]
+        },
+        {
+          "prompt": "Que représentent les composantes du modèle de la mémoire de travail ?",
+          "options": [
+            "Des compartiments physiques directement visibles.",
+            "Des catégories diagnostiques.",
+            "Des modèles visant à expliquer les profils de performance."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Les composantes sont des explications théoriques, pas des compartiments anatomiques.",
+            "Le modèle n’est pas un manuel diagnostique.",
+            "Le modèle est évalué notamment au regard des régularités dans les données expérimentales."
+          ]
+        },
+        {
+          "prompt": "Comment interpréter une faible performance dans cette tâche ?",
+          "options": [
+            "Comme un résultat limité à cette tâche.",
+            "Comme la preuve d’une faible intelligence générale.",
+            "Comme un diagnostic clinique certain."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Il faut tenir compte des conditions de la tâche et des explications alternatives.",
+            "Une seule performance ne détermine pas l’intelligence générale.",
+            "Un tel exemple pédagogique ne fournit aucune base diagnostique."
+          ]
+        }
+      ],
+      "level": "advanced",
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "Maintenir l’information disponible pendant une activité",
+            "paragraphs": [
+              "La mémoire de travail concerne les informations temporairement disponibles pendant que nous comprenons, raisonnons ou résolvons un problème. Lors de la lecture d’une phrase, les mots précédents peuvent devoir rester disponibles pendant que le reste du sens se construit.",
+              "Baddeley et Hitch ont proposé plusieurs fonctions interdépendantes plutôt qu’un stockage passif unique. Le modèle décrit notamment le traitement verbal et visuospatial et une fonction de contrôle. Un tampon épisodique a ensuite été proposé pour expliquer l’intégration des informations."
+            ]
+          },
+          {
+            "title": "Pourquoi utiliser des tâches simultanées ?",
+            "paragraphs": [
+              "Si deux tâches sollicitent des processus similaires, la réalisation de l’une peut être affectée lorsqu’il faut accomplir les deux en même temps. En faisant varier le type et la charge de la seconde tâche, le chercheur peut étudier les profils que le modèle doit expliquer.",
+              "Dans l’expérience fictive, les deux groupes réalisent une tâche linguistique, mais l’un doit aussi mémoriser des chiffres. Il importe d’examiner à la fois la performance linguistique et la tâche numérique. Sinon, une performance linguistique apparemment inchangée peut masquer le fait que les participants accordent moins de priorité aux chiffres."
+            ]
+          },
+          {
+            "title": "Modèle, mesure et explications alternatives",
+            "paragraphs": [
+              "Les composantes de la mémoire de travail sont des descriptions théoriques de fonctions. Ce ne sont pas des compartiments directement observables dans le cerveau. Des modèles concurrents peuvent expliquer certains résultats identiques de différentes manières.",
+              "Un faible résultat dans une tâche peut être influencé par la langue, la compréhension des consignes, les connaissances préalables ou la situation. Proposez une condition de comparaison supplémentaire qui permettrait de mieux vérifier deux explications différentes."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://www.sciencedirect.com/science/article/pii/S0079742108604521",
+          "https://pubmed.ncbi.nlm.nih.gov/11058819/",
+          "https://pubmed.ncbi.nlm.nih.gov/21961947/"
+        ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "hukommelse_gjenhenting",
+        "shared": "Les deux perspectives étudient comment les informations restent disponibles et sont utilisées. La performance dans une tâche peut être influencée simultanément par plusieurs processus mnésiques.",
+        "difference": "Les modèles de mémoire de travail étudient le traitement actif pendant les tâches en cours. La recherche sur la récupération en mémoire étudie notamment comment l’exercice influence ce qui peut être restitué ultérieurement.",
+        "synthesis": "Une expérience peut faire varier la charge mnésique simultanée lors de l’apprentissage et de la récupération ultérieure. Le chercheur peut ainsi examiner si les conditions de traitement sont liées à la rétention ultérieure, sans assimiler les mesures.",
+        "question": "Une élève résout moins de tâches linguistiques lorsqu’elle doit simultanément retenir des chiffres. Cela montre-t-il qu’elle se souviendra de moins de choses la semaine prochaine ?",
+        "model_answer": "Pas nécessairement. L’expérience mesure la performance sous des exigences simultanées. Une épreuve différée distincte portant sur les connaissances acquises est nécessaire pour étudier la rétention ultérieure."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "Deux tâches en même temps",
+        "stages": [
+          {
+            "evidence": "Les participants lisent des phrases et mémorisent des chiffres simultanément, à leur propre rythme.",
+            "prompt": "De quelles données le chercheur a-t-il besoin ?",
+            "best": 0,
+            "options": [
+              {
+                "label": "Mesurer l’exactitude et la vitesse dans les deux tâches.",
+                "feedback": "Une bonne performance de lecture peut masquer une moindre priorité accordée à la tâche numérique."
+              },
+              {
+                "label": "Enregistrer uniquement le nombre de mots lus.",
+                "feedback": "Cela néglige la qualité et le résultat de la seconde tâche."
+              },
+              {
+                "label": "Mesurer uniquement la charge ressentie.",
+                "feedback": "La charge subjective ne remplace pas les mesures de performance."
+              }
+            ]
+          },
+          {
+            "evidence": "La lecture est aussi exacte, mais moins de chiffres sont retenus lors de la réalisation simultanée.",
+            "prompt": "Quelle est la meilleure interprétation ?",
+            "best": 1,
+            "options": [
+              {
+                "label": "La mémoire de travail est illimitée.",
+                "feedback": "La performance numérique indique un coût possible des exigences simultanées."
+              },
+              {
+                "label": "Le résultat peut refléter un compromis entre les tâches.",
+                "feedback": "Comparer avec les tâches réalisées séparément avant de déterminer le mécanisme."
+              },
+              {
+                "label": "Les participants ont une mauvaise mémoire à long terme.",
+                "feedback": "L’expérience porte sur le traitement actif, et non sur la rétention générale à long terme."
+              }
+            ]
+          }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "Quelles tâches simultanées sollicitaient l’attention ?",
+          "Comment distinguer la difficulté du moment de la mémoire ultérieure ?"
+        ]
+      },
+      "transfer_questions": [
+        {
+          "id": "fordypning_arbeidsminne_transfer_01",
+          "prompt": "Un participant retient moins de mots lorsqu’il effectue simultanément une autre tâche mnésique. Que peut étudier le chercheur ?",
+          "options": [
+            "Si le participant a une intelligence généralement faible.",
+            "Si les tâches se disputent des ressources limitées de la mémoire de travail.",
+            "Si le profil observé prouve à lui seul un modèle particulier."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Cette réponse tire une conclusion insuffisamment étayée par l’exemple. Il s’agit d’étudier si les tâches se disputent des ressources limitées de la mémoire de travail.",
+            "Exact. Il s’agit d’étudier si les tâches se disputent des ressources limitées de la mémoire de travail. Cela applique le principe de l’objectif pédagogique.",
+            "Cette réponse tire une conclusion insuffisamment étayée par l’exemple. Il s’agit d’étudier si les tâches se disputent des ressources limitées de la mémoire de travail."
+          ],
+          "source_module_id": "fordypning_arbeidsminne",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "critical_questions": [
+        {
+          "id": "fordypning_arbeidsminne_critical_01",
+          "prompt": "Deux tâches simultanées donnent une performance inférieure à celle d’une seule tâche. Comment distinguer la concurrence pour les ressources de la mémoire de travail d’une différence de charge générale ?",
+          "options": [
+            "Répéter plusieurs fois la même double tâche sans condition de tâche simple.",
+            "Utiliser le score total de la double tâche comme mesure directe de chacune des composantes de la mémoire de travail.",
+            "Comparer plusieurs combinaisons de tâches, avec une difficulté contrôlée et des exigences mnésiques différentes."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Réexaminez la limite de l’étude. Le contrôle des explications alternatives et la comparaison entre types de tâches renforcent la mise à l’épreuve du modèle.",
+            "Réexaminez la limite de l’étude. Le contrôle des explications alternatives et la comparaison entre types de tâches renforcent la mise à l’épreuve du modèle.",
+            "Le contrôle des explications alternatives et la comparaison entre types de tâches renforcent la mise à l’épreuve du modèle."
+          ],
+          "source_module_id": "fordypning_arbeidsminne",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
     }
   ]
 }
