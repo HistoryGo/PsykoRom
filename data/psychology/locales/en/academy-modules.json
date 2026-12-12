@@ -2837,6 +2837,372 @@
           "editorial_state": "draft_not_independently_reviewed"
         }
       ]
+    },
+    {
+      "id": "fordypning_tilknytning",
+      "chapter": "utvikling-oppvekst-og-laring",
+      "theory": "tilknytning",
+      "title": "Attachment and secure exploration",
+      "goal": "Distinguish relational research concepts from fixed personality types.",
+      "case": "In a fictional teaching example, children's exploration and contact with a familiar caregiver are observed in a standardized setting.",
+      "level": "advanced",
+      "questions": [
+        {
+          "prompt": "What is a central question in attachment theory?",
+          "options": [
+            "Which immutable personality type the child has.",
+            "How security and exploration are related within the relationship.",
+            "Whether only biological parents can provide security."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Attachment is understood relationally, not as a fixed type.",
+            "The caregiving relationship can provide a basis for secure exploration.",
+            "The theory does not require one particular biological caregiver."
+          ]
+        },
+        {
+          "prompt": "What is the Strange Situation in this material?",
+          "options": [
+            "A diagnostic manual.",
+            "A comprehensive assessment of a family.",
+            "A standardized research method."
+          ],
+          "correct": 2,
+          "feedback": [
+            "The method is not a diagnostic classification system.",
+            "A limited observation does not capture the whole family.",
+            "The procedure is used to study separation and reunion."
+          ]
+        },
+        {
+          "prompt": "What should be considered when interpreting findings?",
+          "options": [
+            "Age, culture, situation and later experiences.",
+            "Only one observed expression.",
+            "An assumption that development cannot change."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Findings must be understood in their developmental and social context.",
+            "A single action provides limited evidence.",
+            "Attachment patterns can change over the course of development."
+          ]
+        }
+      ],
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "Attachment as a relational process",
+            "paragraphs": [
+              "Bowlby described attachment in terms of the interplay between a child's proximity-seeking behavior and the caregiver's response. The concept concerns not only physical proximity but also how a relationship can contribute to the child's security and exploration of the surroundings.",
+              "A child who explores an unfamiliar room and then returns to a caregiver can give researchers an opportunity to study the interplay between exploration and proximity. A single observation, however, is not a complete description of the relationship."
+            ]
+          },
+          {
+            "title": "Systematic observation rather than personality typing",
+            "paragraphs": [
+              "Ainsworth's Strange Situation was developed as a standardized observational procedure involving episodes of presence, separation and reunion. Researchers recorded, among other things, how children's behavior was organized in relation to the caregiver.",
+              "The categories describe patterns observed under specific conditions. The procedure is not a randomized treatment trial, and the patterns do not constitute a scale of human worth. Cultural context must also be considered."
+            ]
+          },
+          {
+            "title": "Development, stability and change",
+            "paragraphs": [
+              "Longitudinal attachment research examines both continuity and change. It is necessary to distinguish how a relationship is studied, factors that may alter caregiving circumstances, and how stable observed patterns are in different samples.",
+              "In a fictional case, the learner can suggest what should be observed at several points in time and how different situations might influence the child's behavior. The teaching exercise provides no basis for classifying real children, adults or caregivers."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://pubmed.ncbi.nlm.nih.gov/32772822/",
+          "https://pubmed.ncbi.nlm.nih.gov/5490680/",
+          "https://tilknytning.nu/wp-content/uploads/2023/04/Ainsworth-Patterns-of-Attachment.pdf",
+          "https://scispace.com/pdf/the-nature-of-the-child-s-tie-to-his-mother-1y4tsohzwc.pdf"
+        ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "sosial_laring",
+        "shared": "Both theories investigate development through interaction with other people. Experiences with caregivers may be relevant to both relational expectations and learned behavior.",
+        "difference": "Attachment theory investigates proximity seeking and secure exploration, among other processes. Social learning examines observation of models, performance of actions and expectations of mastery.",
+        "synthesis": "A caregiver can both provide security in unfamiliar surroundings and demonstrate how to perform a task. These functions may contribute in different ways but must be measured separately.",
+        "question": "A child approaches a new toy after watching an adult use it. What information would distinguish observational learning from a hypothesis about secure exploration?",
+        "model_answer": "Investigate the effects of demonstration and caregiver availability separately, using ethically appropriate observations. A single play situation cannot classify the child's attachment."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "Observation and relationships",
+        "stages": [
+          {
+            "evidence": "Fictional observations describe exploration and reunion in a standardized setting.",
+            "prompt": "What should the student analyze?",
+            "best": 0,
+            "options": [
+              {
+                "label": "The interplay between the child's actions and the caregiver's availability.",
+                "feedback": "This frames attachment as a relational process."
+              },
+              {
+                "label": "Use the child's smile as the sole measure.",
+                "feedback": "One expression is not a comprehensive observation of a relationship."
+              },
+              {
+                "label": "Rank caregivers from best to worst.",
+                "feedback": "The procedure does not provide a comprehensive assessment of caregiving."
+              }
+            ]
+          },
+          {
+            "evidence": "Later observations show a different pattern after changes in the surroundings.",
+            "prompt": "How should the change be interpreted?",
+            "best": 1,
+            "options": [
+              {
+                "label": "The initial pattern was necessarily false.",
+                "feedback": "Observed patterns can change with development and circumstances."
+              },
+              {
+                "label": "Investigate context, measurement and the course of development.",
+                "feedback": "This recognizes both continuity and change without permanent labeling."
+              },
+              {
+                "label": "The child must now have a diagnosis.",
+                "feedback": "The procedure is not a clinical diagnostic tool."
+              }
+            ]
+          }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "Which relational conditions for security and exploration can be described concretely?",
+          "What information is missing before we can describe a relational pattern over time?"
+        ]
+      },
+      "transfer_questions": [
+        {
+          "id": "fordypning_tilknytning_transfer_01",
+          "prompt": "A researcher observes how children explore in different relational situations. What should the interpretation be limited to?",
+          "options": [
+            "An immutable personality type in each child.",
+            "Relationship, age, situation and other relevant experiences.",
+            "A certain prognosis for all subsequent relationships."
+          ],
+          "correct": 1,
+          "feedback": [
+            "This option draws a conclusion not sufficiently supported by the example. Relationship, age, situation and other relevant experiences.",
+            "Correct. Relationship, age, situation and other relevant experiences. This applies the principle from the module's learning goal.",
+            "This option draws a conclusion not sufficiently supported by the example. Relationship, age, situation and other relevant experiences."
+          ],
+          "source_module_id": "fordypning_tilknytning",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "critical_questions": [
+        {
+          "id": "fordypning_tilknytning_critical_01",
+          "prompt": "An observational method developed in one cultural context is to be used in another. What must be investigated before comparing findings?",
+          "options": [
+            "Whether identical task instructions alone guarantee equivalent meaning.",
+            "Whether all children display the same exploratory behavior in both contexts.",
+            "Whether the situation and observational criteria have comparable meanings in both contexts."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Reconsider the limitation of the investigation. Standardization is useful, but age, culture and situation may influence interpretation.",
+            "Reconsider the limitation of the investigation. Standardization is useful, but age, culture and situation may influence interpretation.",
+            "Standardization is useful, but age, culture and situation may influence interpretation."
+          ],
+          "source_module_id": "fordypning_tilknytning",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
+    },
+    {
+      "id": "fordypning_ensomhet",
+      "chapter": "sosialpsykologi-normalitet-og-stigma",
+      "theory": "ensomhet_sosial_tilhorighet",
+      "title": "Loneliness, networks and belonging",
+      "goal": "Distinguish the subjective experience of social connection from observable network size.",
+      "case": "A fictional study compares participants' own descriptions of social connection with the number of recorded contacts.",
+      "level": "advanced",
+      "questions": [
+        {
+          "prompt": "What is the difference between the two measures?",
+          "options": [
+            "They always measure exactly the same thing.",
+            "The number of contacts automatically yields a diagnosis.",
+            "Self-reported loneliness and network size describe different aspects of social life."
+          ],
+          "correct": 2,
+          "feedback": [
+            "They can be related without being identical.",
+            "Network size is not diagnostic information.",
+            "Subjective experience and observable network size must be distinguished."
+          ]
+        },
+        {
+          "prompt": "What can we know about a person sitting alone?",
+          "options": [
+            "Without further information, we cannot know for certain whether the person feels lonely.",
+            "That the person is necessarily lonely.",
+            "That the person does not want relationships."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Time spent alone does not in itself reveal subjective experience.",
+            "Being alone is not the same as feeling lonely.",
+            "Wishes and needs cannot be inferred from observation alone."
+          ]
+        },
+        {
+          "prompt": "A study finds an association between social support and health. What remains to be done?",
+          "options": [
+            "Assume that one intervention works for everyone.",
+            "Investigate alternative explanations and the effects of specific interventions.",
+            "Use network figures as a health score."
+          ],
+          "correct": 1,
+          "feedback": [
+            "An association does not establish a universal intervention.",
+            "Intervention effectiveness requires separate investigation.",
+            "Network figures cannot be used here as an individual health indicator."
+          ]
+        }
+      ],
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "Belonging has several dimensions",
+            "paragraphs": [
+              "Weiss distinguished emotional loneliness, which concerns a perceived lack of closeness, from social loneliness, which concerns a lack of integration into a community. This distinction makes it possible to ask more precise questions about which kinds of relationships are experienced as meaningful.",
+              "Social isolation, by contrast, concerns observable aspects of social connections. A person may have many contacts and still lack intimate, trusting relationships. Another person may choose to spend time alone without experiencing loneliness."
+            ]
+          },
+          {
+            "title": "What are we actually measuring?",
+            "paragraphs": [
+              "Researchers can assess the number of contacts, frequency of social interaction, perceived support and subjective loneliness using different methods. These measures may be related, but they are not interchangeable and should not be combined without an academic justification.",
+              "In a hypothetical example, a group gains access to a community meeting place. If attendance increases, this shows a change in participation, but not necessarily a change in the sense of belonging. Separate measures are needed to investigate the latter."
+            ]
+          },
+          {
+            "title": "From networks to meaningful connections",
+            "paragraphs": [
+              "Baumeister and Leary synthesized research on the need to belong. This perspective can be used to ask questions about the duration and quality of relationships, while researchers must also consider differing wishes, life circumstances and cultural expectations.",
+              "Suggest how a fictional social program could be evaluated using both network measures and participants' own accounts. Avoid inferring loneliness from appearance, number of friends or a single observation of a person."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://www.ncbi.nlm.nih.gov/nlmcatalog/416375",
+          "https://pubmed.ncbi.nlm.nih.gov/7777651/",
+          "https://www.who.int/news-room/questions-and-answers/item/social-connection",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC12857015/"
+        ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "sosial_identitet",
+        "shared": "Both perspectives investigate people's relationships with social communities and why relationships can have psychological significance.",
+        "difference": "Social identity theory examines group membership and self-categorization, among other topics. Loneliness research examines a subjective lack of desired connections, which is not identical to the number of contacts or group memberships.",
+        "synthesis": "A community can provide a person with strong group identification without meeting their need for intimate, trusting relationships. Research can investigate group identification, networks and perceived closeness as separate dimensions.",
+        "question": "A participant identifies strongly with a sports club but reports loneliness. Why does this not represent a contradiction between the theories?",
+        "model_answer": "Identification with a group does not automatically indicate satisfaction with close relationships. Investigate what the participant feels is missing rather than assuming that group membership rules out loneliness."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "The community meeting place",
+        "stages": [
+          {
+            "evidence": "A fictional community meeting place reports increased participation but has not investigated relationship quality.",
+            "prompt": "Which measures does the evaluation need?",
+            "best": 2,
+            "options": [
+              {
+                "label": "Only the number of recorded contacts.",
+                "feedback": "Network size alone does not reveal how relationships are experienced."
+              },
+              {
+                "label": "Only the number of events.",
+                "feedback": "The extent of the program does not document subjective belonging."
+              },
+              {
+                "label": "Separate measures of participation, networks and perceived belonging.",
+                "feedback": "This distinguishes observable contact from subjective experience."
+              }
+            ]
+          },
+          {
+            "evidence": "Participation increases, but average loneliness remains unchanged.",
+            "prompt": "What is the best way to report this?",
+            "best": 0,
+            "options": [
+              {
+                "label": "Participation increased; a change in loneliness was not demonstrated.",
+                "feedback": "This distinguishes the outcomes and allows individual variation to be investigated."
+              },
+              {
+                "label": "The intervention eliminated loneliness.",
+                "feedback": "Participation is not a substitute for a measure of loneliness."
+              },
+              {
+                "label": "Nobody benefited from the program.",
+                "feedback": "The average does not reveal how each participant experienced the program."
+              }
+            ]
+          }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "What is the difference between contact, belonging and intimacy in the description?",
+          "Which experiences cannot be inferred solely from the number of social connections?"
+        ]
+      },
+      "transfer_questions": [
+        {
+          "id": "fordypning_ensomhet_transfer_01",
+          "prompt": "Two people have the same number of social contacts but describe different levels of intimacy. What does the example demonstrate?",
+          "options": [
+            "Equally sized networks imply equal levels of perceived loneliness.",
+            "Intimacy can be inferred with certainty from the number of contacts.",
+            "Network size and subjective social connection should be investigated separately."
+          ],
+          "correct": 2,
+          "feedback": [
+            "This option draws a conclusion not sufficiently supported by the example. Network size and subjective social connection should be investigated separately.",
+            "This option draws a conclusion not sufficiently supported by the example. Network size and subjective social connection should be investigated separately.",
+            "Correct. Network size and subjective social connection should be investigated separately. This applies the principle from the module's learning goal."
+          ],
+          "source_module_id": "fordypning_ensomhet",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "critical_questions": [
+        {
+          "id": "fordypning_ensomhet_critical_01",
+          "prompt": "An intervention increases the number of social gatherings but does not measure perceived connection. Which conclusion is best supported?",
+          "options": [
+            "Social meeting activity increased; determining whether perceived loneliness changed requires a separate relevant measure.",
+            "Loneliness must have decreased by the same amount that meeting activity increased.",
+            "The intervention did not work because perceived loneliness was not measured."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Observable contact and subjective loneliness must be investigated separately.",
+            "Reconsider the limitation of the investigation. Observable contact and subjective loneliness must be investigated separately.",
+            "Reconsider the limitation of the investigation. Observable contact and subjective loneliness must be investigated separately."
+          ],
+          "source_module_id": "fordypning_ensomhet",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
     }
   ]
 }
