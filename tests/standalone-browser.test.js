@@ -1572,3 +1572,56 @@ for(const [name,engine,options] of [
   }finally{await browser.close();}
  });
 }
+
+for(const [name,engine,options] of [
+ ["desktop Chromium",chromium,{viewport:{width:1440,height:900}}],
+ ["mobile Chromium",chromium,{viewport:{width:390,height:844},isMobile:true,hasTouch:true}],
+ ["iPad WebKit",webkit,devices["iPad Pro 11"]]
+]){
+ test(name+" English Academy loads all modules, preserves progress and switches languages",async()=>{
+  const browser=await engine.launch({headless:true});
+  try{
+   const page=await browser.newPage(options),errors=[],external=[];
+   page.on("pageerror",e=>errors.push(String(e)));
+   await page.route(/^https?:\/\//,route=>{if(!route.request().url().startsWith(origin+"/")){external.push(route.request().url());return route.abort();}return route.continue();});
+   await page.goto(origin+"/");
+   await page.locator("#psyko-language-select").selectOption("en");
+   await page.locator('[data-psych-nav="academy"]').click();
+   await page.locator('[data-academy-locale="en"] [data-academy-module="metode"]').waitFor();
+   assert.equal(await page.locator("[data-academy-module]").count(),35);
+   const module=require("../data/psychology/locales/en/academy-modules.json").modules.find(m=>m.id==="metode");
+   await page.locator('[data-academy-module="metode"]').click();
+   assert.equal(await page.locator(".academy-lesson h3").innerText(),module.title);
+   assert.equal(await page.locator('[data-academy-locale="en"]').getAttribute("lang"),"en");
+   assert.ok(await page.locator("[data-academy-reflection]").isVisible());
+   const session=()=>page.evaluate(()=>localStorage.getItem(window.PsychologyRoom.storageKeys.sessions));
+   const before=await session();
+   await page.locator("[data-practice-workshop] summary").click();
+   for(const stage of module.practice.stages){
+    await page.locator('[name="academy_practice_choice"][value="'+stage.best+'"]').check();
+    await page.locator("[data-practice-next]").click();
+   }
+   assert.match(await page.locator("[data-practice-heading]").innerText(),/Case completed/);
+   assert.equal(await session(),before);
+   const form=page.locator("#academy-quiz");
+   for(const [i,q] of module.questions.entries())await form.locator('input[name="academy_'+i+'"][value="'+q.correct+'"]').check();
+   await form.locator('button[type="submit"]').click();
+   assert.match(await page.locator("#academy-result").innerText(),/Module completed/);
+   await form.locator('button[type="submit"]').click();
+   const rows=JSON.parse(await session()).filter(e=>e.type==="academy_lesson");
+   assert.equal(rows.length,1);assert.equal(rows[0].source_id,"metode");
+   assert.equal(rows[0].title,require("../data/psychology/psykoakademiet.json").modules.find(m=>m.id==="metode").title);
+   await page.locator("#psyko-language-select").selectOption("nb");
+   assert.equal(await page.locator("[data-academy-locale]").count(),0);
+   await page.locator("#psyko-language-select").selectOption("en");
+   await page.locator('[data-academy-locale="en"] .academy-lesson h3').waitFor();
+   assert.equal(await page.locator(".academy-lesson h3").innerText(),module.title);
+   await page.locator('[data-psych-back="academy"]').click();
+   await page.locator('[data-academy-locale="en"] [data-academy-module="metode"]').waitFor();
+   await page.locator("#academy-status-filter").selectOption("completed");
+   assert.equal(await page.locator("[data-academy-module]:visible").count(),1);
+   assert.match(await page.locator('[data-academy-module="metode"]').innerText(),/Completed/);
+   assert.deepEqual(errors,[]);assert.deepEqual(external,[]);
+  }finally{await browser.close();}
+ });
+}
