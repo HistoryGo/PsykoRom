@@ -1625,3 +1625,63 @@ for(const [name,engine,options] of [
   }finally{await browser.close();}
  });
 }
+
+for(const [name,engine,options] of [
+ ["desktop Chromium",chromium,{viewport:{width:1440,height:900}}],
+ ["mobile Chromium",chromium,{viewport:{width:390,height:844},isMobile:true,hasTouch:true}],
+ ["iPad WebKit",webkit,devices["iPad Pro 11"]]
+]){
+ test(name+" English study and chapter exam preserve Norwegian mastery and privacy",async()=>{
+  const browser=await engine.launch({headless:true});
+  try{
+   const page=await browser.newPage(options),errors=[];
+   page.on("pageerror",e=>errors.push(String(e)));
+   await page.goto(origin+"/");
+   await page.locator("#psyko-language-select").selectOption("en");
+   await page.locator('[data-psych-nav="academy"]').click();
+   await page.locator('[data-academy-locale="en"] [data-open-study]').click();
+   await page.locator('[data-academy-locale="en"] [data-study-progress]').waitFor();
+   assert.equal(await page.locator("[data-study-chapter]").count(),6);
+   assert.equal(await page.locator("[data-study-module]").count(),35);
+   const program=require("../data/psychology/locales/en/academy-program.json"),original=require("../data/psychology/psykoakademiet.json");
+   const chapter=program.study_program.chapters[0],exam=program.chapter_exams[0];
+   const section=page.locator("[data-study-chapter]").first();
+   await section.locator("summary").click();
+   const reflection=section.locator("[data-chapter-choice]");
+   const session=()=>page.evaluate(()=>localStorage.getItem(window.PsychologyRoom.storageKeys.sessions));
+   const before=await session();
+   await reflection.locator('input[value="'+chapter.reflection_choice.correct+'"]').check();
+   await reflection.locator('button[type="submit"]').click();
+   assert.match(await reflection.locator("[data-chapter-feedback]").innerText(),/^Correct/);
+   assert.equal(await session(),before);
+   await section.locator("[data-study-exam]").click();
+   const form=page.locator("#academy-exam-form");
+   assert.equal(await form.locator("[data-exam-question]").count(),exam.questions.length);
+   for(const [i,q] of exam.questions.entries())await form.locator('input[name="exam_'+i+'"][value="'+(i===0?(q.correct+1)%q.options.length:q.correct)+'"]').check();
+   await form.locator('button[type="submit"]').click();
+   assert.match(await page.locator("[data-exam-pass]").innerText(),/Not passed yet/);
+   assert.equal(await session(),before);
+   await page.locator("[data-exam-retry]").click();
+   for(const [i,q] of exam.questions.entries())await form.locator('input[name="exam_'+i+'"][value="'+q.correct+'"]').check();
+   await form.locator('button[type="submit"]').click();
+   assert.match(await page.locator("[data-exam-pass]").innerText(),/passed and saved/);
+   const rows=JSON.parse(await session()).filter(e=>e.type==="academy_exam_pass");
+   assert.equal(rows.length,1);
+   assert.equal(rows[0].source_id,exam.id);
+   assert.equal(rows[0].exam_signature,JSON.stringify(original.chapter_exams[0].questions.map(q=>[q.prompt,q.options,q.correct,q.module_id])));
+   assert.equal(await page.evaluate(()=>window.PsychologyRoom.getAcademyMastery()[0].passed),true);
+   await page.locator("#psyko-language-select").selectOption("nb");
+   assert.equal(await page.locator("[data-academy-locale]").count(),0);
+   assert.equal(await page.evaluate(()=>window.PsychologyRoom.getAcademyMastery()[0].passed),true);
+   await page.locator("#psyko-language-select").selectOption("en");
+   await page.locator('[data-academy-locale="en"] #academy-exam-form').waitFor();
+   for(const [i,q] of exam.questions.entries())await form.locator('input[name="exam_'+i+'"][value="'+q.correct+'"]').check();
+   await form.locator('button[type="submit"]').click();
+   assert.equal(JSON.parse(await session()).filter(e=>e.type==="academy_exam_pass").length,1);
+   await page.locator('[data-psych-back="study"]').click();
+   await page.locator('[data-academy-locale="en"] [data-study-progress]').waitFor();
+   assert.match(await page.locator("[data-study-chapter-progress]").first().innerText(),/Exam passed/);
+   assert.deepEqual(errors,[]);
+  }finally{await browser.close();}
+ });
+}
