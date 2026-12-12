@@ -3932,6 +3932,370 @@
           "editorial_state": "draft_not_independently_reviewed"
         }
       ]
+    },
+    {
+      "id": "fordypning_humanisme",
+      "chapter": "fagtradisjoner-teori-og-sinnet",
+      "theory": "humanistisk_psykologi",
+      "title": "Humanistic psychology and meaning",
+      "goal": "Distinguish subjective experience, theoretical models of needs and empirical evidence.",
+      "case": "A fictional academic group compares accounts of meaning in student life with Maslow's theory of needs and Rogers's relational perspective.",
+      "level": "advanced",
+      "questions": [
+        {
+          "prompt": "What is a central theme in humanistic psychology?",
+          "options": [
+            "Only observable reaction times.",
+            "A fixed classification of all people.",
+            "Subjective experience, meaning and relationships."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Reaction time alone does not cover the questions addressed by this tradition.",
+            "The tradition cannot be reduced to such a classification.",
+            "Experience, motivation and relationships are central themes."
+          ]
+        },
+        {
+          "prompt": "How should Maslow's hierarchy of needs be presented?",
+          "options": [
+            "As an influential theory, not a universally confirmed sequence of stages.",
+            "As a compulsory developmental plan.",
+            "As a diagnostic form."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Historical significance and empirical support must be distinguished.",
+            "Needs have not been shown to follow the same sequence in everyone.",
+            "The theory of needs is not a diagnostic manual."
+          ]
+        },
+        {
+          "prompt": "What must be distinguished when evaluating Rogers's contribution?",
+          "options": [
+            "All theories from all research.",
+            "Proposed relational conditions from studies of actual treatment effectiveness.",
+            "Subjective experience from any academic investigation."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Theory and research can be compared rather than completely isolated.",
+            "A theoretical condition does not prove sufficiency in every course of treatment.",
+            "Subjective experience can be investigated systematically."
+          ]
+        }
+      ],
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "Subjective experience as a starting point",
+            "paragraphs": [
+              "Humanistic psychology emphasizes a person's experience, meaning and opportunities for development. Rogers's person-centered perspective examines how empathy, acceptance and genuineness can contribute to a helping relationship. Maslow's theory of motivation focuses more on human needs.",
+              "The two contributions share an interest in human experience, but they are not the same theory. An academic comparison must investigate which phenomena each perspective attempts to explain and which concepts it uses."
+            ]
+          },
+          {
+            "title": "From ideal to testable claim",
+            "paragraphs": [
+              "In 1957, Rogers formulated theoretical conditions for therapeutic change. However, a description of a desirable interaction is not itself evidence that these conditions are always necessary or sufficient for a particular outcome.",
+              "Maslow's hierarchy of needs can be used to discuss motivation, but it should not be understood as a fixed ladder everyone must climb. Needs, meaning and personal growth must be defined and operationalized if they are to be investigated empirically."
+            ]
+          },
+          {
+            "title": "Different forms of knowledge",
+            "paragraphs": [
+              "Qualitative interviews can illuminate how people describe meaning and relationships. Systematic observations and effectiveness studies can investigate other questions about interaction and change. These methods complement one another when the research questions are kept clearly distinct.",
+              "In a fictional teaching case, the learner can suggest how perceived respect and actual participation could be investigated separately. The task should not be used to assess a real person's developmental level or select treatment."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://dictionary.apa.org/humanistic-perspective",
+          "https://doi.org/10.1037/h0045357",
+          "https://doi.org/10.1037/h0054346"
+        ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "behaviorisme",
+        "shared": "Both traditions can investigate conditions relevant to human development and change, but they use different concepts and explanatory questions.",
+        "difference": "Behaviorism investigates observable actions and learning conditions. Humanistic psychology emphasizes subjective experience, meaning and the quality of relationships, among other things.",
+        "synthesis": "A teaching situation can be investigated both by recording changes in participation and by asking how learners experience respect and meaning. Neither type of data can simply replace the other.",
+        "question": "A learner participates more often after a change in teaching. Is this sufficient to conclude that perceived meaning has increased?",
+        "model_answer": "No. Recorded participation demonstrates a behavioral change. The learner's experience must be investigated separately, and any causal claims about the change require comparable conditions."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "Meaning and participation",
+        "stages": [
+          {
+            "evidence": "A fictional teacher changes the format of conversations to give learners more room to describe their own goals.",
+            "prompt": "What should the evaluation investigate?",
+            "best": 0,
+            "options": [
+              {
+                "label": "Perceived respect, meaning and actual participation as separate measures.",
+                "feedback": "This connects subjective experience to observable circumstances without conflating them."
+              },
+              {
+                "label": "Only the number of times learners attend.",
+                "feedback": "Attendance alone does not reveal how a learner experiences the relationship."
+              },
+              {
+                "label": "Whether all learners fit into a single hierarchy of needs.",
+                "feedback": "The theory does not establish a universal fixed sequence."
+              }
+            ]
+          },
+          {
+            "evidence": "Participation increases, but experiences vary considerably.",
+            "prompt": "What should the academic group conclude?",
+            "best": 1,
+            "options": [
+              {
+                "label": "The new format has the same effect on everyone.",
+                "feedback": "An average conceals variation in how the change is experienced."
+              },
+              {
+                "label": "Investigate the variation and distinguish experience from documented effectiveness.",
+                "feedback": "This makes it possible to evaluate several aspects of the learning environment."
+              },
+              {
+                "label": "Maslow's and Rogers's theories are therefore identical.",
+                "feedback": "They address different questions about motivation and relationships."
+              }
+            ]
+          }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "How can meaning and perceived respect be described in one's own words?",
+          "What would distinguish reported meaning from observable participation?"
+        ]
+      },
+      "transfer_questions": [
+        {
+          "id": "fordypning_humanisme_transfer_01",
+          "prompt": "A course presents Maslow's model of needs as a historically influential theory. What qualification is important?",
+          "options": [
+            "Everyone must satisfy each level in exactly the same order.",
+            "The model is not a universally documented fixed sequence for all people.",
+            "The historical influence of the theory proves that it applies universally."
+          ],
+          "correct": 1,
+          "feedback": [
+            "This option draws a conclusion not sufficiently supported by the example. The model is not a universally documented fixed sequence for all people.",
+            "Correct. The model is not a universally documented fixed sequence for all people. This applies the principle from the module's learning goal.",
+            "This option draws a conclusion not sufficiently supported by the example. The model is not a universally documented fixed sequence for all people."
+          ],
+          "source_module_id": "fordypning_humanisme",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "critical_questions": [
+        {
+          "id": "fordypning_humanisme_critical_01",
+          "prompt": "Interviews show that participants value meaning and recognition in a supportive conversation. What can the data support?",
+          "options": [
+            "That the conversation has demonstrated effectiveness on all relevant health outcomes.",
+            "That a particular universal sequence of needs has been empirically established.",
+            "Insight into participants' experiences; claims about treatment effectiveness require a different research basis."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Reconsider the limitation of the investigation. Accounts of experience and effectiveness studies answer different questions.",
+            "Reconsider the limitation of the investigation. Accounts of experience and effectiveness studies answer different questions.",
+            "Accounts of experience and effectiveness studies answer different questions."
+          ],
+          "source_module_id": "fordypning_humanisme",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
+    },
+    {
+      "id": "fordypning_emosjoner",
+      "chapter": "fagtradisjoner-teori-og-sinnet",
+      "theory": "emosjonsregulering",
+      "title": "Emotion regulation and expression",
+      "goal": "Distinguish changes in interpretation, expressive suppression and different measures of emotion.",
+      "case": "In a fictional film experiment, one group is instructed to reinterpret a scene and another not to display the emotion.",
+      "level": "advanced",
+      "questions": [
+        {
+          "prompt": "What is the difference between the instructions?",
+          "options": [
+            "The first targets interpretation, the second expression.",
+            "Both ensure that the emotion disappears.",
+            "Both measure only personality."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Reappraisal and expressive suppression target different processes.",
+            "Neither instruction guarantees the absence of emotion.",
+            "The experiment examines regulation strategies, not fixed types."
+          ]
+        },
+        {
+          "prompt": "A participant appears calm. What can the researcher not assume?",
+          "options": [
+            "That facial expressions can be observed.",
+            "That the emotion has necessarily disappeared.",
+            "That other measures may be relevant."
+          ],
+          "correct": 1,
+          "feedback": [
+            "The expression can be recorded.",
+            "Visible expression and experienced emotion are distinct measures.",
+            "Self-reports and physiological measures can illuminate other aspects."
+          ]
+        },
+        {
+          "prompt": "What is needed to evaluate strategies in other situations?",
+          "options": [
+            "That the film is long enough.",
+            "That everyone receives the same instruction in all life situations.",
+            "Separate investigations of context, goals and consequences."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Duration alone does not establish generalizability.",
+            "One experimental setup does not provide a universal recommendation.",
+            "Scope and context must be investigated."
+          ]
+        }
+      ],
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "Emotion regulation as a process",
+            "paragraphs": [
+              "Emotion regulation concerns processes that can influence the emergence, experience and expression of emotions. Gross's model distinguishes, among other things, situation selection, situation modification, attentional deployment, interpretation and response modulation. These processes can occur at different points in time.",
+              "Cognitive reappraisal involves changing how a situation is understood. Expressive suppression targets visible expression. The two strategies therefore do not necessarily address the same part of the emotional process."
+            ]
+          },
+          {
+            "title": "Three different ways of measuring emotion",
+            "paragraphs": [
+              "In Gross's 1998 laboratory study, participants received different instructions while watching film clips. Researchers examined reported emotional experience, expression and physiological responses as separate outcomes. This made it possible to observe that the measures did not necessarily change in the same way.",
+              "A face displaying little emotion therefore does not on its own reveal how intensely the emotion is experienced. Physiological activity also has several possible explanations and cannot simply be attributed to one particular emotion."
+            ]
+          },
+          {
+            "title": "Strategies in context",
+            "paragraphs": [
+              "A strategy can have different consequences depending on the situation, goals, culture and time horizon. A limited experiment using film clips does not establish that reappraisal is always best or that restricting emotional expression is always harmful.",
+              "Formulate a fictional research question about the difference between expression and experience. Describe which data are needed to distinguish them, without attempting to read real people's emotions from their appearance or isolated actions."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://journals.sagepub.com/doi/full/10.1037/1089-2680.2.3.271",
+          "https://pubmed.ncbi.nlm.nih.gov/9457784/",
+          "https://pubmed.ncbi.nlm.nih.gov/12212647/"
+        ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "stressvurdering",
+        "shared": "Both theories examine how situation, interpretation and response can be related. They allow for processes to change as a situation unfolds.",
+        "difference": "The stress appraisal model asks what is at stake and which resources a person considers available. Gross's model examines where in the course of an emotion different regulation strategies may operate.",
+        "synthesis": "New information about a situation can influence the appraisal of demands and simultaneously change the course of an emotion. Both perspectives can be investigated, but a changed appraisal is not automatically a deliberate regulation strategy.",
+        "question": "A fictional student becomes calmer after learning that an assignment can be postponed. What must be investigated to distinguish the two explanations?",
+        "model_answer": "Investigate how actual demands, perceived coping resources, interpretation and emotional response changed. A less demanding situation may explain the response without the student actively regulating the emotion."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "Emotion and expression",
+        "stages": [
+          {
+            "evidence": "Two groups watch the same fictional film scene; one receives reappraisal instructions and the other is told to restrict expression.",
+            "prompt": "What should be measured?",
+            "best": 2,
+            "options": [
+              {
+                "label": "Only facial expression.",
+                "feedback": "Visible expression is not identical to experienced emotion."
+              },
+              {
+                "label": "Only which group follows the instructions.",
+                "feedback": "This examines adherence but not the different emotional outcomes."
+              },
+              {
+                "label": "Experience, expression and physiological measures separately.",
+                "feedback": "This makes differences between the regulation strategies more informative."
+              }
+            ]
+          },
+          {
+            "evidence": "The suppression group displays fewer visible reactions but reports equally intense emotion.",
+            "prompt": "What is the best interpretation?",
+            "best": 0,
+            "options": [
+              {
+                "label": "Expression changed without a corresponding demonstrated change in experience.",
+                "feedback": "The separate measures show why visible behavior is insufficient."
+              },
+              {
+                "label": "The group has no emotions.",
+                "feedback": "Absence of visible expression does not demonstrate absence of emotion."
+              },
+              {
+                "label": "Expressive suppression is always harmful.",
+                "feedback": "The limited observation does not establish its effects in every context."
+              }
+            ]
+          }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "What is the difference between experienced emotion and visible expression?",
+          "Which conditions changed before any change in emotion or expression occurred?"
+        ]
+      },
+      "transfer_questions": [
+        {
+          "id": "fordypning_emosjoner_transfer_01",
+          "prompt": "In an experiment, one group is instructed to interpret a situation differently and another to conceal facial expressions. What is being distinguished?",
+          "options": [
+            "Absence of emotion and presence of emotion.",
+            "Two definitive measures of identical subjective experience.",
+            "Changing interpretation and regulating expression."
+          ],
+          "correct": 2,
+          "feedback": [
+            "This option draws a conclusion not sufficiently supported by the example. Changing interpretation and regulating expression.",
+            "This option draws a conclusion not sufficiently supported by the example. Changing interpretation and regulating expression.",
+            "Correct. Changing interpretation and regulating expression. This applies the principle from the module's learning goal."
+          ],
+          "source_module_id": "fordypning_emosjoner",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "critical_questions": [
+        {
+          "id": "fordypning_emosjoner_critical_01",
+          "prompt": "Two groups display equally calm facial expressions following different regulation instructions. Which measurement could strengthen the comparison?",
+          "options": [
+            "Separate measures of experienced emotion, expression and, where appropriate, physiological response.",
+            "More observers of facial expressions as the sole measure of experience.",
+            "A single combined score that eliminates all differences between the measures."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Similar expressions can conceal different experiences; the measures must therefore be kept separate.",
+            "Reconsider the limitation of the investigation. Similar expressions can conceal different experiences; the measures must therefore be kept separate.",
+            "Reconsider the limitation of the investigation. Similar expressions can conceal different experiences; the measures must therefore be kept separate."
+          ],
+          "source_module_id": "fordypning_emosjoner",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
     }
   ]
 }
