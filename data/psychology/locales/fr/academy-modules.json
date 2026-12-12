@@ -170,6 +170,513 @@
           "editorial_state": "draft_not_independently_reviewed"
         }
       ]
+    },
+    {
+      "id": "kognisjon",
+      "chapter": "kognisjon-folelser-og-atferd",
+      "theory": "heuristikker",
+      "title": "Pensée et prise de décision",
+      "goal": "Comprendre les heuristiques sans qualifier les personnes d’irrationnelles.",
+      "case": "Deux groupes évaluent la même offre, mais reçoivent des valeurs initiales différentes comme référence. Les évaluations moyennes diffèrent.",
+      "questions": [
+        {
+          "prompt": "Quelle hypothèse est pertinente ?",
+          "options": [
+            "Tous les participants manquent de logique.",
+            "La valeur initiale peut influencer le jugement.",
+            "L’offre doit être objectivement différente."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Un effet observé au niveau du groupe ne permet pas de conclure ainsi sur chaque individu.",
+            "Un éventuel effet d’ancrage peut être étudié expérimentalement.",
+            "L’offre est identique ; la référence varie."
+          ]
+        },
+        {
+          "prompt": "Comment évaluer scientifiquement une heuristique ?",
+          "options": [
+            "Toujours comme une erreur.",
+            "À partir du seul résultat d’une personne.",
+            "En tenant compte de la tâche, des informations et de l’environnement décisionnel."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Une règle simple peut aussi être utile.",
+            "Un seul résultat fournit des indications limitées.",
+            "Le contexte est déterminant pour savoir si la règle fonctionne."
+          ]
+        }
+      ],
+      "phenomenon": "tilgjengelighetsheuristikk",
+      "tool": "bevis_for_mot_v1",
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "Évaluer une situation dans l’incertitude",
+            "paragraphs": [
+              "Une heuristique est une démarche simplifiée qui permet de porter un jugement sans disposer d’une vue d’ensemble. L’heuristique de disponibilité signifie que les informations facilement accessibles à l’esprit peuvent prendre une grande importance. La représentativité concerne la ressemblance avec une catégorie mentale, tandis que l’ancrage montre comment une valeur initiale peut influencer les jugements ultérieurs.",
+              "Ces démarches ne sont pas nécessairement mauvaises. Une règle simple peut être appropriée lorsque les informations sont limitées et que l’environnement fournit des indices pertinents."
+            ]
+          },
+          {
+            "title": "De l’exemple à l’expérience",
+            "paragraphs": [
+              "Dans l’exemple du module, deux groupes reçoivent des valeurs initiales différentes. Si la tâche et les autres conditions sont identiques, une différence systématique peut étayer l’hypothèse d’ancrage. Une répartition aléatoire peut réduire le risque que les groupes aient déjà été différents avant l’expérience.",
+              "Une seule expérience ne permet cependant pas de déterminer combien de temps dure un effet ni s’il se transpose à d’autres décisions. Les chercheurs doivent expliciter la base de comparaison et le modèle normatif."
+            ]
+          },
+          {
+            "title": "Évaluer l’environnement décisionnel",
+            "paragraphs": [
+              "Les recherches de Tversky et Kahneman éclairent les écarts systématiques dans certaines tâches. Les recherches sur les heuristiques adaptatives examinent aussi quand une règle simple fonctionne bien dans son environnement. Ces perspectives peuvent donc étudier différents aspects d’une même décision.",
+              "Décrivez une situation où une évaluation rapide peut être utile et une autre où il peut être important d’examiner davantage d’informations. Évitez de déduire le discernement d’une personne à partir de données de groupe."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://doi.org/10.1126/science.185.4157.1124",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC7930832/",
+          "https://pubmed.ncbi.nlm.nih.gov/7455683/",
+          "https://doi.org/10.1146/annurev-psych-120709-145346"
+        ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "sosial_identitet",
+        "shared": "Les deux perspectives étudient comment les jugements sont influencés par des facteurs allant au-delà des informations objectives de la tâche. Elles admettent que le contexte puisse modifier les réponses.",
+        "difference": "La recherche sur les heuristiques examine des règles de jugement simplifiées, comme l’ancrage. La théorie de l’identité sociale étudie le rôle que peuvent jouer la catégorisation en groupes, l’identification et les normes.",
+        "synthesis": "Dans une expérience fictive, une valeur initiale peut influencer un jugement tandis que l’appartenance à un groupe modifie la crédibilité perçue de l’information. Cette interaction est une hypothèse et non une explication déjà démontrée.",
+        "question": "Comment distinguer l’effet d’un ancrage numérique de celui d’une information présentée comme provenant de son propre groupe ?",
+        "model_answer": "Faites varier indépendamment l’ancrage numérique et l’appartenance de l’émetteur à un groupe. Comparez les réponses dans toutes les combinaisons ; ne supposez pas qu’une seule différence s’explique par les deux théories."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "L’ancrage dans l’offre",
+        "stages": [
+          {
+            "evidence": "Deux groupes reçoivent les mêmes informations sur un produit, mais des prix initiaux suggérés différents.",
+            "prompt": "Comment isoler l’effet d’ancrage ?",
+            "best": 0,
+            "options": [
+              {
+                "label": "Attribuer aléatoirement les prix initiaux et conserver les autres informations identiques.",
+                "feedback": "Les différences deviennent plus informatives quant au rôle du prix initial."
+              },
+              {
+                "label": "Laisser les participants choisir le prix initial.",
+                "feedback": "Les perceptions antérieures des prix peuvent influencer la répartition des participants entre les groupes."
+              },
+              {
+                "label": "Donner un prix initial élevé aux experts.",
+                "feedback": "L’expertise et la condition d’ancrage seraient alors confondues."
+              }
+            ]
+          },
+          {
+            "evidence": "Les experts présentent un écart de prix plus faible entre les conditions d’ancrage que les novices.",
+            "prompt": "Que faut-il étudier ensuite ?",
+            "best": 1,
+            "options": [
+              {
+                "label": "Qualifier les novices d’irrationnels.",
+                "feedback": "Un résultat de groupe dans une seule tâche ne démontre pas un trait individuel."
+              },
+              {
+                "label": "Étudier les connaissances préalables et l’environnement décisionnel.",
+                "feedback": "Cela peut préciser quand les heuristiques sont plus ou moins utiles."
+              },
+              {
+                "label": "Conclure que les experts ne sont jamais influencés.",
+                "feedback": "Le résultat ne peut pas être généralisé à toutes les tâches."
+              }
+            ]
+          }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "Quelle première information a pu influencer mon jugement ?",
+          "Comment aurais-je évalué la même situation à partir d’un autre point de départ ?"
+        ]
+      },
+      "transfer_questions": [
+        {
+          "id": "kognisjon_transfer_01",
+          "prompt": "Deux groupes estiment le prix du même vélo d’occasion après avoir vu des nombres aléatoires différents. Que peut permettre d’étudier la différence entre leurs estimations ?",
+          "options": [
+            "Si un groupe présente une faiblesse durable du raisonnement.",
+            "Si les valeurs initiales influencent les jugements dans cette tâche.",
+            "Si les participants devraient toujours ignorer toutes les informations antérieures."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Cette réponse tire une conclusion insuffisamment étayée par l’exemple. Il s’agit d’étudier si les valeurs initiales influencent les jugements dans cette tâche.",
+            "Exact. Il s’agit d’étudier si les valeurs initiales influencent les jugements dans cette tâche. Cela applique le principe de l’objectif pédagogique.",
+            "Cette réponse tire une conclusion insuffisamment étayée par l’exemple. Il s’agit d’étudier si les valeurs initiales influencent les jugements dans cette tâche."
+          ],
+          "source_module_id": "kognisjon",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "critical_questions": [
+        {
+          "id": "kognisjon_critical_01",
+          "prompt": "Une expérience d’ancrage montre des estimations de prix différentes entre deux groupes. Les groupes ont aussi reçu des informations différentes sur la qualité du produit. Comment mieux étudier l’effet d’ancrage ?",
+          "options": [
+            "Conserver les deux différences et interpréter la moyenne comme un pur effet d’ancrage.",
+            "Exclure les participants déclarant après l’expérience avoir été influencés par les informations sur la qualité.",
+            "Faire varier le nombre initial, maintenir les informations sur la qualité identiques et répartir aléatoirement les participants."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Réexaminez la limite de l’étude. Lorsque la valeur initiale et les informations sur la qualité varient simultanément, il n’est pas possible de distinguer directement leurs effets explicatifs.",
+            "Réexaminez la limite de l’étude. Lorsque la valeur initiale et les informations sur la qualité varient simultanément, il n’est pas possible de distinguer directement leurs effets explicatifs.",
+            "Lorsque la valeur initiale et les informations sur la qualité varient simultanément, il n’est pas possible de distinguer directement leurs effets explicatifs."
+          ],
+          "source_module_id": "kognisjon",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
+    },
+    {
+      "id": "laring",
+      "chapter": "utvikling-oppvekst-og-laring",
+      "theory": "hukommelse_gjenhenting",
+      "title": "Développement et apprentissage",
+      "goal": "Distinguer le sentiment de maîtrise des connaissances pouvant être mobilisées ultérieurement.",
+      "case": "Deux élèves s’exercent pendant la même durée. L’un relit le texte, l’autre essaie de l’expliquer sans le regarder et répartit ses séances sur plusieurs jours.",
+      "questions": [
+        {
+          "prompt": "Quelle est la façon la plus informative de comparer les apprentissages ?",
+          "options": [
+            "Demander à qui le texte semble familier.",
+            "Tester la récupération des connaissances après un délai.",
+            "Compter les pages du texte."
+          ],
+          "correct": 1,
+          "feedback": [
+            "La reconnaissance n’est pas synonyme d’apprentissage durable.",
+            "Un test ultérieur peut montrer ce dont les élèves se souviennent réellement.",
+            "Le nombre de pages ne mesure pas les acquis."
+          ]
+        },
+        {
+          "prompt": "Quelle conclusion faut-il éviter ?",
+          "options": [
+            "Qu’une méthode fonctionne toujours mieux pour tout le monde.",
+            "Que la difficulté de la tâche peut influencer le résultat.",
+            "Que les connaissances préalables peuvent jouer un rôle."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Aucune méthode n’est universellement optimale.",
+            "La difficulté est une condition pertinente.",
+            "Les connaissances préalables influencent également la situation d’apprentissage."
+          ]
+        }
+      ],
+      "phenomenon": "arbeidsminne",
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "Reconnaître n’est pas savoir",
+            "paragraphs": [
+              "Lorsque vous relisez un texte, il peut vous sembler plus familier. La récupération en mémoire impose une autre exigence : il faut essayer de reconstruire les connaissances sans voir la réponse. L’encodage, la rétention et la récupération constituent différents aspects de la mémoire.",
+              "Un dispositif pédagogique peut donc distinguer l’aisance immédiate pendant l’apprentissage de ce que l’élève est capable d’expliquer après un délai."
+            ]
+          },
+          {
+            "title": "Deux manières d’organiser les exercices",
+            "paragraphs": [
+              "La pratique de récupération peut par exemple consister à formuler de mémoire les idées principales, puis à les vérifier dans le texte. La pratique distribuée consiste à répartir les séances dans le temps plutôt qu’à les concentrer en une seule séance.",
+              "L’expérience fictive compare la lecture et la récupération. Pour interpréter le résultat, les groupes devraient disposer de durées d’exercice, de supports et de conditions d’évaluation comparables. Une épreuve différée mesure un résultat différent d’une épreuve immédiatement consécutive à la séance."
+            ]
+          },
+          {
+            "title": "Des résultats expérimentaux à la situation d’apprentissage",
+            "paragraphs": [
+              "Roediger et Karpicke ont étudié la récupération en mémoire avec différents délais, tandis que Cepeda et ses collègues ont synthétisé les recherches sur la pratique distribuée. Les résultats doivent être interprétés en fonction de ce qui a été appris et du moment où cela a été mesuré.",
+              "Une tâche scientifique consiste à expliquer pourquoi de bons résultats juste après la lecture ne signifient pas nécessairement une meilleure rétention à long terme. Il n’existe pas un intervalle optimal unique pour tous les types de connaissances."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://www.loc.gov/item/e11000616/",
+          "https://pubmed.ncbi.nlm.nih.gov/16507066/",
+          "https://pubmed.ncbi.nlm.nih.gov/16719566/",
+          "https://pubmed.ncbi.nlm.nih.gov/18276894/"
+        ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "selvbestemmelsesteori",
+        "shared": "Les deux perspectives peuvent éclairer l’apprentissage, mais elles étudient des aspects différents du processus. Elles permettent de poser des questions plus précises sur une situation pédagogique.",
+        "difference": "La recherche sur la récupération étudie comment une forme d’exercice influence la mémoire ultérieure. La théorie de l’autodétermination examine pourquoi l’élève s’engage et comment il perçoit notamment l’autonomie, la compétence et l’appartenance sociale.",
+        "synthesis": "Un dispositif pédagogique peut permettre à l’élève de choisir ses tâches tout en recourant à la récupération en mémoire. Il peut influencer la motivation et la rétention par des processus distincts ; ces deux résultats doivent être étudiés séparément.",
+        "question": "Une classe choisit ses exercices et utilise simultanément la récupération en mémoire. Ses performances ultérieures s’améliorent. Que manque-t-il pour distinguer les explications ?",
+        "model_answer": "Comparez indépendamment la forme des exercices et la liberté de choix, maintenez les autres conditions aussi similaires que possible, et mesurez à la fois la motivation et la récupération ultérieure."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "Que reste-t-il après les exercices ?",
+        "stages": [
+          {
+            "evidence": "Deux classes essaient différentes méthodes d’exercice, mais leurs connaissances initiales diffèrent.",
+            "prompt": "Comment améliorer la comparaison ?",
+            "best": 2,
+            "options": [
+              {
+                "label": "Mesurer uniquement à quel point les élèves apprécient la méthode.",
+                "feedback": "L’aisance ressentie ne doit pas être confondue avec la mémoire ultérieure."
+              },
+              {
+                "label": "Accorder deux fois plus de temps au groupe qui pratique la récupération.",
+                "feedback": "La durée d’exercice pourrait alors expliquer une différence de résultat."
+              },
+              {
+                "label": "Équilibrer les connaissances préalables, la durée d’exercice et les supports.",
+                "feedback": "Cela rend la comparaison des méthodes d’exercice plus pertinente."
+              }
+            ]
+          },
+          {
+            "evidence": "Les élèves qui relisent réussissent mieux immédiatement ; ceux qui pratiquent la récupération réussissent mieux après une semaine.",
+            "prompt": "Quelle interprétation est la plus précise ?",
+            "best": 0,
+            "options": [
+              {
+                "label": "Distinguer la performance immédiate de la rétention différée.",
+                "feedback": "Les moments de mesure évaluent des résultats d’apprentissage différents."
+              },
+              {
+                "label": "Utiliser uniquement la première épreuve.",
+                "feedback": "Cela néglige l’objectif d’apprentissage durable."
+              },
+              {
+                "label": "Faire d’une semaine un intervalle universel.",
+                "feedback": "L’étude n’a pas comparé tous les intervalles ni tous les types de connaissances."
+              }
+            ]
+          }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "Que puis-je restituer sans regarder ce que je viens de lire ?",
+          "Qu’est-ce qui distinguerait mon sentiment de comprendre de ce dont je me souviendrai réellement plus tard ?"
+        ]
+      },
+      "transfer_questions": [
+        {
+          "id": "laring_transfer_01",
+          "prompt": "Deux élèves répondent aussi bien l’un que l’autre juste après un cours. Comment étudier un apprentissage plus durable ?",
+          "options": [
+            "En mesurant uniquement leur satisfaction à l’égard du cours.",
+            "En supposant que des réponses immédiates équivalentes impliquent un apprentissage durable équivalent.",
+            "Au moyen d’une nouvelle tâche de récupération après un certain délai."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Cette réponse tire une conclusion insuffisamment étayée par l’exemple. Une nouvelle tâche de récupération après un délai est nécessaire.",
+            "Cette réponse tire une conclusion insuffisamment étayée par l’exemple. Une nouvelle tâche de récupération après un délai est nécessaire.",
+            "Exact. Une nouvelle tâche de récupération après un délai est nécessaire. Cela applique le principe de l’objectif pédagogique."
+          ],
+          "source_module_id": "laring",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "critical_questions": [
+        {
+          "id": "laring_critical_01",
+          "prompt": "Une classe obtient de meilleurs résultats qu’une autre une semaine après le cours. Leurs connaissances préalables différaient. Quel dispositif renforce la comparaison ?",
+          "options": [
+            "Évaluer les connaissances préalables et comparer les méthodes dans des conditions aussi similaires que possible, avec une récupération différée.",
+            "Comparer uniquement le résultat final puisqu’il a été mesuré après une semaine.",
+            "Laisser la classe ayant les meilleures connaissances initiales choisir la méthode et utiliser la satisfaction comme mesure de contrôle."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Une mesure différée est pertinente, mais des différences initiales peuvent encore expliquer l’écart.",
+            "Réexaminez la limite de l’étude. Une mesure différée est pertinente, mais des différences initiales peuvent encore expliquer l’écart.",
+            "Réexaminez la limite de l’étude. Une mesure différée est pertinente, mais des différences initiales peuvent encore expliquer l’écart."
+          ],
+          "source_module_id": "laring",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
+    },
+    {
+      "id": "sosial",
+      "chapter": "sosialpsykologi-normalitet-og-stigma",
+      "theory": "konformitet",
+      "title": "L’individu dans le groupe",
+      "goal": "Étudier l’influence sociale comme un phénomène dépendant du contexte.",
+      "case": "Un groupe répond à voix haute à une tâche simple. Un participant modifie sa réponse après avoir entendu la majorité.",
+      "questions": [
+        {
+          "prompt": "Que peut illustrer cette situation ?",
+          "options": [
+            "Un type de personnalité fixe.",
+            "Un diagnostic certain.",
+            "Une influence sociale sur une réponse."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Une seule situation ne permet pas d’établir la personnalité.",
+            "Il ne s’agit pas d’une information diagnostique.",
+            "Le comportement peut être étudié comme une éventuelle manifestation du conformisme."
+          ]
+        },
+        {
+          "prompt": "Qu’est-ce qui rend une comparaison plus informative ?",
+          "options": [
+            "Utiliser la même tâche avec et sans pression du groupe.",
+            "Supposer que l’effet est identique dans toutes les cultures.",
+            "Enregistrer uniquement l’opinion de la majorité."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Une comparaison contrôlée peut éclairer le rôle de la situation.",
+            "L’effet varie selon les contextes.",
+            "L’opinion de la majorité seule renseigne peu sur son influence sur le participant."
+          ]
+        }
+      ],
+      "phenomenon": "sosial_sammenligning",
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "L’influence sociale en situation",
+            "paragraphs": [
+              "Le conformisme décrit comment une réponse ou une action peut changer au contact des normes du groupe. Une personne peut être incertaine quant à la bonne réponse ou souhaiter ne pas se distinguer des autres. Une réponse observable ne révèle pas nécessairement ce que la personne pense en privé.",
+              "La distinction entre influence informationnelle et influence normative fournit deux explications possibles. Elles peuvent se manifester simultanément et le chercheur ne peut pas déterminer laquelle s’applique simplement en constatant un changement de réponse."
+            ]
+          },
+          {
+            "title": "Comment étudier la pression du groupe ?",
+            "paragraphs": [
+              "Dans les expériences inspirées d’Asch, les réponses sont comparées lorsqu’un participant est confronté à une majorité unanime. Une condition de contrôle sans pression équivalente fournit une base pour évaluer le rôle de la situation.",
+              "Il faut distinguer cette expérience des questions plus larges relatives à l’obéissance et à l’appartenance à un groupe. La synthèse des recherches de Bond et Smith a étudié les variations entre pays et périodes dans des tâches délimitées, et non toutes les situations d’influence sociale."
+            ]
+          },
+          {
+            "title": "Interpréter une action sans étiqueter la personne",
+            "paragraphs": [
+              "Lorsqu’un participant fictif change de réponse, plusieurs explications sont possibles : un doute sur son propre jugement, le désir de s’intégrer ou une réaction à l’organisation de la tâche.",
+              "Proposez une modification de l’expérience susceptible de rendre une explication plus ou moins plausible. Par exemple, on peut comparer les réponses publiques et privées, mais une telle différence ne fournit toujours pas une explication complète de la motivation individuelle."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://doi.org/10.1037/h0093718",
+          "https://pubmed.ncbi.nlm.nih.gov/32931718/",
+          "https://doi.org/10.1037/0033-2909.119.1.111"
+        ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "sosial_identitet",
+        "shared": "Les deux perspectives étudient l’influence sociale, en particulier comment les réponses d’autrui et les normes du groupe peuvent modifier un jugement.",
+        "difference": "La recherche sur le conformisme mesure notamment les changements de réponse sous la pression de la majorité. La théorie de l’identité sociale examine notamment l’importance du fait que le groupe soit perçu comme faisant partie de sa propre identité.",
+        "synthesis": "Une hypothèse est que l’influence d’une majorité varie selon que le participant s’identifie ou non au groupe. Cette relation nécessite une mesure de l’identification au groupe et une situation d’influence comparable.",
+        "question": "Un participant suit la majorité. Comment étudier si l’appartenance au groupe ou simplement la taille de la majorité a contribué à ce comportement ?",
+        "model_answer": "Faites varier séparément l’appartenance au groupe et la taille de la majorité, puis enregistrez les changements de réponse. Le fait de suivre la majorité ne démontre pas à lui seul quelle explication convient."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "Des voix dans la salle de classe",
+        "stages": [
+          {
+            "evidence": "Un groupe répond publiquement et un autre anonymement après avoir reçu la même réponse majoritaire.",
+            "prompt": "Quelles données fournissent la meilleure base d’analyse ?",
+            "best": 1,
+            "options": [
+              {
+                "label": "Enregistrer uniquement les réponses de la majorité.",
+                "feedback": "Cela n’indique pas si les participants ont modifié leurs propres réponses."
+              },
+              {
+                "label": "Enregistrer les réponses individuelles et une condition de contrôle sans majorité.",
+                "feedback": "Cela éclaire l’influence et les différences entre les conditions de réponse."
+              },
+              {
+                "label": "Classer l’obéissance des élèves comme un trait de personnalité.",
+                "feedback": "Une tâche brève ne permet pas d’étayer une telle évaluation."
+              }
+            ]
+          },
+          {
+            "evidence": "Les réponses publiques suivent plus souvent la majorité que les réponses anonymes.",
+            "prompt": "Comment interpréter le résultat ?",
+            "best": 2,
+            "options": [
+              {
+                "label": "Tous pensent en réalité que la majorité a raison.",
+                "feedback": "La conviction privée n’a pas été mesurée directement."
+              },
+              {
+                "label": "L’anonymat supprime toute influence.",
+                "feedback": "L’étude montre une différence, pas nécessairement une absence d’influence."
+              },
+              {
+                "label": "La condition de réponse peut influencer le conformisme ; les motifs doivent être étudiés.",
+                "feedback": "Cette conclusion délimitée laisse la place à d’autres mécanismes possibles."
+              }
+            ]
+          }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "Quel était mon propre jugement avant de connaître l’opinion des autres ?",
+          "Quels facteurs auraient pu modifier ma réponse sans que mon opinion privée change ?"
+        ]
+      },
+      "transfer_questions": [
+        {
+          "id": "sosial_transfer_01",
+          "prompt": "Un élève choisit une autre réponse lorsque la classe voit le choix majoritaire. Quelle comparaison est la plus informative ?",
+          "options": [
+            "La même tâche avec et sans réponse majoritaire visible.",
+            "Des tâches différentes dans des classes différentes, sans contrôle des conditions.",
+            "Une évaluation de la personnalité de l’élève à partir de cette seule réponse."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Exact. La même tâche avec et sans réponse majoritaire visible. Cela applique le principe de l’objectif pédagogique.",
+            "Cette réponse tire une conclusion insuffisamment étayée par l’exemple. Il faut comparer la même tâche avec et sans réponse majoritaire visible.",
+            "Cette réponse tire une conclusion insuffisamment étayée par l’exemple. Il faut comparer la même tâche avec et sans réponse majoritaire visible."
+          ],
+          "source_module_id": "sosial",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "critical_questions": [
+        {
+          "id": "sosial_critical_01",
+          "prompt": "Les participants modifient plus souvent leur réponse lorsque la majorité est visible, mais le groupe concerné a reçu des questions plus difficiles. Que faut-il changer dans l’expérience ?",
+          "options": [
+            "Comparer tous les changements sans contrôler la difficulté des tâches.",
+            "Conserver les mêmes questions et le même niveau de difficulté, et faire varier la visibilité des réponses de la majorité.",
+            "Utiliser uniquement le groupe confronté à une majorité visible et mesurer le degré de certitude des participants."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Réexaminez la limite de l’étude. Une variation contrôlée permet de mieux distinguer l’influence sociale de la difficulté des tâches.",
+            "Une variation contrôlée permet de mieux distinguer l’influence sociale de la difficulté des tâches.",
+            "Réexaminez la limite de l’étude. Une variation contrôlée permet de mieux distinguer l’influence sociale de la difficulté des tâches."
+          ],
+          "source_module_id": "sosial",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
     }
   ]
 }
